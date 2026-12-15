@@ -202,7 +202,8 @@ def write_work(work)
 end
 
 def write_index(works_by_scope)
-  lines = []
+  # Front matter makes GitHub Pages' Jekyll render this file to HTML.
+  lines = ["---", 'title: "H. P. Lovecraft: Writings"', "---", ""]
   lines << "# H. P. Lovecraft: Writings"
   lines << ""
   lines << "An unofficial restoration of the writings section of hplovecraft.com, rebuilt from " \

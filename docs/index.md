@@ -1,3 +1,7 @@
+---
+title: "H. P. Lovecraft: Writings"
+---
+
 # H. P. Lovecraft: Writings
 
 An unofficial restoration of the writings section of hplovecraft.com, rebuilt from Internet Archive (Wayback Machine) captures. The original site was compromised, so this copy is text-first and styled minimally.
