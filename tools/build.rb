@@ -92,6 +92,11 @@ DEFERRED_SECTIONS = %w[].freeze
 # text of their own to collect.
 TITLES_ONLY_SECTIONS = %w[amatjour science travel].freeze
 
+# Shown on the index. The poetry listing includes one poem that the operator withholds. The
+# index names it, in the redacted form the operator chose, and says why it is not archived.
+WITHHELD_NOTE = "The poetry listing also includes “On the Creation of N----” (1912). It is not " \
+                "archived here, for obvious reasons."
+
 # Where readers are sent to suggest changes: the generator, since docs/ is rebuilt from it.
 GENERATOR_URL = "https://github.com/hugesuccessllc/hplovecraft-unofficial"
 
@@ -447,6 +452,8 @@ def write_index(works_by_scope)
            "the nearest available capture is used. Each work shows the date of its capture."
   lines << ""
   lines << status_line
+  lines << ""
+  lines << WITHHELD_NOTE
   lines << ""
   lines << "## About this restoration"
   lines << ""

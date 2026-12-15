@@ -15,6 +15,8 @@ The snapshot requested was December 6, 2026. Where that capture has no copy of a
 
 Currently included: fiction, poetry, essays, letters, drawings, derleth, favorites, manuscripts, quotations and readings. Listed by title only, with no texts available: amatjour, science, travel. The sources section is deferred. It is mostly catalogue records of books and editions, and it is not yet fully captured.
 
+The poetry listing also includes “On the Creation of N----” (1912). It is not archived here, for obvious reasons.
+
 ## About this restoration
 
 HPLovecraft-Unofficial is a temporary, emergency rescue operation begun on December 14, 2026, performed by [Huge Success, LLC](https://hugesuccess.org), the makers of [Podsothoth: A Lovecraft Book Club](https://podsothoth.club). We're all deeply indebted to Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com for many decades.

@@ -39,6 +39,8 @@ LINK_PATTERN = /\[[^\]]*\]\(([^)\s]+)\)/
 
 # Fragment of the excluded poem's title. The full title is kept out of the repo on purpose.
 EXCLUDED_FRAGMENT = "Creation of"
+# The redacted form the operator approved for the index. Only this exact phrase is allowed there.
+APPROVED_REDACTED_TITLE = "On the Creation of N----"
 
 failures = []
 passes = 0
@@ -130,7 +132,12 @@ end
 Dir.glob(File.join(DOCS_DIR, "**", "*")).select { |p| File.file?(p) }.each do |path|
   next unless path.end_with?(".md")
 
-  if File.read(path, encoding: "UTF-8").include?(EXCLUDED_FRAGMENT)
+  content = File.read(path, encoding: "UTF-8")
+  # The index names the poem in its redacted form, as the operator chose. Remove that exact
+  # phrase before checking, so any other trace of the title still fails.
+  content = content.gsub(APPROVED_REDACTED_TITLE, "") if path == File.join(DOCS_DIR, "index.md")
+
+  if content.include?(EXCLUDED_FRAGMENT)
     fail_check(failures, "excluded poem text found in #{path.delete_prefix("#{DOCS_DIR}/")}")
   end
 end
