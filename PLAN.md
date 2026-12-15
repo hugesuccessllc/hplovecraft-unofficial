@@ -7,8 +7,9 @@ Styling is secondary; the text is the point.
 ## Ground rules (from the repo's CLAUDE.md)
 
 - Git stays read-only for the agent. Commits, pushes and branch work are for the
-  human operator. Phase 7 lists the commands to run.
-- All reads and writes stay inside this repository. No `/tmp`, no home-directory files.
+  human operator. Phase 4 lists the commands to run.
+- All reads and writes stay inside this repository, apart from the harness's own
+  `/private/tmp/claude*` task output, which the operator has authorized.
 - Tooling is Ruby 3.3. Gems are allowed, but only those declared in the repo's `Gemfile`,
   managed with Bundler. The operator reviews and installs them; agents never run
   `bundle install` or `gem install`.
@@ -17,83 +18,78 @@ Styling is secondary; the text is the point.
 
 ## Open questions for the operator
 
-1. **Snapshot date.** Confirmed: the snapshot is `20261206083101`, December 6, 2026.
-2. **Publishing folder.** Output goes to `docs/`, which GitHub Pages can serve from `main`
-   with no extra configuration. Markdown files there are rendered by GitHub Pages' Jekyll
-   step. Confirm whether you want the default look, or a plain layout with no Jekyll.
-3. **Rights review.** Lovecraft died in 1937, and most of his fiction is public domain.
-   Some material on the site may not be (later essays, other authors, commentary, photos).
-   Phase 5 flags anything that is not clearly his before it ships.
+1. **Publishing look.** Output is Markdown in `docs/`, which GitHub Pages renders through
+   its Jekyll step. Confirm whether you want the default look, or a plain layout with
+   Jekyll turned off.
+
+## Scope and sequencing
+
+- **First end-to-end pass and first publish: fiction and poetry only.** The goal is to prove
+  the whole pipeline, from Wayback fetch through to a live GitHub Pages site.
+- **Rest of the writings** (letters, essays, science, travel, and the other sections) come
+  after that first publish works. The "rest" scope already exists in the crawler, so it is
+  a separate, later run.
 
 ## Excluded from publication
 
 - **"On the Creation of N-word [1912]"**, listed on the poetry index, excluded at the
   operator's decision. The entry has no link, so the crawler never fetches it. The build
-  step must leave it out of `docs/`, and the check step must confirm that no `docs/` file
-  contains the poem's title. The raw index page holds the original title, and
-  `archive/raw/` is gitignored, so it is never committed.
+  leaves it out of `docs/`, and the check confirms that no `docs/` file contains the
+  poem's title. The raw index page holds the original title, and `archive/raw/` is
+  gitignored, so it is never committed.
 
 ## Phases
 
-### Phase 1: Discovery
-- Fetch the writings index through Wayback with the `id_` flag. This returns the original
+Status: phases 1–3 are built and have run for fiction and poetry. Phase 4 passes on the
+current output. Phase 5 is next.
+
+### Phase 1: Discovery and fetch (`tools/wayback_fetch.rb`)
+- Start from the texts index through Wayback's `id_` form, which returns the original
   HTML with no Wayback toolbar or rewritten links.
-- Build a list of every in-site page under `/writings/` and any linked pages that hold
-  text (letters, poems, essays). Save the list to `archive/manifest.txt`.
+- Breadth-first crawl, limited to one scope per run: `fiction`, `poetry` (both run by
+  default), or `rest` (later).
+- Where the December 6 snapshot has no copy of a page, Wayback serves the nearest capture.
+  Each file's capture date is recorded in `archive/captures.tsv`.
+- Politeness: one request per second, with retries for transient failures.
+- Outputs per scope: `archive/manifest-<scope>.txt`, `archive/manifest-notes-<scope>.txt`,
+  and `archive/fetch-log-<scope>.tsv`. Raw pages and images go to `archive/raw/` and
+  `archive/raw/img/`, which are gitignored.
 
-### Phase 2: Fetch
-- Download each page to `archive/raw/` with `curl`, using the `id_` form of the Wayback URL.
-- Be polite: about 1 request per second, with a retry limit. Record HTTP status per URL.
-- Fetch images referenced by those pages into `archive/raw/img/`.
-- Do not fetch the Google Fonts, Google Tag Manager or Ruffle assets. Those are not content.
+### Phase 2: Extract and render (`tools/build.rb`)
+- Reads the manifests and each raw page. Takes the text from the largest content cell,
+  drops navigation and layout markup, and uses Nokogiri to clean the markup.
+- Prose pages use spacer images as paragraph breaks. Poetry pages keep their line breaks.
+- `reverse_markdown` converts each work to Markdown. Each `.md` file gets front matter with
+  the title, author, source URL, capture timestamp, and capture date.
+- Writes `docs/fiction/<slug>.md`, `docs/poetry/<slug>.md`, `docs/index.md`, and
+  `docs/img/` for the images the works reference.
 
-### Phase 3: Extract (Ruby, Nokogiri)
-- `tools/extract.rb` uses Nokogiri to pull the main content from each raw page: title, body,
-  headings, paragraphs, and image references. Navigation, banners and ads are dropped.
-- Output is one normalized record per page, saved as `archive/extracted/<slug>.html`
-  (the cleaned body fragment) plus `archive/extracted/<slug>.json` (metadata).
+### Phase 3: Verify (`tools/check.rb`)
+- Every work has a title and a non-empty body.
+- Every internal link and image resolves to a file in `docs/`.
+- No links point back to Wayback or hplovecraft.com, and no archive paths appear in the output.
+- Work counts match the manifests.
+- The excluded poem's title does not appear in `docs/`.
 
-### Phase 4: Render (Ruby, Nokogiri + reverse_markdown)
-- `tools/build.rb` converts each cleaned fragment to Markdown with `reverse_markdown`
-  and writes it into `docs/`:
-  - one `.md` file per work, with a small YAML front matter block (title, source URL,
-    snapshot date)
-  - an index page (`docs/index.md`) listing everything by category
-  - relative links only; every Wayback or hplovecraft.com URL is rewritten
-  - images copied into `docs/img/`, referenced with relative paths
-- Markdown is the source; GitHub Pages renders it. No hand-written HTML templates.
-- Before writing, check the output with a Markdown review pass (headings, line breaks,
-  and stray HTML that `reverse_markdown` could not convert).
-
-### Phase 5: Verify and rights review
-- `tools/check.rb` checks that every internal link resolves, no `web.archive.org` URL
-  remains in the output, every image exists, and every page has a title and body.
-- Spot-check word counts against the raw pages to catch dropped text.
-- Produce `docs/RIGHTS-REVIEW.md` that lists each page with its author and publication
-  status, and marks anything that needs a human decision.
-
-### Phase 6: Subagent split
-Each phase above is a good subagent task, because they are independent once their inputs exist:
-- Agent A: Phases 1–2 (discovery and fetch). Needs only the network.
-- Agent B: Phase 3 (extract). Needs the raw pages from Agent A.
-- Agent C: Phase 4 (render). Needs the extracted records from Agent B.
-- Agent D: Phase 5 (verify and rights review). Needs the output from Agent C.
-
-Each subagent gets the ground rules above in its prompt. Each reports back with counts and
-any anomalies, and nothing is committed by an agent.
-
-### Phase 7: Publish (human operator)
+### Phase 4: Publish fiction and poetry (human operator)
 The operator reviews `docs/`, then runs the git steps. Suggested sequence, to be confirmed:
 
 ```
-git add docs tools archive PLAN.md
-git commit -m "Restore hplovecraft.com writings from Wayback snapshot"
+git add .gitignore docs tools archive/manifest-*.txt archive/manifest-notes-*.txt archive/fetch-log-*.tsv archive/captures.tsv PLAN.md Gemfile Gemfile.lock
+git commit -m "Restore fiction and poetry from Wayback snapshot"
 git remote add origin <github-url>
 git push -u origin main
 ```
 
 Then in GitHub: Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/docs`.
 
-Consider whether `archive/` (raw HTML) should be committed. It is useful for provenance,
-but it is large and not what the site serves. A `.gitignore` entry for it would be a
-reasonable choice.
+### Phase 5: Rest of the writings (after Phase 4 is live)
+- Run `tools/wayback_fetch.rb rest`, then extend `tools/build.rb` and `tools/check.rb` to
+  cover the rest sections.
+- Sample the rest pages first, since their layouts may not match fiction and poetry.
+- Publish again once the rest is checked.
+
+## Work split
+
+Each phase is a good subagent task once its inputs exist. Each agent gets the ground rules
+above in its prompt, reports counts and anomalies, and commits nothing.
