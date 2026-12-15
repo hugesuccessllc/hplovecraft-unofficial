@@ -1,0 +1,125 @@
+# frozen_string_literal: true
+
+# Verify docs/, the GitHub Pages source, after tools/build.rb has run.
+#
+# Checks:
+#   - every work has front matter with a title, and a non-empty body
+#   - every internal link and image resolves to a file in docs/
+#   - no links point back to web.archive.org or hplovecraft.com
+#   - no leftover archive paths (archive/, raw) appear in the output
+#   - the work counts match the fiction and poetry manifests
+#   - the excluded poem's title does not appear anywhere in docs/
+#
+# Exits 1 if any check fails.
+#
+# Run from the repo root:
+#   bundle exec ruby tools/check.rb
+
+require "uri"
+
+ROOT = File.expand_path("..", __dir__)
+DOCS_DIR = File.join(ROOT, "docs")
+ARCHIVE_DIR = File.join(ROOT, "archive")
+SECTIONS = %w[fiction poetry].freeze
+LINK_PATTERN = /\[[^\]]*\]\(([^)\s]+)\)/
+
+# Fragment of the excluded poem's title. The full title is kept out of the repo on purpose.
+EXCLUDED_FRAGMENT = "Creation of"
+
+failures = []
+passes = 0
+
+def fail_check(failures, message)
+  failures << message
+end
+
+markdown_files = Dir.glob(File.join(DOCS_DIR, "**", "*.md")).sort
+
+# ---- Front matter and body ----
+markdown_files.each do |path|
+  rel = path.delete_prefix("#{DOCS_DIR}/")
+  next if rel == "index.md"
+
+  text = File.read(path, encoding: "UTF-8")
+  front = text[/\A---\n(.*?)\n---\n/m, 1]
+  if front.nil? || front !~ /^title: "/
+    fail_check(failures, "missing front matter title: #{rel}")
+    next
+  end
+
+  body = text.sub(/\A---\n.*?\n---\n/m, "").strip
+  if body.length < 100
+    fail_check(failures, "body under 100 chars: #{rel} (#{body.length})")
+  end
+end
+
+# ---- Links and images ----
+all_md = Dir.glob(File.join(DOCS_DIR, "**", "*.md"))
+all_md.each do |path|
+  rel = path.delete_prefix("#{DOCS_DIR}/")
+  File.read(path, encoding: "UTF-8").scan(LINK_PATTERN).each do |(target)|
+    if target =~ %r{\Ahttps?://}i || target.start_with?("mailto:")
+      if target.include?("web.archive.org") || target.include?("hplovecraft.com")
+        fail_check(failures, "external link back to source: #{rel} -> #{target}")
+      end
+      next
+    end
+
+    next if target.start_with?("#")
+
+    file_part = target.split("#", 2).first
+    local = File.expand_path(file_part, File.dirname(path))
+
+    # Links to .html resolve to the .md file they are built from.
+    if file_part.end_with?(".html")
+      local = local.sub(/\.html\z/, ".md")
+    end
+
+    if File.exist?(local)
+      passes += 1
+    else
+      fail_check(failures, "broken link in #{rel}: #{target}")
+    end
+  end
+end
+
+# ---- Leftover archive paths ----
+Dir.glob(File.join(DOCS_DIR, "**", "*")).select { |p| File.file?(p) }.each do |path|
+  next unless path.end_with?(".md", ".html", ".txt")
+
+  rel = path.delete_prefix("#{DOCS_DIR}/")
+  content = File.read(path, encoding: "UTF-8")
+  if content.include?("archive/raw") || content.include?("web.archive.org")
+    fail_check(failures, "leftover archive reference in #{rel}")
+  end
+end
+
+# ---- Counts against manifests ----
+SECTIONS.each do |section|
+  manifest = File.join(ARCHIVE_DIR, "manifest-#{section}.txt")
+  expected = File.readlines(manifest, chomp: true).count { |u| u.end_with?(".aspx") }
+  built = Dir.glob(File.join(DOCS_DIR, section, "*.md")).size
+  if built == expected
+    passes += 1
+  else
+    fail_check(failures, "#{section}: built #{built} works, manifest lists #{expected}")
+  end
+end
+
+# ---- Excluded poem ----
+Dir.glob(File.join(DOCS_DIR, "**", "*")).select { |p| File.file?(p) }.each do |path|
+  next unless path.end_with?(".md")
+
+  if File.read(path, encoding: "UTF-8").include?(EXCLUDED_FRAGMENT)
+    fail_check(failures, "excluded poem text found in #{path.delete_prefix("#{DOCS_DIR}/")}")
+  end
+end
+
+puts "works: #{markdown_files.size} markdown files, #{passes} link/count checks passed"
+if failures.empty?
+  puts "all checks passed"
+else
+  puts "#{failures.size} failure(s):"
+  failures.each { |f| puts "  - #{f}" }
+  exit 1
+end

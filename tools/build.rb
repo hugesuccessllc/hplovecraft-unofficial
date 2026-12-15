@@ -1,0 +1,258 @@
+# frozen_string_literal: true
+
+# Build docs/, the GitHub Pages source, from the raw Wayback captures.
+#
+# Reads archive/manifest-<scope>.txt for the fiction and poetry scopes, extracts
+# each work's text from archive/raw/, converts it to Markdown with
+# reverse_markdown, and writes:
+#   docs/index.md             contents, with the scope and capture-date notes
+#   docs/fiction/<slug>.md    one file per fiction work
+#   docs/poetry/<slug>.md     one file per poetry page
+#   docs/img/<name>           images the works reference
+#
+# Run from the repo root:
+#   bundle exec ruby tools/build.rb
+
+require "fileutils"
+require "json"
+require "nokogiri"
+require "reverse_markdown"
+require "uri"
+
+ROOT = File.expand_path("..", __dir__)
+ARCHIVE_DIR = File.join(ROOT, "archive")
+RAW_DIR = File.join(ARCHIVE_DIR, "raw")
+IMG_RAW_DIR = File.join(RAW_DIR, "img")
+DOCS_DIR = File.join(ROOT, "docs")
+DOCS_IMG_DIR = File.join(DOCS_DIR, "img")
+CAPTURES_PATH = File.join(ARCHIVE_DIR, "captures.tsv")
+
+SNAPSHOT = "20261206083101"
+
+# scope => section heading on the index page
+SECTIONS = {
+  "fiction" => "Fiction",
+  "poetry" => "Poetry"
+}.freeze
+
+PARA = ""       # paragraph break marker, replaced after conversion
+SPACER = "PixelClear" # spacer GIF used for paragraph indents in prose pages
+# Tags that survive into the Markdown. Anything else is unwrapped to its contents.
+KEEP_TAGS = %w[b i em strong br img].freeze
+
+def load_captures
+  captures = {}
+  return captures unless File.exist?(CAPTURES_PATH)
+
+  File.readlines(CAPTURES_PATH, chomp: true).each do |line|
+    url, stamp = line.split("\t", 2)
+    captures[url] = stamp if url && stamp
+  end
+  captures
+end
+
+# https://www.hplovecraft.com/writings/texts/fiction/ds.aspx -> writings__texts__fiction__ds
+def stem_for(url)
+  URI(url).path.sub(%r{\A/}, "").sub(/\.(aspx|html?)\z/, "").gsub("/", "__")
+end
+
+# 20260731011737 -> 2026-07-31
+def capture_date(stamp)
+  "#{stamp[0, 4]}-#{stamp[4, 2]}-#{stamp[6, 2]}"
+end
+
+# '"The Doom That Came to Sarnath" by H. P. Lovecraft' -> [title, author]
+def split_title(raw)
+  text = raw.to_s.gsub(/\s+/, " ").strip
+  if (m = text.match(/\A(.*?)\s+by\s+(.+)\z/))
+    [m[1].delete_prefix('"').delete_suffix('"'), m[2]]
+  else
+    [text.delete_prefix('"').delete_suffix('"'), nil]
+  end
+end
+
+# The main text sits in the largest table cell. Layout cells hold navigation.
+def content_node(doc)
+  cells = doc.css("td[valign]")
+  cells = doc.css("td") if cells.empty?
+  cells.max_by { |cell| cell.text.strip.length }
+end
+
+# Copy a referenced image into docs/img/ and return its new name, or nil.
+def copy_image(src, page_url)
+  path = URI.join(page_url, src).path
+  stem = path.sub(%r{\A/}, "").gsub("/", "__")
+  raw = File.join(IMG_RAW_DIR, stem)
+  return nil unless File.exist?(raw)
+
+  FileUtils.mkdir_p(DOCS_IMG_DIR)
+  FileUtils.cp(raw, File.join(DOCS_IMG_DIR, stem))
+  stem
+rescue URI::Error
+  nil
+end
+
+# Clean the content node in place so reverse_markdown sees only prose or
+# verse markup. mode is :prose or :verse.
+def prepare!(node, page_url, mode, warnings)
+  node.css("script, style, noscript").each(&:remove)
+  node.xpath(".//comment()").each(&:remove)
+
+  # Collapse hand-wrapped source whitespace. Verse line breaks come from <br>,
+  # so they survive the collapse.
+  node.xpath(".//text()").each do |text|
+    text.content = text.content.gsub(/\s+/, " ")
+  end
+
+  node.css("img").each do |img|
+    src = img["src"].to_s
+    if src.include?(SPACER)
+      marker = mode == :prose ? PARA : ""
+      img.replace(Nokogiri::XML::Text.new(marker, node.document))
+    else
+      name = copy_image(src, page_url)
+      if name
+        img["src"] = "../img/#{name}"
+      else
+        warnings << "image not saved, dropped: #{src}"
+        img.remove
+      end
+    end
+  end
+
+  # Prose: <br> is just a soft line end in these pages; paragraphs come from spacers.
+  node.css("br").each { |br| br.replace(Nokogiri::XML::Text.new(" ", node.document)) } if mode == :prose
+
+  # Unwrap layout, font, link and table markup so only inline formatting remains.
+  node.xpath(".//*").each do |el|
+    next if KEEP_TAGS.include?(el.name)
+
+    el.children.each { |child| el.add_previous_sibling(child) }
+    el.remove
+  end
+end
+
+def tidy(markdown, mode)
+  text = markdown.gsub(PARA, "\n\n")
+  text = text.gsub(/^[ \t]+$/, "")          # blank lines that held only spaces
+  text = text.gsub(/(?<=\S) {2,}(?=\S)/, " ") # collapse runs of spaces inside lines
+  text = text.gsub(/^[ \t]+/, "") # source indentation carries no meaning here
+  text.gsub(/\n{3,}/, "\n\n").strip
+end
+
+def convert_work(scope, url, captures, warnings)
+  stem = stem_for(url)
+  raw_file = File.join(RAW_DIR, "#{stem}.html")
+  unless File.exist?(raw_file)
+    warnings << "raw file missing: #{stem}.html (#{url})"
+    return nil
+  end
+
+  doc = Nokogiri::HTML(File.read(raw_file, encoding: "UTF-8"))
+  title, author = split_title(doc.at("title")&.text)
+  node = content_node(doc)
+  if node.nil?
+    warnings << "no content cell: #{url}"
+    return nil
+  end
+
+  mode = scope == "poetry" ? :verse : :prose
+  prepare!(node, url, mode, warnings)
+  body = tidy(ReverseMarkdown.convert(node.inner_html, unknown_tags: :bypass, github_flavored: true), mode)
+  warnings << "short body (#{body.length} chars): #{url}" if body.length < 200
+
+  stamp = captures.fetch(url, SNAPSHOT)
+  slug = stem.sub("writings__texts__#{scope}__", "")
+  {
+    scope: scope,
+    slug: slug,
+    title: title,
+    author: author,
+    url: url,
+    stamp: stamp,
+    body: body
+  }
+end
+
+def write_work(work)
+  dir = File.join(DOCS_DIR, work[:scope])
+  FileUtils.mkdir_p(dir)
+
+  front = {
+    "title" => work[:title],
+    "author" => work[:author],
+    "section" => SECTIONS.fetch(work[:scope]),
+    "source" => work[:url],
+    "capture" => work[:stamp],
+    "capture_date" => capture_date(work[:stamp])
+  }.compact
+
+  lines = ["---"]
+  front.each { |key, value| lines << "#{key}: #{JSON.generate(value)}" }
+  lines << "---"
+  lines << ""
+  lines << "# #{work[:title]}"
+  lines << ""
+  lines << "*by #{work[:author]}*" if work[:author]
+  lines << "" if work[:author]
+  lines << work[:body]
+  lines << ""
+
+  File.write(File.join(dir, "#{work[:slug]}.md"), lines.join("\n"))
+end
+
+def write_index(works_by_scope)
+  lines = []
+  lines << "# H. P. Lovecraft: Writings"
+  lines << ""
+  lines << "An unofficial restoration of the writings section of hplovecraft.com, rebuilt from " \
+           "Internet Archive (Wayback Machine) captures. The original site was compromised, so this " \
+           "copy is text-first and styled minimally."
+  lines << ""
+  lines << "The snapshot requested was December 6, 2026. Where that capture has no copy of a page, " \
+           "the nearest available capture is used. Each work shows the date of its capture."
+  lines << ""
+  lines << "Currently included: fiction and poetry texts. Other sections are not yet included."
+  lines << ""
+
+  SECTIONS.each do |scope, heading|
+    works = works_by_scope.fetch(scope, []).sort_by { |w| w[:title].downcase }
+    lines << "## #{heading}"
+    lines << ""
+    works.each do |w|
+      lines << "- [#{w[:title]}](#{scope}/#{w[:slug]}.html), captured #{capture_date(w[:stamp])}"
+    end
+    lines << ""
+  end
+
+  File.write(File.join(DOCS_DIR, "index.md"), lines.join("\n"))
+end
+
+captures = load_captures
+warnings = []
+
+# Rebuild only what this script generates.
+FileUtils.rm_rf(DOCS_IMG_DIR)
+SECTIONS.each_key { |scope| FileUtils.rm_rf(File.join(DOCS_DIR, scope)) }
+FileUtils.mkdir_p(DOCS_DIR)
+
+works_by_scope = {}
+SECTIONS.each_key do |scope|
+  manifest = File.join(ARCHIVE_DIR, "manifest-#{scope}.txt")
+  urls = File.readlines(manifest, chomp: true).select { |u| u.end_with?(".aspx") }
+  works_by_scope[scope] = []
+  urls.each do |url|
+    work = convert_work(scope, url, captures, warnings)
+    next unless work
+
+    write_work(work)
+    works_by_scope[scope] << work
+  end
+  puts "[#{scope}] works written: #{works_by_scope[scope].size} of #{urls.size}"
+end
+
+write_index(works_by_scope)
+
+puts "images copied: #{Dir.exist?(DOCS_IMG_DIR) ? Dir.children(DOCS_IMG_DIR).size : 0}"
+puts "warnings: #{warnings.size}"
+warnings.each { |w| puts "  - #{w}" }
