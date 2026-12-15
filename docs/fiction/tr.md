@@ -17,7 +17,7 @@ capture_date: "2026-07-31"
 *by H. P. Lovecraft*<br>
 *First published: The Tryout vol. 7, no. 7 (October 1921): [3–10].*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tr.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tr.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/tr.aspx). This copy was captured from the Internet Archive.
 
 “Fata viam invenient.” On a verdant slope of Mount Maenalus, in Arcadia, there stands an olive grove about the ruins of a villa. Close by is a tomb, once beautiful with the sublimest sculptures, but now fallen into as great decay as the house. At one end of that tomb, its curious roots displacing the time-stained blocks of Pentelic marble, grows an unnaturally large olive tree of oddly repellent shape; so like to some grotesque man, or death-distorted body of a man, that the country folk fear to pass it at night when the moon shines faintly through the crooked boughs. Mount Maenalus is a chosen haunt of dreaded Pan, whose queer companions are many, and simple swains believe that the tree must have some hideous kinship to these weird Panisci; but an old bee-keeper who lives in the neighbouring cottage told me a different story. 
 

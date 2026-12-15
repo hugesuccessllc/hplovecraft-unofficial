@@ -17,7 +17,7 @@ capture_date: "2026-07-31"
 *by R. H. Barlow and H. P. Lovecraft*<br>
 *First published: “The Hoard of the Wizard-Beast” and One Other. West Warwick, RI: Necronomicon Press, October 1994. 14.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sm.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sm.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/sm.aspx). This copy was captured from the Internet Archive.
 
 Great was the clamour in Laen; for smoke had been spied in the Hills of the Dragon. That surely meant the Stirrings of the Monster—the Monster who spat lava and shook the earth as he writhed in its depths. And when the men of Laen spoke together they swore to slay the Monster and keep his fiery breath from searing their minaret-studded city and toppling their alabaster domes. 
 

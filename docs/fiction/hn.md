@@ -17,7 +17,7 @@ capture_date: "2026-11-25"
 *by H. P. Lovecraft*<br>
 *First published: A History of the Necronomicon. Oakman, AL: Wilson H. Shepherd (The Rebel Press), November 1937. 2–4.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hn.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hn.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hn.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/hn.aspx). This copy was captured from the Internet Archive.
 
 Original title _Al Azif—azif_ being the word used by Arabs to designate that nocturnal sound (made by insects) suppos’d to be the howling of daemons. 
 

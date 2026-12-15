@@ -17,7 +17,7 @@ capture_date: "2026-12-01"
 *by H. P. Lovecraft and E. Hoffmann Price*<br>
 *First published: Weird Tales vol. 24, no. 1 (July 1934): 60–85.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tgsk.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tgsk.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tgsk.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/tgsk.aspx). This copy was captured from the Internet Archive.
 
 I. In a vast room hung with strangely figured arras and carpeted with Bokhara rugs of impressive age and workmanship four men were sitting around a document-strown table. From the far corners, where odd tripods of wrought-iron were now and then replenished by an incredibly aged negro in sombre livery, came the hypnotic fumes of olibanum; while in a deep niche on one side there ticked a curious coffin-shaped clock whose dial bore baffling hieroglyphs and whose four hands did not move in consonance with any time system known on this planet. It was a singular and disturbing room, but well fitted to the business now at hand. For here, in the New Orleans home of this continent’s greatest mystic, mathematician, and orientalist, there was being settled at last the estate of a scarcely less great mystic, scholar, author, and dreamer who had vanished from the face of the earth four years before. 
 

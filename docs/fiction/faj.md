@@ -17,7 +17,7 @@ capture_date: "2026-10-22"
 *by H. P. Lovecraft*<br>
 *First published: The Wolverine no. 9 (March 1921): 3–11; no. 10 (June 1921): 6–11.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/faj.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/faj.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/faj.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/faj.aspx). This copy was captured from the Internet Archive.
 
 I. Life is a hideous thing, and from the background behind what we know of it peer daemoniacal hints of truth which make it sometimes a thousandfold more hideous. Science, already oppressive with its shocking revelations, will perhaps be the ultimate exterminator of our human species—if separate species we be—for its reserve of unguessed horrors could never be borne by mortal brains if loosed upon the world. If we knew what we are, we should do as Sir Arthur Jermyn did; and Arthur Jermyn soaked himself in oil and set fire to his clothing one night. No one placed the charred fragments in an urn or set a memorial to him who had been; for certain papers and a certain boxed _object_ were found, which made men wish to forget. Some who knew him do not admit that he ever existed. 
 

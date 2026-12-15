@@ -17,7 +17,7 @@ capture_date: "2026-11-15"
 *by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 3, no. 2 (February 1924): 50–52, 78.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/h.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/h.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/h.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/h.aspx). This copy was captured from the Internet Archive.
 
 I. In my tortured ears there sounds unceasingly a nightmare whirring and flapping, and a faint, distant baying as of some gigantic hound. It is not dream—it is not, I fear, even madness—for too much has already happened to give me these merciful doubts. St. John is a mangled corpse; I alone know why, and such is my knowledge that I am about to blow out my brains for fear I shall be mangled in the same way. Down unlit and illimitable corridors of eldritch phantasy sweeps the black, shapeless Nemesis that drives me to self-annihilation. 
 

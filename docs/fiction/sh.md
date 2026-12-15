@@ -17,7 +17,7 @@ capture_date: "2026-12-10"
 *by H. P. Lovecraft*<br>
 *First published: The Shunned House. Athol, MA: W. Paul Cook (The Recluse Press), 1928. 9–59.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sh.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sh.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/sh.aspx). This copy was captured from the Internet Archive.
 
 I. From even the greatest of horrors irony is seldom absent. Sometimes it enters directly into the composition of the events, while sometimes it relates only to their fortuitous position among persons and places. The latter sort is splendidly exemplified by a case in the ancient city of Providence, where in the late forties Edgar Allan Poe used to sojourn often during his unsuccessful wooing of the gifted poetess, Mrs. Whitman. Poe generally stopped at the Mansion House in Benefit Street—the renamed Golden Ball Inn whose roof has sheltered Washington, Jefferson, and Lafayette—and his favourite walk led northward along the same street to Mrs. Whitman’s home and the neighbouring hillside churchyard of St. John’s, whose hidden expanse of eighteenth-century gravestones had for him a peculiar fascination. 
 

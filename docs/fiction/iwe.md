@@ -17,7 +17,7 @@ capture_date: "2026-11-01"
 *by H. P. Lovecraft with Kenneth Sterling*<br>
 *First published: Weird Tales vol. 34, no. 4 (October 1939): 50–68.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/iwe.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/iwe.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/iwe.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/iwe.aspx). This copy was captured from the Internet Archive.
 
 Before I try to rest I will set down these notes in preparation for the report I must make. What I have found is so singular, and so contrary to all past experience and expectations, that it deserves a very careful description. 
 

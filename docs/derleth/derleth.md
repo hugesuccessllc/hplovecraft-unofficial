@@ -14,7 +14,7 @@ capture_date: "2026-12-06"
 # August Derleth’s "Posthumous Collaborations"
 
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/derleth.aspx), the author's own site, now offline. This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/derleth.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! This copy was captured from the Internet Archive.
 
 After Lovecraft’s death, August Derleth based a number of stories on fragments written by Lovecraft and published these as “posthumous collaborations” between Lovecraft and Derleth. Since then, these stories have been marketed as being by “H.P. Lovecraft and August Derleth”, “H.P. Lovecraft with August Derleth”, or by H.P. Lovecraft alone. Some of the books that make this error include: _The Lurker at the Threshold_ (Arkham House, 1945; Beagle/Ballantine Books, 1971; Carroll & Graf, 1988) _The Survivor and Others_ (Arkham House, 1957; Ballantine, 1962) _The Shuttered Room and Other Tales of Terror_ (Beagle/Ballantine Books, 1971) _The Watchers Out of Time and Others_ (Arkham House, 1974) _The Watchers Out of Time_ (Carroll & Graf, 1991; Del Rey, 2008) The following excerpt from S.T. Joshi’s _H.P. Lovecraft: A Comprehensive Bibliography_ explains the matter further: 
 

@@ -15,7 +15,7 @@ capture_date: "2026-08-30"
 
 *First published: Bizarre vol. 4, no. 1 (January 1941): 5, 20.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tm.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tm.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/tm.aspx). This copy was captured from the Internet Archive.
 
 “The Thing in the Moonlight” is based on a letter that Lovecraft wrote to Donald Wandrei on 24 November 1927. The story surrounding Lovecraft’s description of his dream was written by J. Chapman Miske and published in the January 1941 issue of _Bizarre._ Letter to Donald Wandrei 
 

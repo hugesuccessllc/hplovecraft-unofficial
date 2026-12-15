@@ -17,7 +17,7 @@ capture_date: "2026-11-21"
 *by Hazel Heald with H. P. Lovecraft*<br>
 *First published: Wonder Stories vol. 4, no. 5 (October 1932): 440–445, 470.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ms.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ms.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ms.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/ms.aspx). This copy was captured from the Internet Archive.
 
 Ben Hayden was always a stubborn chap, and once he had heard about those strange statues in the upper Adirondacks, nothing could keep him from going to see them. I had been his closest acquaintance for years, and our Damon and Pythias friendship made us inseparable at all times. So when Ben firmly decided to go—well, I had to trot along too, like a faithful collie. 
 

@@ -17,7 +17,7 @@ capture_date: "2026-12-07"
 *by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 6, no. 3 (September 1925): 329–336, 429–431.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/te.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/te.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/te.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/te.aspx). This copy was captured from the Internet Archive.
 
 (Manuscript found on the coast of Yucatan.) On August 20, 1917, I, Karl Heinrich, Graf von Altberg-Ehrenstein, Lieutenant-Commander in the Imperial German Navy and in charge of the submarine U-29, deposit this bottle and record in the Atlantic Ocean at a point to me unknown but probably about N. Latitude 20°, W. Longitude 35°, where my ship lies disabled on the ocean floor. I do so because of my desire to set certain unusual facts before the public; a thing I shall not in all probability survive to accomplish in person, since the circumstances surrounding me are as menacing as they are extraordinary, and involve not only the hopeless crippling of the U-29, but the impairment of my iron German will in a manner most disastrous. 
 

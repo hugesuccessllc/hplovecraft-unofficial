@@ -17,7 +17,7 @@ capture_date: "2026-09-18"
 *by H. P. Lovecraft*<br>
 *First published: The Tryout vol. 7, no. 4 (July 1921): [12–16].*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tom.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tom.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tom.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/tom.aspx). This copy was captured from the Internet Archive.
 
 It was the design of Angelo Ricci and Joe Czanek and Manuel Silva to call on the Terrible Old Man. This old man dwells all alone in a very ancient house on Water Street near the sea, and is reputed to be both exceedingly rich and exceedingly feeble; which forms a situation very attractive to men of the profession of Messrs. Ricci, Czanek, and Silva, for that profession was nothing less dignified than robbery. 
 

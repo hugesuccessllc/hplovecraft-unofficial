@@ -17,7 +17,7 @@ capture_date: "2026-12-07"
 *by H. P. Lovecraft for Harry Houdini*<br>
 *First published: Weird Tales vol. 4, no. 2 (May-June-July 1924): 3–12 (as “Imprisoned with the Pharaohs”).*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/up.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/up.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/up.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/up.aspx). This copy was captured from the Internet Archive.
 
 I. Mystery attracts mystery. Ever since the wide appearance of my name as a performer of unexplained feats, I have encountered strange narratives and events which my calling has led people to link with my interests and activities. Some of these have been trivial and irrelevant, some deeply dramatic and absorbing, some productive of weird and perilous experiences, and some involving me in extensive scientific and historical research. Many of these matters I have told and shall continue to tell freely; but there is one of which I speak with great reluctance, and which I am now relating only after a session of grilling persuasion from the publishers of this magazine, who had heard vague rumours of it from other members of my family. 
 

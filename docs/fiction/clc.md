@@ -17,7 +17,7 @@ capture_date: "2026-07-31"
 *by R. H. Barlow and H. P. Lovecraft*<br>
 *First published: Leaves no. 2 (1938): 100–101.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/clc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/clc.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/clc.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/clc.aspx). This copy was captured from the Internet Archive.
 
 [Note: Barlow’s contributions are in brackets.] Dam Bor glued each of his six eyes to the lenses of the cosmoscope. His nasal tentacles were orange with fear, and his antennae buzzed hoarsely as he dictated his report to the operator behind him. “It has come!” he cried. “That blur in the ether can be nothing less than a fleet from outside the space-time continuum we know. Nothing like this has ever appeared before. It must be an enemy. Give the alarm to the Inter-Cosmic Chamber of Commerce. There’s no time to lose—at this rate they’ll be upon us in less than six centuries. Hak Ni must have a chance to get the fleet in action at once.” 
 

@@ -17,7 +17,7 @@ capture_date: "2026-12-01"
 *by H. P. Lovecraft*<br>
 *First published: The United Amateur vol. 20, no. 2 (November 1920): 19–21.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/n.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/n.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/n.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/n.aspx). This copy was captured from the Internet Archive.
 
 Nyarlathotep&nbsp;.&nbsp;.&nbsp;. the crawling chaos&nbsp;.&nbsp;.&nbsp;. I am the last&nbsp;.&nbsp;.&nbsp;. I will tell the audient void.&nbsp;.&nbsp;.&nbsp;. 
 

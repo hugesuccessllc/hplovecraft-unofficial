@@ -17,7 +17,7 @@ capture_date: "2026-11-22"
 *by H. P. Lovecraft for Hazel Heald*<br>
 *First published: Weird Tales vol. 25, no. 4 (April 1935): 478–496 (as “Out of the Eons”).*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/oa.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/oa.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/oa.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/oa.aspx). This copy was captured from the Internet Archive.
 
 (Ms. found among the effects of the late Richard H. Johnson, Ph.D., curator of the Cabot Museum of Archaeology, Boston, Mass.) I. It is not likely that anyone in Boston—or any alert reader elsewhere—will ever forget the strange affair of the Cabot Museum. The newspaper publicity given to that hellish mummy, the antique and terrible rumours vaguely linked with it, the morbid wave of interest and cult activities during 1932, and the frightful fate of the two intruders on December 1st of that year, all combined to form one of those classic mysteries which go down for generations as folklore and become the nuclei of whole cycles of horrific speculation. 
 

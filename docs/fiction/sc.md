@@ -17,7 +17,7 @@ capture_date: "2026-07-31"
 *by H. P. Lovecraft*<br>
 *First published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 46–47.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sc.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sc.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/sc.aspx). This copy was captured from the Internet Archive.
 
 “Now be good children” Said Mrs. Lee “While I am away & dont get into mischief”. Mr. & Mrs. Lee were going off for the day & To leave The Two children John 10 yrs old & Alice 2 yrs old “Yes” replied John 
 

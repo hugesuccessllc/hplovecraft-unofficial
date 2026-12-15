@@ -17,7 +17,7 @@ capture_date: "2026-07-31"
 *by H. P. Lovecraft*<br>
 *First published: The United Amateur, 17, No. 6 (July 1918), 111–12.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/atr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/philo/atr.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/atr.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/philo/atr.aspx). This copy was captured from the Internet Archive.
 
 To those who look beneath the surface, the present universal war drives home more than one anthropological truth in striking fashion; and of these verities none is more profound than that relating to the essential immutability of mankind and its instincts. 
 

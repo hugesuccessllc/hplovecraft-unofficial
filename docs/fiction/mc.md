@@ -17,7 +17,7 @@ capture_date: "2026-10-12"
 *by H. P. Lovecraft for Zealia Bishop*<br>
 *First published: Weird Tales vol. 33, no. 1 (January 1938 [1939]): 26–53.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mc.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mc.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/mc.aspx). This copy was captured from the Internet Archive.
 
 I. The drive toward Cape Girardeau had been through unfamiliar country; and as the late afternoon light grew golden and half-dreamlike I realised that I must have directions if I expected to reach the town before night. I did not care to be wandering about these bleak southern Missouri lowlands after dark, for roads were poor and the November cold rather formidable in an open roadster. Black clouds, too, were massing on the horizon; so I looked about among the long, grey and blue shadows that streaked the flat, brownish fields, hoping to glimpse some house where I might get the needed information. 
 

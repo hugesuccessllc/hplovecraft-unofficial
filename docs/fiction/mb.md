@@ -17,7 +17,7 @@ capture_date: "2026-08-17"
 *by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 7, no. 6 (June 1926): 805–810.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mb.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mb.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/mb.aspx). This copy was captured from the Internet Archive.
 
 Somewhere, to what remote and fearsome region I know not, Denys Barry has gone. I was with him the last night he lived among men, and heard his screams when the thing came to him; but all the peasants and police in County Meath could never find him, or the others, though they searched long and far. And now I shudder when I hear the frogs piping in swamps, or see the moon in lonely places. 
 

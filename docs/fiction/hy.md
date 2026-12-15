@@ -17,7 +17,7 @@ capture_date: "2026-10-02"
 *by H. P. Lovecraft*<br>
 *First published: The National Amateur vol. 45, no. 5 (May 1923): 1–3.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hy.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hy.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hy.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/hy.aspx). This copy was captured from the Internet Archive.
 
 To S. L. “Apropos of sleep, that sinister adventure of all our nights, we may say that men go to bed daily with an audacity that would be incomprehensible if we did not know that it is the result of ignorance of the danger.” —Baudelaire. May the merciful gods, if indeed there be such, guard those hours when no power of the will, or drug that the cunning of man devises, can keep me from the chasm of sleep. Death is merciful, for there is no return therefrom, but with him who has come back out of the nethermost chambers of night, haggard and knowing, peace rests nevermore. Fool that I was to plunge with such unsanctioned phrensy into mysteries no man was meant to penetrate; fool or god that _he_ was—my only friend, who led me and went before me, and who in the end passed into terrors which may yet be mine. 
 

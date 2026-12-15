@@ -17,7 +17,7 @@ capture_date: "2026-10-31"
 *by H. P. Lovecraft*<br>
 *First published: The Tryout vol. 10, no. 6 (November 1925): [3–17].*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/iv.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/iv.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/iv.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/iv.aspx). This copy was captured from the Internet Archive.
 
 Dedicated to C. W. Smith, from whose suggestion the central situation is taken. There is nothing more absurd, as I view it, than that conventional association of the homely and the wholesome which seems to pervade the psychology of the multitude. Mention a bucolic Yankee setting, a bungling and thick-fibred village undertaker, and a careless mishap in a tomb, and no average reader can be brought to expect more than a hearty albeit grotesque phase of comedy. God knows, though, that the prosy tale which George Birch’s death permits me to tell has in it aspects beside which some of our darkest tragedies are light. 
 

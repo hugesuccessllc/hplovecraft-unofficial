@@ -17,7 +17,7 @@ capture_date: "2026-12-07"
 *by C. M. Eddy, Jr. and H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 4, no. 2 (May-June-July 1924): 54–57.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ld.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ld.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ld.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/ld.aspx). This copy was captured from the Internet Archive.
 
 It is midnight. Before dawn they will find me and take me to a black cell where I shall languish interminably, while insatiable desires gnaw at my vitals and wither up my heart, till at last I become one with the dead that I love. 
 

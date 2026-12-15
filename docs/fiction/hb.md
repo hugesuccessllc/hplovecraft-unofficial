@@ -17,7 +17,7 @@ capture_date: "2026-07-31"
 *by H. P. Lovecraft for Hazel Heald*<br>
 *First published: Weird Tales vol. 29, no. 5 (May 1937): 596–606.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hb.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hb.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/hb.aspx). This copy was captured from the Internet Archive.
 
 When the state highway to Rutland is closed, travellers are forced to take the Stillwater road past Swamp Hollow. The scenery is superb in places, yet somehow the route has been unpopular for years. There is something depressing about it, especially near Stillwater itself. Motorists feel subtly uncomfortable about the tightly shuttered farmhouse on the knoll just north of the village, and about the white-bearded half-wit who haunts the old burying-ground on the south, apparently talking to the occupants of some of the graves. 
 

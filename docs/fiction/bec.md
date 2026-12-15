@@ -17,7 +17,7 @@ capture_date: "2026-08-17"
 *by R. H. Barlow with H. P. Lovecraft*<br>
 *First published: The Battle That Ended the Century. De Land, FL: R. H. Barlow, [1934]. [1–2].*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/bec.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/bec.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/bec.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/bec.aspx). This copy was captured from the Internet Archive.
 
 [Note: Barlow’s contributions are in brackets.] On the eve of the year 2001 a vast crowd of interested spectators were present amidst the romantic ruins of Cohen’s Garage, on the former site of New York, to witness a fistic encounter between two renowned champions of the strange-story firmament—Two-Gun Bob, the Terror of the Plains, and Knockout Bernie, the Wild Wolf of West Shokan. [The Wolf was fresh from his correspondence course in physical training, sold to him by Mr. Arthur Leeds.] Before the battle the auguries were determined by the venerated Thibetan Lama Bill Lum Li, who evoked the primal serpent-god of Valusia and found unmistakable signs of victory for both sides. Cream-puffs were inattentively vended by Wladislaw Brenryk—the partakers being treated by the official surgeons, Drs. D. H. Killer and M. Gin Brewery. 
 

@@ -17,7 +17,7 @@ capture_date: "2026-10-07"
 *by C. M. Eddy, Jr. with H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 3, no. 4 (April 1924): 72–75.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ge.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ge.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ge.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/ge.aspx). This copy was captured from the Internet Archive.
 
 I. Moon-madness? A touch of fever? I wish I could think so! But when I am alone after dark in the waste places where my wanderings take me, and hear across infinite voids the demon echoes of those screams and snarls, and that detestable crunching of bones, I shudder again at the memory of that eldritch night. 
 

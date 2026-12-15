@@ -17,7 +17,7 @@ capture_date: "2026-12-07"
 *by H. P. Lovecraft with Adolphe de Castro*<br>
 *First published: Weird Tales vol. 12, no. 5 (November 1928): 625–656.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lt.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/lt.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lt.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/lt.aspx). This copy was captured from the Internet Archive.
 
 I. Few persons know the inside of the Clarendon story, or even that there is an inside not reached by the newspapers. It was a San Francisco sensation in the days before the fire, both because of the panic and menace that kept it company, and because of its close linkage with the governor of the state. Governor Dalton, it will be recalled, was Clarendon’s best friend, and later married his sister. Neither Dalton nor Mrs. Dalton would ever discuss the painful affair, but somehow the facts have leaked out to a limited circle. But for that and for the years which have given a sort of vagueness and impersonality to the actors, one would still pause before probing into secrets so strictly guarded at the time. 
 

@@ -97,6 +97,9 @@ TITLES_ONLY_SECTIONS = %w[amatjour science travel].freeze
 WITHHELD_NOTE = "The poetry listing also includes “On the Creation of N----” (1912). It is not " \
                 "archived here, for obvious reasons."
 
+# Where readers can read about the original site going offline.
+OFFLINE_NOTE_URL = "https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/"
+
 # Where readers are sent to suggest changes: the generator, since docs/ is rebuilt from it.
 GENERATOR_URL = "https://github.com/hugesuccessllc/hplovecraft-unofficial"
 
@@ -413,7 +416,8 @@ def write_work(work)
   lines << meta.join("<br>\n") unless meta.empty?
   lines << ""
   details = work[:info_url] ? " [Publication details](#{work[:info_url]})." : ""
-  lines << "> **Original source:** [hplovecraft.com](#{work[:url]}), the author's own site, now offline.#{details} " \
+  lines << "> **Original source:** [hplovecraft.com](#{work[:url]}), the original site that published this text, " \
+           "[went offline](#{OFFLINE_NOTE_URL}) in December of 2026. We hope it returns, or has returned!#{details} " \
            "This copy was captured from the Internet Archive."
   lines << ""
   lines << work[:body]

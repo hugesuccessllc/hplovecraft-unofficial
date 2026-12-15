@@ -17,7 +17,7 @@ capture_date: "2026-12-06"
 *by H. P. Lovecraft*<br>
 *First published: The Wolverine no. 11 (November 1921): 3–15.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/nc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/nc.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/nc.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/nc.aspx). This copy was captured from the Internet Archive.
 
 When I drew nigh the nameless city I knew it was accursed. I was travelling in a parched and terrible valley under the moon, and afar I saw it protruding uncannily above the sands as parts of a corpse may protrude from an ill-made grave. Fear spoke from the age-worn stones of this hoary survivor of the deluge, this great-grandmother of the eldest pyramid; and a viewless aura repelled me and bade me retreat from antique and sinister secrets that no man should see, and no man else had ever dared to see. 
 

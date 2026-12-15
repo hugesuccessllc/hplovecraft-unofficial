@@ -17,7 +17,7 @@ capture_date: "2026-12-01"
 *by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 29, no. 1 (January 1937): 52–70.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/td.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/td.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/td.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/td.aspx). This copy was captured from the Internet Archive.
 
 I. It is true that I have sent six bullets through the head of my best friend, and yet I hope to shew by this statement that I am not his murderer. At first I shall be called a madman—madder than the man I shot in his cell at the Arkham Sanitarium. Later some of my readers will weigh each statement, correlate it with the known facts, and ask themselves how I could have believed otherwise than as I did after facing the evidence of that horror—that thing on the doorstep. 
 

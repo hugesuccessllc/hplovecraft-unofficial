@@ -17,7 +17,7 @@ capture_date: "2026-08-17"
 *by R. H. Barlow and H. P. Lovecraft*<br>
 *First published: The Californian vol. 3, no. 1 (Summer 1935): 3–7.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tas.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tas.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tas.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/tas.aspx). This copy was captured from the Internet Archive.
 
 I. Upon an eroded cliff-top rested the man, gazing far across the valley. Lying thus, he could see a great distance, but in all the sere expanse there was no visible motion. Nothing stirred the dusty plain, the disintegrated sand of long-dry river-beds, where once coursed the gushing streams of Earth’s youth. There was little greenery in this ultimate world, this final stage of mankind’s prolonged presence upon the planet. For unnumbered aeons the drought and sandstorms had ravaged all the lands. The trees and bushes had given way to small, twisted shrubs that persisted long through their sturdiness; but these, in turn, perished before the onslaught of coarse grasses and stringy, tough vegetation of strange evolution. 
 

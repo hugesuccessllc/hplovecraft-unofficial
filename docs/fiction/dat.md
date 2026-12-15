@@ -17,7 +17,7 @@ capture_date: "2026-07-31"
 *by H. P. Lovecraft for William Lumley*<br>
 *First published: Weird Tales vol. 31, no. 2 (February 1938): 152–166.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/dat.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/dat.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/dat.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/dat.aspx). This copy was captured from the Internet Archive.
 
 EDITOR’S NOTE: Alonzo Hasbrouck Typer of Kingston, N.Y., was last seen and recognised on April 17, 1908, around noon, at the Hotel Richmond in Batavia. He was the only survivor of an ancient Ulster County family, and was fifty-three years old at the time of his disappearance. 
 

@@ -17,7 +17,7 @@ capture_date: "2026-12-06"
 *by Duane W. Rimel and H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 29, no. 1 (January 1937): 95–102.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/di.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/di.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/di.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/di.aspx). This copy was captured from the Internet Archive.
 
 I awoke abruptly from a horrible dream and stared wildly about. Then, seeing the high, arched ceiling and the narrow stained windows of my friend’s room, a flood of uneasy revelation coursed over me; and I knew that all of Andrew’s hopes had been realized. I lay supine in a large bed, the posts of which reared upward in dizzy perspective; while on vast shelves about the chamber were the familiar books and antiques I was accustomed to seeing in that secluded corner of the crumbling and ancient mansion which had formed our joint home for many years. On a table by the wall stood a huge candelabrum of early workmanship and design, and the usual light window-curtains had been replaced by hangings of somber black, which took on a faint, ghostly luster in the dying light. 
 

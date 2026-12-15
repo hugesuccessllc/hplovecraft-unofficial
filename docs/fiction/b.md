@@ -17,7 +17,7 @@ capture_date: "2026-11-12"
 *by H. P. Lovecraft*<br>
 *First published: Leaves no. 2 (1938): 110–112.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/b.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/b.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/b.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/b.aspx). This copy was captured from the Internet Archive.
 
 My memories are very confused. There is even much doubt as to where they begin; for at times I feel appalling vistas of years stretching behind me, while at other times it seems as if the present moment were an isolated point in a grey, formless infinity. I am not even certain how I am communicating this message. While I know I am speaking, I have a vague impression that some strange and perhaps terrible mediation will be needed to bear what I say to the points where I wish to be heard. My identity, too, is bewilderingly cloudy. I seem to have suffered a great shock—perhaps from some utterly monstrous outgrowth of my cycles of unique, incredible experience. 
 

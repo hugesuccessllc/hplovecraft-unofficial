@@ -17,7 +17,7 @@ capture_date: "2026-12-01"
 *by H. P. Lovecraft*<br>
 *First published: Home Brew vol. 2, no. 6 (January, 1923): 4–10; vol. 3, no. 1 (February, 1923): 18–23; vol. 3, no. 2 (March, 1923): 31–37, 44; vol. 3, no. 3 (April, 1923): 35–42.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lf.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/lf.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lf.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/lf.aspx). This copy was captured from the Internet Archive.
 
 I. The Shadow on the Chimney There was thunder in the air on the night I went to the deserted mansion atop Tempest Mountain to find the lurking fear. I was not alone, for foolhardiness was not then mixed with that love of the grotesque and the terrible which has made my career a series of quests for strange horrors in literature and in life. With me were two faithful and muscular men for whom I had sent when the time came; men long associated with me in my ghastly explorations because of their peculiar fitness. 
 

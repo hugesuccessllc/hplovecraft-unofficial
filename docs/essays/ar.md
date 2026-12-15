@@ -17,7 +17,7 @@ capture_date: "2026-12-06"
 *by H. P. Lovecraft*<br>
 *First published: The Conservative, 1, No. 3 (October 1915), 3–6.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/ar.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/litcrit/ar.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/ar.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/litcrit/ar.aspx). This copy was captured from the Internet Archive.
 
 “Sed ubi plura nitent in carmine, non ego paucis Offendar maculis.”—_Horace._ The poetical tendency of the present and of the preceding century has been divided in a manner singularly curious. One loud and conspicuous faction of bards, giving way to the corrupt influences of a decaying general culture, seems to have abandoned all the proprieties of versification and reason in its mad scramble after sensational novelty; whilst the other and quieter school, constituting a more logical evolution from the poesy of the Georgian period, demands an accuracy of rhyme and metre unknown even to the polished artists of the age of Pope. 
 

@@ -17,7 +17,7 @@ capture_date: "2026-12-07"
 *by H. P. Lovecraft*<br>
 *First published: The United Amateur vol. 17, no. 2 (November 1917): 21–24.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/rdsj.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/rdsj.aspx). This copy was captured from the Internet Archive.
 
 The Privilege of Reminiscence, however rambling or tiresome, is one generally allow’d to the very aged; indeed, ’tis frequently by means of such Recollections that the obscure occurrences of History, and the lesser Anecdotes of the Great, are transmitted to Posterity. 
 

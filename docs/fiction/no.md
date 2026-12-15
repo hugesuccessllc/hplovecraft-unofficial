@@ -17,7 +17,7 @@ capture_date: "2026-07-31"
 *by R. H. Barlow with H. P. Lovecraft*<br>
 *First published: The Californian vol. 4, no. 3 (Winter 1936): [41]–56.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/no.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/no.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/no.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/no.aspx). This copy was captured from the Internet Archive.
 
 I went to Ellston Beach not only for the pleasures of sun and ocean, but to rest a weary mind. Since I knew no person in the little town, which thrives on summer vacationists and presents only blank windows during most of the year, there seemed no likelihood that I might be disturbed. This pleased me, for I did not wish to see anything but the expanse of pounding surf and the beach lying before my temporary home. 
 

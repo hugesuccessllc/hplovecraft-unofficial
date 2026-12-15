@@ -17,7 +17,7 @@ capture_date: "2026-07-31"
 *by H. P. Lovecraft*<br>
 *First published: The Conservative, 1, No. 2 (July 1915), 2–4.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/mr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/litcrit/mr.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/mr.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/litcrit/mr.aspx). This copy was captured from the Internet Archive.
 
 “Deteriores omnes sumus licentia.”—_Terence._ Of the various forms of decadence manifest in the poetical art of the present age, none strikes more harshly on our sensibilities than the alarming decline in that harmonious regularity of metre which adorned the poetry of our immediate ancestors. 
 

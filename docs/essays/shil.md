@@ -17,7 +17,7 @@ capture_date: "2026-12-05"
 *by H. P. Lovecraft*<br>
 *First published: The Recluse, No. 1 (1927), 23–59.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/shil.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/litcrit/shil.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/shil.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/litcrit/shil.aspx). This copy was captured from the Internet Archive.
 
 I. Introduction The oldest and strongest emotion of mankind is fear, and the oldest and strongest kind of fear is fear of the unknown. These facts few psychologists will dispute, and their admitted truth must establish for all time the genuineness and dignity of the weirdly horrible tale as a literary form. Against it are discharged all the shafts of a materialistic sophistication which clings to frequently felt emotions and external events, and of a naively insipid idealism which deprecates the aesthetic motive and calls for a didactic literature to uplift the reader toward a suitable degree of smirking optimism. But in spite of all this opposition the weird tale has survived, developed, and attained remarkable heights of perfection; founded as it is on a profound and elementary principle whose appeal, if not always universal, must necessarily be poignant and permanent to minds of the requisite sensitiveness. 
 

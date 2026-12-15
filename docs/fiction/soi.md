@@ -17,7 +17,7 @@ capture_date: "2026-12-05"
 *by H. P. Lovecraft*<br>
 *First published: The Shadow over Innsmouth. Everett, PA: Visionary Publishing Co., 1936. 13–72, 74–125, 127–42, 144–58.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/soi.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/soi.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/soi.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/soi.aspx). This copy was captured from the Internet Archive.
 
 I. During the winter of 1927–28 officials of the Federal government made a strange and secret investigation of certain conditions in the ancient Massachusetts seaport of Innsmouth. The public first learned of it in February, when a vast series of raids and arrests occurred, followed by the deliberate burning and dynamiting—under suitable precautions—of an enormous number of crumbling, worm-eaten, and supposedly empty houses along the abandoned waterfront. Uninquiring souls let this occurrence pass as one of the major clashes in a spasmodic war on liquor. 
 

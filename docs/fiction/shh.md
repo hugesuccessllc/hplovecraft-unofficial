@@ -17,7 +17,7 @@ capture_date: "2026-12-01"
 *by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 18, no. 3 (October 1931): 394–400.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/shh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/shh.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/shh.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/shh.aspx). This copy was captured from the Internet Archive.
 
 In the morning mist comes up from the sea by the cliffs beyond Kingsport. White and feathery it comes from the deep to its brothers the clouds, full of dreams of dank pastures and caves of leviathan. And later, in still summer rains on the steep roofs of poets, the clouds scatter bits of those dreams, that men shall not live without rumour of old, strange secrets, and wonders that planets tell planets alone in the night. When tales fly thick in the grottoes of tritons, and conches in seaweed cities blow wild tunes learned from the Elder Ones, then great eager mists flock to heaven laden with lore, and oceanward eyes on the rocks see only a mystic whiteness, as if the cliff’s rim were the rim of all earth, and the solemn bells of buoys tolled free in the aether of faery. 
 

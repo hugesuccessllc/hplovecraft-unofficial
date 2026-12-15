@@ -17,7 +17,7 @@ capture_date: "2026-10-22"
 *by H. P. Lovecraft*<br>
 *First published: The United Amateur vol. 20, no. 4 (March 1921): 59–60.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/eo.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/eo.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/eo.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/eo.aspx). This copy was captured from the Internet Archive.
 
 When the last days were upon me, and the ugly trifles of existence began to drive me to madness like the small drops of water that torturers let fall ceaselessly upon one spot of their victim’s body, I loved the irradiate refuge of sleep. In my dreams I found a little of the beauty I had vainly sought in life, and wandered through old gardens and enchanted woods. 
 

@@ -17,7 +17,7 @@ capture_date: "2026-09-18"
 *by H. P. Lovecraft for Hazel Heald*<br>
 *First published: Weird Tales vol. 22, no. 1 (July 1933): 49–68.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hm.aspx). This copy was captured from the Internet Archive.
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hm.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/hm.aspx). This copy was captured from the Internet Archive.
 
 I. It was languid curiosity which first brought Stephen Jones to Rogers’ Museum. Someone had told him about the queer underground place in Southwark Street across the river, where waxen things so much more horrible than the worst effigies at Madame Tussaud’s were shewn, and he had strolled in one April day to see how disappointing he would find it. Oddly, he was not disappointed. There was something different and distinctive here, after all. Of course, the usual gory commonplaces were present—Landru, Dr. Crippen, Madame Demers, Rizzio, Lady Jane Grey, endless maimed victims of war and revolution, and monsters like Gilles de Rais and Marquis de Sade—but there were other things which had made him breathe faster and stay till the ringing of the closing bell. The man who had fashioned this collection could be no ordinary mountebank. There was imagination—even a kind of diseased genius—in some of this stuff. 
 
