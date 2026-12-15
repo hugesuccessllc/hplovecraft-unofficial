@@ -8,9 +8,7 @@ title: "H. P. Lovecraft: Writings"
 
 # H. P. Lovecraft: Writings
 
-The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial](https://github.com/hugesuccessllc/hplovecraft-unofficial). Pull requests are welcome if you notice errors in the text, titles, or citations.
-
-An unofficial restoration of the writings section of hplovecraft.com, rebuilt from Internet Archive (Wayback Machine) captures. The original site was compromised, so this copy is text-first and styled minimally.
+An unofficial restoration of the writings section of hplovecraft.com, rebuilt from Internet Archive (Wayback Machine) captures. The original site was compromised, almost certainly using an exploit derived from [NemesIIS](https://nemesiis.org) by fuckheaded cretins who hate beauty and art. This copy is text-first and styled minimally.
 
 The snapshot requested was December 6, 2026. Where that capture has no copy of a page, the nearest available capture is used. Each work shows the date of its capture.
 
@@ -20,7 +18,7 @@ Currently included: fiction and poetry. Not yet included: amatjour, autobiog, de
 
 HPLovecraft-Unofficial is a temporary, emergency rescue operation begun on December 14, 2026, performed by [Huge Success, LLC](https://hugesuccess.org), the makers of [Podsothoth](https://podsothoth.club): A Lovecraft Book Club. We're all deeply indebted to Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com for many decades.
 
-Note that the original site was compromised, almost certainly using an exploit derived from [NemesIIS](https://nemesiis.org) by fuckheaded cretins who hate beauty and art.
+The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial](https://github.com/hugesuccessllc/hplovecraft-unofficial). Pull requests are welcome if you notice errors in the text, titles, or citations.
 
 ## Fiction
 

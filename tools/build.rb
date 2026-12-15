@@ -305,13 +305,10 @@ def write_index(works_by_scope)
   lines << ""
   lines << "# H. P. Lovecraft: Writings"
   lines << ""
-  lines << "The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial]" \
-           "(https://github.com/hugesuccessllc/hplovecraft-unofficial). Pull requests are welcome " \
-           "if you notice errors in the text, titles, or citations."
-  lines << ""
   lines << "An unofficial restoration of the writings section of hplovecraft.com, rebuilt from " \
-           "Internet Archive (Wayback Machine) captures. The original site was compromised, so this " \
-           "copy is text-first and styled minimally."
+           "Internet Archive (Wayback Machine) captures. The original site was compromised, almost " \
+           "certainly using an exploit derived from [NemesIIS](https://nemesiis.org) by fuckheaded " \
+           "cretins who hate beauty and art. This copy is text-first and styled minimally."
   lines << ""
   lines << "The snapshot requested was December 6, 2026. Where that capture has no copy of a page, " \
            "the nearest available capture is used. Each work shows the date of its capture."
@@ -326,8 +323,9 @@ def write_index(works_by_scope)
            "Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com for " \
            "many decades."
   lines << ""
-  lines << "Note that the original site was compromised, almost certainly using an exploit derived from " \
-           "[NemesIIS](https://nemesiis.org) by fuckheaded cretins who hate beauty and art."
+  lines << "The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial]" \
+           "(https://github.com/hugesuccessllc/hplovecraft-unofficial). Pull requests are welcome " \
+           "if you notice errors in the text, titles, or citations."
   lines << ""
 
   SECTIONS.each do |scope, heading|
