@@ -20,14 +20,9 @@ require "uri"
 ROOT = File.expand_path("..", __dir__)
 DOCS_DIR = File.join(ROOT, "docs")
 ARCHIVE_DIR = File.join(ROOT, "archive")
-SECTIONS = %w[fiction poetry essays letters].freeze
-# Where each section's URLs come from, matching SCOPE_SOURCES in tools/build.rb.
-SECTION_SOURCES = {
-  "fiction" => { manifest: "fiction" },
-  "poetry" => { manifest: "poetry" },
-  "essays" => { manifest: "rest", prefix: "/writings/texts/essays/", dedupe: true },
-  "letters" => { manifest: "rest", prefix: "/writings/texts/letters/", dedupe: true }
-}.freeze
+SECTIONS = %w[fiction poetry essays letters drawings].freeze
+# Which crawl manifest lists each section's works, matching SCOPE_SOURCES in tools/build.rb.
+SECTION_MANIFESTS = { "fiction" => "fiction", "poetry" => "poetry", "essays" => "essays", "letters" => "letters", "drawings" => "drawings" }.freeze
 LINK_PATTERN = /\[[^\]]*\]\(([^)\s]+)\)/
 
 # Fragment of the excluded poem's title. The full title is kept out of the repo on purpose.
@@ -106,11 +101,8 @@ end
 
 # ---- Counts against manifests ----
 SECTIONS.each do |section|
-  spec = SECTION_SOURCES.fetch(section)
-  urls = File.readlines(File.join(ARCHIVE_DIR, "manifest-#{spec[:manifest]}.txt"), chomp: true)
-             .select { |u| u.end_with?(".aspx") }
-  urls = urls.select { |u| URI(u).path.start_with?(spec[:prefix]) } if spec[:prefix]
-  expected = spec[:dedupe] ? urls.map { |u| URI(u).path.downcase }.uniq.size : urls.size
+  manifest = File.join(ARCHIVE_DIR, "manifest-#{SECTION_MANIFESTS.fetch(section)}.txt")
+  expected = File.readlines(manifest, chomp: true).count { |u| u.end_with?(".aspx") }
   built = Dir.glob(File.join(DOCS_DIR, section, "*.md")).size
   if built == expected
     passes += 1

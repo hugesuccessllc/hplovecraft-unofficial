@@ -3,13 +3,17 @@
 # Crawl hplovecraft.com writings from one Wayback snapshot, one scope at a time.
 #
 # Scopes:
-#   fiction  /writings/texts/fiction/                         (default)
-#   poetry   /writings/texts/poetry/                          (default)
-#   rest     everything else under /writings/, not fiction or poetry text
+#   fiction   /writings/texts/fiction/                        (default)
+#   poetry    /writings/texts/poetry/                         (default)
+#   essays    /writings/texts/essays/                         (default)
+#   letters   /writings/texts/letters/                        (default)
+#   info      publication-details pages for the works above   (default)
+#   sources   /writings/sources/, the book and edition catalogue
+#   rest      everything else under /writings/                (deferred; not run yet)
 #
 # Run from the repo root:
-#   bundle exec ruby tools/wayback_fetch.rb            # fiction and poetry
-#   bundle exec ruby tools/wayback_fetch.rb fiction    # one scope
+#   bundle exec ruby tools/wayback_fetch.rb            # the default scopes
+#   bundle exec ruby tools/wayback_fetch.rb essays     # one scope
 #   bundle exec ruby tools/wayback_fetch.rb rest       # later
 #
 # Outputs per scope: archive/manifest-<scope>.txt, archive/manifest-notes-<scope>.txt,
@@ -45,6 +49,17 @@ TEXTS_INDEX_PATH = "/writings/texts/"
 # Information pages for fiction and poetry, fetched by the info scope.
 INFO_FICTION_PATH = "/writings/fiction/"
 INFO_POETRY_PATH = "/writings/poetry/"
+SOURCES_PATH = "/writings/sources/"
+ESSAYS_PATH = "/writings/texts/essays/"
+LETTERS_PATH = "/writings/texts/letters/"
+# Data pages that hold the publication history of each essay, and link to it. They sit in
+# sections outside this run's scopes, so they are listed here. Keep in step with the links
+# on those pages (see publication_links in tools/build.rb).
+ESSAY_INFO_PAGES = %w[
+  /writings/litcrit/ar.aspx /writings/litcrit/dp.aspx /writings/litcrit/lc.aspx
+  /writings/litcrit/mr.aspx /writings/litcrit/nwwf.aspx /writings/litcrit/shil.aspx
+  /writings/philo/atr.aspx /writings/autobiog/cd.aspx
+].freeze
 
 # Each scope: where to start, and which paths to crawl.
 SCOPES = {
@@ -56,25 +71,46 @@ SCOPES = {
     start: "https://#{SITE_HOST}/writings/texts/",
     include: ->(path) { path.start_with?(POETRY_PATH) }
   },
-  # Information pages: one per fiction or poetry text, holding the publication history.
-  # Seeded from the fiction and poetry manifests, with no link-following.
+  "essays" => {
+    start: "https://#{SITE_HOST}/writings/texts/",
+    include: ->(path) { path.start_with?(ESSAYS_PATH) }
+  },
+  "letters" => {
+    start: "https://#{SITE_HOST}/writings/texts/",
+    include: ->(path) { path.start_with?(LETTERS_PATH) }
+  },
+  # Information pages, with no link-following. Seeded from the manifests of the works above:
+  # fiction and poetry info pages sit beside their texts, letter info pages sit under
+  # /writings/letters/. Essay publication details are on the data pages listed in ESSAY_INFO_PAGES.
   "info" => {
     seeds: lambda {
-      %w[fiction poetry].flat_map do |scope|
+      info = %w[fiction poetry letters].flat_map do |scope|
         File.readlines(File.join(ROOT, "archive", "manifest-#{scope}.txt"), chomp: true)
           .select { |u| u.end_with?(".aspx") }
           .map { |u| u.sub("/writings/texts/", "/writings/") }
       end
+      info + ESSAY_INFO_PAGES.map { |path| "https://#{SITE_HOST}#{path}" }
     },
     include: ->(_path) { false }
   },
-  # Everything else under /writings/. Fiction and poetry texts belong to their own scopes,
-  # and their information pages belong to the info scope, so none of those are re-fetched here.
+  # The single drawings page. No links are followed: its captions link to outside collections
+  # and to fiction pages that are already in their own scopes.
+  "drawings" => {
+    seeds: -> { ["https://#{SITE_HOST}/writings/drawings.aspx"] },
+    include: ->(_path) { false }
+  },
+  # Book and edition catalogue pages. Its own scope, deferred until the other sections are done.
+  "sources" => {
+    start: "https://#{SITE_HOST}/writings/sources/",
+    include: ->(path) { path.start_with?(SOURCES_PATH) }
+  },
+  # Everything else under /writings/. Deferred: none of these sections are built yet.
   "rest" => {
     start: "https://#{SITE_HOST}/writings/",
     include: lambda { |path|
       path.start_with?("/writings/") &&
-        !path.start_with?(FICTION_PATH, POETRY_PATH, INFO_FICTION_PATH, INFO_POETRY_PATH) &&
+        !path.start_with?(FICTION_PATH, POETRY_PATH, ESSAYS_PATH, LETTERS_PATH,
+                          INFO_FICTION_PATH, INFO_POETRY_PATH, SOURCES_PATH) &&
         path != TEXTS_INDEX_PATH
     }
   }

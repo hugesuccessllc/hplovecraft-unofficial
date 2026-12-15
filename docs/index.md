@@ -13,7 +13,7 @@ An unofficial restoration of the writings section of hplovecraft.com, rebuilt fr
 
 The snapshot requested was December 6, 2026. Where that capture has no copy of a page, the nearest available capture is used. Each work shows the date of its capture.
 
-Currently included: fiction, poetry, essays and letters. Not yet included: amatjour, derleth, drawings, favorites, manuscripts, quotes, readings, science, sources, travel.
+Currently included: fiction, poetry, essays, letters and drawings. Not yet included: derleth, favorites, manuscripts, quotes, readings, sources. Listed by title only, with no texts available: amatjour, science, travel.
 
 ## About this restoration
 
@@ -196,3 +196,7 @@ The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial](h
 
 - [Letter to Clark Ashton Smith, 27 November 1927](letters/1927-11-27-cas.html "First published: Selected Letters II: 1925–1929. By H. P. Lovecraft, Edited by August Derleth and Donald Wandrei. Sauk City, WI: Arkham House Publishers, Inc.; 1968; 201–202 (abridged)."), captured 2026-07-31 <sup>[original](https://www.hplovecraft.com/writings/texts/letters/1927-11-27-cas.aspx)</sup>
 - [Letter to the Gallomo (Alfred Galpin, Samuel Loveman, and Maurice W. Moe), 11 December 1919](letters/1919-12-11-glm.html "First published: Selected Letters I: 1911–1924. By H. P. Lovecraft, Edited by August Derleth and Donald Wandrei. Sauk City, WI: Arkham House Publishers, Inc.; 1965; 94–97 (abridged)."), captured 2026-07-31 <sup>[original](https://www.hplovecraft.com/writings/texts/letters/1919-12-11-glm.aspx)</sup>
+
+## Drawings
+
+- [Lovecraft’s Drawings](drawings/drawings.html), captured 2026-12-06 <sup>[original](https://www.hplovecraft.com/writings/drawings.aspx)</sup>
