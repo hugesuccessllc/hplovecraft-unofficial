@@ -19,7 +19,7 @@ The poetry listing also includes “On the Creation of N----” (1912). It is no
 
 ## About this restoration
 
-HPLovecraft-Unofficial is a temporary, emergency rescue operation begun on December 14, 2026, performed by [Huge Success, LLC](https://hugesuccess.org), the makers of [Podsothoth: A Lovecraft Book Club](https://podsothoth.club). We're all deeply indebted to Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com for many decades.
+HPLovecraft-Unofficial is a temporary, emergency rescue operation begun on December 14, 2026, performed by [Huge Success, LLC](https://hugesuccess.org), the makers of [Podsothoth: A Lovecraft Book Club](https://podsothoth.club). We're all deeply indebted to Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com and its invaluable content for many decades.
 
 The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial](https://github.com/hugesuccessllc/hplovecraft-unofficial). Pull requests are welcome if you notice errors in the text, titles, or citations.
 
