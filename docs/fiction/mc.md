@@ -14,6 +14,9 @@ capture_date: "2026-10-12"
 # Medusa’s Coil
 
 *by H. P. Lovecraft for Zealia Bishop*
+*First published: Weird Tales vol. 33, no. 1 (January 1938 [1939]): 26–53.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mc.aspx). This copy was captured from the Internet Archive.
 
 I. The drive toward Cape Girardeau had been through unfamiliar country; and as the late afternoon light grew golden and half-dreamlike I realised that I must have directions if I expected to reach the town before night. I did not care to be wandering about these bleak southern Missouri lowlands after dark, for roads were poor and the November cold rather formidable in an open roadster. Black clouds, too, were massing on the horizon; so I looked about among the long, grey and blue shadows that streaked the flat, brownish fields, hoping to glimpse some house where I might get the needed information. 
 
@@ -396,3 +399,7 @@ More I did not intimate, for I felt that the de Russys, with their proudly cheri
 Nor was it right that the neighbours should know that other horror which my strange host of the night could not bring himself to tell me—that horror which he must have learned, as I learned it, from details in the lost masterpiece of poor Frank Marsh. 
 
 It would be too hideous if they knew that the one-time heiress of Riverside—the accursed gorgon or lamia whose hateful crinkly coil of serpent-hair must even now be brooding and twining vampirically around an artist’s skeleton in a lime-packed grave beneath a charred foundation—was faintly, subtly, yet to the eyes of genius unmistakably the scion of Zimbabwe’s most primal grovellers. No wonder she owned a link with that old witch-woman Sophonisba—for, though in deceitfully slight proportion, Marceline was a negress.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-12. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

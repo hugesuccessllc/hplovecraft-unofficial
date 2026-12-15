@@ -14,6 +14,9 @@ capture_date: "2026-12-09"
 # He
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 8, no. 3 (September 1926): 373–380.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/he.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/he.aspx). This copy was captured from the Internet Archive.
 
 I saw him on a sleepless night when I was walking desperately to save my soul and my vision. My coming to New York had been a mistake; for whereas I had looked for poignant wonder and inspiration in the teeming labyrinths of ancient streets that twist endlessly from forgotten courts and squares and waterfronts to courts and squares and waterfronts equally forgotten, and in the Cyclopean modern towers and pinnacles that rise blackly Babylonian under waning moons, I had found instead only a sense of horror and oppression which threatened to master, paralyse, and annihilate me. 
 
@@ -84,3 +87,7 @@ About me in my exhaustion I could see only strange walls and windows and old gam
 The man who found me said that I must have crawled a long way despite my broken bones, for a trail of blood stretched off as far as he dared look. The gathering rain soon effaced this link with the scene of my ordeal, and reports could state no more than that I had appeared from a place unknown, at the entrance of a little black court off Perry Street. 
 
 I never sought to return to those tenebrous labyrinths, nor would I direct any sane man thither if I could. Of who or what that ancient creature was, I have no idea; but I repeat that the city is dead and full of unsuspected horrors. Whither _he_ has gone, I do not know; but I have gone home to the pure New England lanes up which fragrant sea-winds sweep at evening.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-09. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

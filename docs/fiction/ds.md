@@ -14,6 +14,9 @@ capture_date: "2026-12-02"
 # The Doom That Came to Sarnath
 
 *by H. P. Lovecraft*
+*First published: The Scot no. 44 (June 1920): 90–98.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ds.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ds.aspx). This copy was captured from the Internet Archive.
 
 There is in the land of Mnar a vast still lake that is fed by no stream and out of which no stream flows. Ten thousand years ago there stood by its shore the mighty city of Sarnath, but Sarnath stands there no more. 
 
@@ -48,3 +51,7 @@ Then, close to the hour of midnight, all the bronze gates of Sarnath burst open 
 Through all the land of Mnar and the lands adjacent spread the tales of those who had fled from Sarnath, and caravans sought that accursed city and its precious metals no more. It was long ere any traveller went thither, and even then only the brave and adventurous young men of distant Falona dared make the journey; adventurous young men of yellow hair and blue eyes, who are no kin to the men of Mnar. These men indeed went to the lake to view Sarnath; but though they found the vast still lake itself, and the grey rock Akurion which rears high above it near the shore, they beheld not the wonder of the world and pride of all mankind. Where once had risen walls of 300 cubits and towers yet higher, now stretched only the marshy shore, and where once had dwelt fifty millions of men now crawled only the detestable green water-lizard. Not even the mines of precious metal remained, for DOOM had come to Sarnath. 
 
 But half buried in the rushes was spied a curious green idol of stone; an exceedingly ancient idol coated with seaweed and chiselled in the likeness of Bokrug, the great water-lizard. That idol, enshrined in the high temple at Ilarnek, was subsequently worshipped beneath the gibbous moon throughout the land of Mnar.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-02. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

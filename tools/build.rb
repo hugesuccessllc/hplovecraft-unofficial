@@ -149,6 +149,36 @@ def tidy(markdown, mode)
   text.gsub(/\n{3,}/, "\n\n").strip
 end
 
+MONTHS = %w[January February March April May June July August September October November December].freeze
+
+# The first entry in a work's "Publication History" list, as "Venue, Month Year".
+# The information page lists the first publication first. Returns nil if it can't be read.
+def first_publication(info_html)
+  doc = Nokogiri::HTML(info_html)
+  heading = doc.xpath("//h3[contains(normalize-space(.), 'Publication History')]").first
+  return nil unless heading
+
+  item = heading.xpath("following::ul[1]/li[1]").first
+  return nil unless item
+
+  text = item.text.gsub(/\s+/, " ").strip
+  venue = item.at_xpath("./i")&.text&.strip
+  venue ||= text.split(/[.(]/, 2).first.to_s.split(/[,:]/).first.to_s.strip
+
+  month_year = text.match(/(#{MONTHS.join("|")})\W{0,3}\s*(1[89]\d\d|20\d\d)/)
+  date = if month_year
+           "#{month_year[1]} #{month_year[2]}"
+         else
+           text[/\b(1[89]\d\d|20\d\d)\b/]
+         end
+
+  short = [venue, date].reject { |part| part.nil? || part.empty? }.join(", ")
+  return nil if short.empty?
+
+  # short: "Weird Tales, April 1929" for the work page. full: the citation as the original lists it.
+  { short: short, full: text }
+end
+
 def convert_work(scope, url, captures, warnings)
   stem = stem_for(url)
   raw_file = File.join(RAW_DIR, "#{stem}.html")
@@ -172,13 +202,34 @@ def convert_work(scope, url, captures, warnings)
 
   stamp = captures.fetch(url, SNAPSHOT)
   slug = stem.sub("writings__texts__#{scope}__", "")
+
+  # The information page sits beside the text: /writings/texts/fiction/x.aspx -> /writings/fiction/x.aspx
+  info_url = url.sub("/writings/texts/", "/writings/")
+  info_file = File.join(RAW_DIR, "#{stem_for(info_url)}.html")
+  first_published = nil
+  first_citation = nil
+  if File.exist?(info_file)
+    publication = first_publication(File.read(info_file, encoding: "UTF-8"))
+    if publication
+      first_published = publication[:short]
+      first_citation = publication[:full]
+    else
+      warnings << "no first publication found: #{info_url}"
+    end
+  else
+    warnings << "information page not captured: #{info_url}"
+  end
+
   {
     scope: scope,
     slug: slug,
     title: title,
     author: author,
     url: url,
+    info_url: info_url,
     stamp: stamp,
+    first_published: first_published,
+    first_citation: first_citation,
     body: body
   }
 end
@@ -205,8 +256,18 @@ def write_work(work)
   lines << "# #{work[:title]}"
   lines << ""
   lines << "*by #{work[:author]}*" if work[:author]
-  lines << "" if work[:author]
+  lines << "*First published: #{work[:first_citation]}*" if work[:first_citation]
+  lines << ""
+  lines << "> **Original source:** [hplovecraft.com](#{work[:url]}), the author's own site, now offline. " \
+           "[Publication details](#{work[:info_url]}). This copy was captured from the Internet Archive."
+  lines << ""
   lines << work[:body]
+  lines << ""
+  lines << "---"
+  lines << ""
+  lines << "This text was captured from the Wayback Machine (Internet Archive), capture dated " \
+           "#{capture_date(work[:stamp])}. The original site, hplovecraft.com, was collected and published " \
+           "by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him."
   lines << ""
 
   File.write(File.join(dir, "#{work[:slug]}.md"), lines.join("\n"))
@@ -228,13 +289,27 @@ def write_index(works_by_scope)
   lines << ""
   lines << "Currently included: fiction and poetry texts. Other sections are not yet included."
   lines << ""
+  lines << "## About this restoration"
+  lines << ""
+  lines << "HPLovecraft-Unofficial is a temporary, emergency rescue operation begun on December 14, 2026, " \
+           "performed by [Huge Success, LLC](https://hugesuccess.org), the makers of " \
+           "[Podsothoth](https://podsothoth.club): A Lovecraft Book Club. We're all deeply indebted to " \
+           "Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com for " \
+           "many decades."
+  lines << ""
+  lines << "Note that the original site was compromised, almost certainly using an exploit derived from " \
+           "[NemesIIS](https://nemesiis.org) by fuckheaded cretins who hate beauty and art."
+  lines << ""
 
   SECTIONS.each do |scope, heading|
     works = works_by_scope.fetch(scope, []).sort_by { |w| w[:title].downcase }
     lines << "## #{heading}"
     lines << ""
     works.each do |w|
-      lines << "- [#{w[:title]}](#{scope}/#{w[:slug]}.html), captured #{capture_date(w[:stamp])}"
+      line = "- [#{w[:title]}](#{scope}/#{w[:slug]}.html), captured #{capture_date(w[:stamp])}"
+      line += "; first published: #{w[:first_citation]}" if w[:first_citation]
+      line += " [original](#{w[:url]})"
+      lines << line
     end
     lines << ""
   end

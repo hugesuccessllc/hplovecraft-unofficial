@@ -14,6 +14,9 @@ capture_date: "2026-12-06"
 # The Nameless City
 
 *by H. P. Lovecraft*
+*First published: The Wolverine no. 11 (November 1921): 3–15.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/nc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/nc.aspx). This copy was captured from the Internet Archive.
 
 When I drew nigh the nameless city I knew it was accursed. I was travelling in a parched and terrible valley under the moon, and afar I saw it protruding uncannily above the sands as parts of a corpse may protrude from an ill-made grave. Fear spoke from the age-worn stones of this hoary survivor of the deluge, this great-grandmother of the eldest pyramid; and a viewless aura repelled me and bade me retreat from antique and sinister secrets that no man should see, and no man else had ever dared to see. 
 
@@ -78,3 +81,7 @@ Only the grim brooding desert gods know what really took place—what indescriba
 I have said that the fury of the rushing blast was infernal—cacodaemoniacal—and that its voices were hideous with the pent-up viciousness of desolate eternities. Presently those voices, while still chaotic before me, seemed to my beating brain to take articulate form behind me; and down there in the grave of unnumbered aeon-dead antiquities, leagues below the dawn-lit world of men, I heard the ghastly cursing and snarling of strange-tongued fiends. Turning, I saw outlined against the luminous aether of the abyss what could not be seen against the dusk of the corridor—a nightmare horde of rushing devils; hate-distorted, grotesquely panoplied, half-transparent; devils of a race no man might mistake—the crawling reptiles of the nameless city. 
 
 And as the wind died away I was plunged into the ghoul-peopled blackness of earth’s bowels; for behind the last of the creatures the great brazen door clanged shut with a deafening peal of metallic music whose reverberations swelled out to the distant world to hail the rising sun as Memnon hails it from the banks of the Nile.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

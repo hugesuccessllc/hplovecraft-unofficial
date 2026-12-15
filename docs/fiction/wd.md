@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # Winged Death
 
 *by H. P. Lovecraft with Hazel Heald*
+*First published: Weird Tales vol. 23, no. 3 (March 1934): 299–315.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/wd.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/wd.aspx). This copy was captured from the Internet Archive.
 
 I. The Orange Hotel stands in High Street near the railway station in Bloemfontein, South Africa. On Sunday, January 24, 1932, four men sat shivering from terror in a room on its third floor. One was George C. Titteridge, proprietor of the hotel; another was police constable Ian De Witt of the Central Station; a third was Johannes Bogaert, the local coroner; the fourth, and apparently the least disorganised of the group, was Dr. Cornelius Van Keulen, the coroner’s physician. 
 
@@ -218,3 +221,7 @@ For beyond a doubt these inky smudges formed definite letters of the alphabet—
 “SEE MY JOURNAL—_IT_ GOT ME FIRST—I DIED—THEN I SAW I WAS IN _IT_—THE BLACKS ARE RIGHT—STRANGE POWERS IN NATURE—NOW I WILL DROWN WHAT IS LEFT—” 
 
 Presently, amidst the puzzled hush that followed, Dr. Van Keulen commenced reading aloud from the worn leather journal.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

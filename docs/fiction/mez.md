@@ -14,6 +14,9 @@ capture_date: "2026-12-07"
 # The Music of Erich Zann
 
 *by H. P. Lovecraft*
+*First published: The National Amateur vol. 44, no. 4 (March 1922): 38–39, 40.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mez.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mez.aspx). This copy was captured from the Internet Archive.
 
 I have examined maps of the city with the greatest care, yet have never again found the Rue d’Auseil. These maps have not been modern maps alone, for I know that names change. I have, on the contrary, delved deeply into all the antiquities of the place; and have personally explored every region, of whatever name, which could possibly answer to the street I knew as the Rue d’Auseil. But despite all I have done it remains an humiliating fact that I cannot find the house, the street, or even the locality, where, during the last months of my impoverished life as a student of metaphysics at the university, I heard the music of Erich Zann. 
 
@@ -66,3 +69,7 @@ He did not respond, and still the viol shrieked on without slackening. I moved m
 Leaping, floating, flying down those endless stairs through the dark house; racing mindlessly out into the narrow, steep, and ancient street of steps and tottering houses; clattering down steps and over cobbles to the lower streets and the putrid canyon-walled river; panting across the great dark bridge to the broader, healthier streets and boulevards we know; all these are terrible impressions that linger with me. And I recall that there was no wind, and that the moon was out, and that all the lights of the city twinkled. 
 
 Despite my most careful searches and investigations, I have never since been able to find the Rue d’Auseil. But I am not wholly sorry; either for this or for the loss in undreamable abysses of the closely written sheets which alone could have explained the music of Erich Zann.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

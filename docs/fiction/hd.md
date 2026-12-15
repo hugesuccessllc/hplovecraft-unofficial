@@ -14,6 +14,9 @@ capture_date: "2026-12-10"
 # The Haunter of the Dark
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 28, no. 5 (December 1936): 538–553.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hd.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hd.aspx). This copy was captured from the Internet Archive.
 
 (Dedicated to Robert Bloch) I have seen the dark universe yawning 
 
@@ -202,3 +205,7 @@ The entries after the failure of the lights were highly disjointed, and legible 
 “I am Robert Blake, but I see the tower in the dark. There is a monstrous odour&nbsp;.&nbsp;.&nbsp;. senses transfigured&nbsp;.&nbsp;.&nbsp;. boarding at that tower window cracking and giving way.&nbsp;.&nbsp;.&nbsp;. Iä&nbsp;.&nbsp;.&nbsp;. ngai&nbsp;.&nbsp;.&nbsp;. ygg.&nbsp;.&nbsp;.&nbsp;. 
 
 “I see it—coming here—hell-wind—titan blur—black wings—Yog-Sothoth save me—the three-lobed burning eye.&nbsp;.&nbsp;.&nbsp;.”
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-10. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

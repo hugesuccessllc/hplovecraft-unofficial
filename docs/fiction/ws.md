@@ -14,6 +14,9 @@ capture_date: "2026-10-05"
 # The White Ship
 
 *by H. P. Lovecraft*
+*First published: The United Amateur vol. 19, no. 2 (November 1919): 30–33.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ws.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ws.aspx). This copy was captured from the Internet Archive.
 
 I am Basil Elton, keeper of the North Point light that my father and grandfather kept before me. Far from the shore stands the grey lighthouse, above sunken slimy rocks that are seen when the tide is low, but unseen when the tide is high. Past that beacon for a century have swept the majestic barques of the seven seas. In the days of my grandfather there were many; in the days of my father not so many; and now there are so few that I sometimes feel strangely alone, as though I were the last man on our planet. 
 
@@ -50,3 +53,7 @@ Out of that crash came darkness, and I heard the shrieking of men and of things 
 And in the later watches of the night, when I went within the tower, I saw on the wall a calendar which still remained as when I had left it at the hour I sailed away. With the dawn I descended the tower and looked for wreckage upon the rocks, but what I found was only this: a strange dead bird whose hue was as of the azure sky, and a single shattered spar, of a whiteness greater than that of the wave-tips or of the mountain snow. 
 
 And thereafter the ocean told me its secrets no more; and though many times since has the moon shone full and high in the heavens, the White Ship from the South came never again.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-05. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

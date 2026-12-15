@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Night Ocean
 
 *by R. H. Barlow with H. P. Lovecraft*
+*First published: The Californian vol. 4, no. 3 (Winter 1936): [41]–56.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/no.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/no.aspx). This copy was captured from the Internet Archive.
 
 I went to Ellston Beach not only for the pleasures of sun and ocean, but to rest a weary mind. Since I knew no person in the little town, which thrives on summer vacationists and presents only blank windows during most of the year, there seemed no likelihood that I might be disturbed. This pleased me, for I did not wish to see anything but the expanse of pounding surf and the beach lying before my temporary home. 
 
@@ -114,3 +117,7 @@ So the night passed, and with it began the ebbing of that strangeness—a strang
 Even yet I do not know why the ocean holds such a fascination for me. But then, perhaps none of us can solve those things—they exist in defiance of all explanation. There are men, and wise men, who do not like the sea and its lapping surf on yellow shores; and they think us strange who love the mystery of the ancient and unending deep. Yet for me there is a haunting and inscrutable glamour in all the ocean’s moods. It is in the melancholy silver foam beneath the moon’s waxen corpse; it hovers over the silent and eternal waves that beat on naked shores; it is there when all is lifeless save for unknown shapes that glide through sombre depths. And when I behold the awesome billows surging in endless strength, there comes upon me an ecstasy akin to fear; so that I must abase myself before this mightiness, that I may not hate the clotted waters and their overwhelming beauty. 
 
 Vast and lonely is the ocean, and even as all things came from it, so shall they return thereto. In the shrouded depths of time none shall reign upon the earth, nor shall any motion be, save in the eternal waters. And these shall beat on dark shores in thunderous foam, though none shall remain in that dying world to watch the cold light of the enfeebled moon playing on the swirling tides and coarse-grained sand. On the deep’s margin shall rest only a stagnant foam, gathering about the shells and bones of perished shapes that dwelt within the waters. Silent, flabby things will toss and roll along empty shores, their sluggish life extinct. Then all shall be dark, for at last even the white moon on the distant waves shall wink out. Nothing shall be left, neither above nor below the sombre waters. And until that last millennium, as after it, the sea will thunder and toss throughout the dismal night.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

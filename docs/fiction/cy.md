@@ -14,6 +14,9 @@ capture_date: "2026-11-25"
 # The Curse of Yig
 
 *by H. P. Lovecraft for Zealia Bishop*
+*First published: Weird Tales vol. 14, no. 5 (November 1929): 625–636.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cy.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cy.aspx). This copy was captured from the Internet Archive.
 
 In 1925 I went into Oklahoma looking for snake lore, and I came out with a fear of snakes that will last me the rest of my life. I admit it is foolish, since there are natural explanations for everything I saw and heard, but it masters me none the less. If the old story had been all there was to it, I would not have been so badly shaken. My work as an American Indian ethnologist has hardened me to all kinds of extravagant legendry, and I know that simple white people can beat the redskins at their own game when it comes to fanciful inventions. But I can’t forget what I saw with my own eyes at the insane asylum in Guthrie. 
 
@@ -190,3 +193,7 @@ I interrupted with a start.
 McNeill spoke gravely. 
 
 “_That_ is what was born to her three-quarters of a year afterward. There were three more of them—two were even worse—but this is the only one that lived.”
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-25. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-11-16"
 # The Dreams in the Witch House
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 22, no. 1 (July 1933): 86–111.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/dwh.aspx). This copy was captured from the Internet Archive.
 
 Whether the dreams brought on the fever or the fever brought on the dreams Walter Gilman did not know. Behind everything crouched the brooding, festering horror of the ancient town, and of the mouldy, unhallowed garret gable where he wrote and studied and wrestled with figures and formulae when he was not tossing on the meagre iron bed. His ears were growing sensitive to a preternatural and intolerable degree, and he had long ago stopped the cheap mantel clock whose ticking had come to seem like a thunder of artillery. At night the subtle stirring of the black city outside, the sinister scurrying of rats in the wormy partitions, and the creaking of hidden timbers in the centuried house, were enough to give him a sense of strident pandemonium. The darkness always teemed with unexplained sound—and yet he sometimes shook with fear lest the noises he heard should subside and allow him to hear certain other, fainter, noises which he suspected were lurking behind them. 
 
@@ -220,3 +223,7 @@ When the slanting wall of Gilman’s room was torn out, the once sealed triangul
 In the midst of this debris, wedged between a fallen plank and a cluster of cemented bricks from the ruined chimney, was an object destined to cause more bafflement, veiled fright, and openly superstitious talk in Arkham than anything else discovered in the haunted and accursed building. This object was the partly crushed skeleton of a huge, diseased rat, whose abnormalities of form are still a topic of debate and source of singular reticence among the members of Miskatonic’s department of comparative anatomy. Very little concerning this skeleton has leaked out, but the workmen who found it whisper in shocked tones about the long, brownish hairs with which it was associated. 
 
 The bones of the tiny paws, it is rumoured, imply prehensile characteristics more typical of a diminutive monkey than of a rat; while the small skull with its savage yellow fangs is of the utmost anomalousness, appearing from certain angles like a miniature, monstrously degraded parody of a human skull. The workmen crossed themselves in fright when they came upon this blasphemy, but later burned candles of gratitude in St. Stanislaus’ Church because of the shrill, ghostly tittering they felt they would never hear again.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-16. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

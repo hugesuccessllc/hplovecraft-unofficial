@@ -14,6 +14,9 @@ capture_date: "2026-11-08"
 # Pickman’s Model
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 10, no. 4 (October 1927): 505–514.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/pm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/pm.aspx). This copy was captured from the Internet Archive.
 
 You needn’t think I’m crazy, Eliot—plenty of others have queerer prejudices than this. Why don’t you laugh at Oliver’s grandfather, who won’t ride in a motor? If I don’t like that damned subway, it’s my own business; and we got here more quickly anyhow in the taxi. We’d have had to walk up the hill from Park Street if we’d taken the car. 
 
@@ -106,3 +109,7 @@ Yes, that paper was the reason I dropped Pickman; Richard Upton Pickman, the gre
 Don’t ask me to explain or even conjecture about what I burned. Don’t ask me, either, what lay behind that mole-like scrambling Pickman was so keen to pass off as rats. There are secrets, you know, which might have come down from old Salem times, and Cotton Mather tells even stranger things. You know how damned life-like Pickman’s paintings were—how we all wondered where he got those faces. 
 
 Well—that paper wasn’t a photograph of any background, after all. What it shewed was simply the monstrous being he was painting on that awful canvas. It was the model he was using—and its background was merely the wall of the cellar studio in minute detail. But by God, Eliot, _it was a photograph from life._
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-08. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

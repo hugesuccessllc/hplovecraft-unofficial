@@ -14,6 +14,9 @@ capture_date: "2026-12-06"
 # The Disinterment
 
 *by Duane W. Rimel and H. P. Lovecraft*
+*First published: Weird Tales vol. 29, no. 1 (January 1937): 95–102.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/di.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/di.aspx). This copy was captured from the Internet Archive.
 
 I awoke abruptly from a horrible dream and stared wildly about. Then, seeing the high, arched ceiling and the narrow stained windows of my friend’s room, a flood of uneasy revelation coursed over me; and I knew that all of Andrew’s hopes had been realized. I lay supine in a large bed, the posts of which reared upward in dizzy perspective; while on vast shelves about the chamber were the familiar books and antiques I was accustomed to seeing in that secluded corner of the crumbling and ancient mansion which had formed our joint home for many years. On a table by the wall stood a huge candelabrum of early workmanship and design, and the usual light window-curtains had been replaced by hangings of somber black, which took on a faint, ghostly luster in the dying light. 
 
@@ -88,3 +91,7 @@ When the sun has risen, I shall go to the ancient well beneath the old willow tr
 I know now why Andrews was so secretive in his actions; so damnably gloating in his attitude toward me after my artificial death. He had meant me for a specimen all the time—a specimen of his greatest feat of surgery, his masterpiece of unclean witchery&nbsp;.&nbsp;.&nbsp;. an example of perverted artistry for him alone to see. Where Andrews obtained that _other_ with which I lay accursed in his moldering mansion I shall probably never know; but I am afraid that it was brought from Haiti along with his fiendish medicine. At least these long hairy arms and horrible short legs are alien to me&nbsp;.&nbsp;.&nbsp;. alien to all natural and sane laws of mankind. The thought that I shall be tortured with that _other_ during the rest of my brief existence is another hell. 
 
 Now I can but wish for that which once was mine; that which every man blessed of God ought to have at death; that which I saw in that awful moment in the ancient burial ground when I raised the lid on the coffin—my own shrunken, decayed, and headless body.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

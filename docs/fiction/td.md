@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # The Thing on the Doorstep
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 29, no. 1 (January 1937): 52–70.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/td.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/td.aspx). This copy was captured from the Internet Archive.
 
 I. It is true that I have sent six bullets through the head of my best friend, and yet I hope to shew by this statement that I am not his murderer. At first I shall be called a madman—madder than the man I shot in his cell at the Arkham Sanitarium. Later some of my readers will weigh each statement, correlate it with the known facts, and ask themselves how I could have believed otherwise than as I did after facing the evidence of that horror—that thing on the doorstep. 
 
@@ -204,3 +207,7 @@ It was only afterward that I read the last half of this paper, for I had fainted
 The butler, tougher-fibred than I, did not faint at what met him in the hall in the morning. Instead, he telephoned the police. When they came I had been taken upstairs to bed, but the—other mass—lay where it had collapsed in the night. The men put handkerchiefs to their noses. 
 
 What they finally found inside Edward’s oddly assorted clothes was mostly liquescent horror. There were bones, too—and a crushed-in skull. Some dental work positively identified the skull as Asenath’s.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

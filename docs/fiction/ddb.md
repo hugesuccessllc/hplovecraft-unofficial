@@ -14,6 +14,9 @@ capture_date: "2026-11-12"
 # Deaf, Dumb, and Blind
 
 *by C. M. Eddy, Jr. and H. P. Lovecraft*
+*First published: Weird Tales vol. 5, no. 4 (April 1925): 25–30, 177–179.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ddb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ddb.aspx). This copy was captured from the Internet Archive.
 
 A little after noon on the twenty-eighth day of June, 1924, Dr. Morehouse stopped his machine before the Tanner place and four men alighted. The stone building, in perfect repair and freshness, stood near the road, and but for the swamp in the rear it would have possessed no trace of dark suggestion. The spotless white doorway was visible across a trim lawn for some distance down the road; and as the doctor’s party approached, it could be seen that the heavy portal yawned wide open. Only the screen door was closed. The proximity of the house had imposed a kind of nervous silence on the four men, for what lurked therein could only be imagined with vague terror. This terror underwent a marked abatement when the explorers heard distinctly the sound of Richard Blake’s typewriter. 
 
@@ -88,3 +91,7 @@ It is dark \*&nbsp;\*&nbsp;\* not the darkness that is part of years of blindnes
 I see \*&nbsp;\*&nbsp;\* _spes mea Christus!_ \*&nbsp;\*&nbsp;\* it is the end \*&nbsp;\*&nbsp;\* \*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\* 
 
 _Not for mortal mind is any resisting of force beyond human imagination. Not for immortal spirit is any conquering of that which hath probed the depths and made of immortality a transient moment. The end? Nay! It is but the blissful beginning.&nbsp;.&nbsp;.&nbsp;._
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-12. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

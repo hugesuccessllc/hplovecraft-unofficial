@@ -14,6 +14,9 @@ capture_date: "2026-10-31"
 # The Statement of Randolph Carter
 
 *by H. P. Lovecraft*
+*First published: The Vagrant no. 13 (May 1920): 41–48.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/src.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/src.aspx). This copy was captured from the Internet Archive.
 
 I repeat to you, gentlemen, that your inquisition is fruitless. Detain me here forever if you will; confine or execute me if you must have a victim to propitiate the illusion you call justice; but I can say no more than I have said already. Everything that I can remember, I have told with perfect candour. Nothing has been distorted or concealed, and if anything remains vague, it is only because of the dark cloud which has come over my mind—that cloud and the nebulous nature of the horrors which brought it upon me. 
 
@@ -68,3 +71,7 @@ After that was silence. I know not how many interminable aeons I sat stupefied; 
 And then there came to me the crowning horror of all—the unbelievable, unthinkable, almost unmentionable thing. I have said that aeons seemed to elapse after Warren shrieked forth his last despairing warning, and that only my own cries now broke the hideous silence. But after a while there was a further clicking in the receiver, and I strained my ears to listen. Again I called down, “Warren, are you there?”, and in answer heard the _thing_ which has brought this cloud over my mind. I do not try, gentlemen, to account for that _thing_—that voice—nor can I venture to describe it in detail, since the first words took away my consciousness and created a mental blank which reaches to the time of my awakening in the hospital. Shall I say that the voice was deep; hollow; gelatinous; remote; unearthly; inhuman; disembodied? What shall I say? It was the end of my experience, and is the end of my story. I heard it, and knew no more. Heard it as I sat petrified in that unknown cemetery in the hollow, amidst the crumbling stones and the falling tombs, the rank vegetation and the miasmal vapours. Heard it well up from the innermost depths of that damnable open sepulchre as I watched amorphous, necrophagous shadows dance beneath an accursed waning moon. And this is what it said: 
 
 _“YOU FOOL, WARREN IS DEAD!”_
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

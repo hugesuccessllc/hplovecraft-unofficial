@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Street
 
 *by H. P. Lovecraft*
+*First published: The Wolverine no. 8 (December 1920): 2–12.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/s.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/s.aspx). This copy was captured from the Internet Archive.
 
 There be those who say that things and places have souls, and there be those who say they have not; I dare not say, myself, but I will tell of The Street. 
 
@@ -50,3 +53,7 @@ And yet the men in olive-drab will always remember that night, and will speak of
 A poet and a traveller, who came with the mighty crowd that sought the scene, tell odd stories. The poet says that all through the hours before dawn he beheld sordid ruins but indistinctly in the glare of the arc-lights; that there loomed above the wreckage another picture wherein he could descry moonlight and fair houses and elms and oaks and maples of dignity. And the traveller declares that instead of the place’s wonted stench there lingered a delicate fragrance as of roses in full bloom. But are not the dreams of poets and the tales of travellers notoriously false? 
 
 There be those who say that things and places have souls, and there be those who say they have not; I dare not say, myself, but I have told you of The Street.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

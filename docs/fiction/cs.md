@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # The Colour out of Space
 
 *by H. P. Lovecraft*
+*First published: Amazing Stories vol. 2, no. 6 (September 1927): 557–567.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cs.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cs.aspx). This copy was captured from the Internet Archive.
 
 West of Arkham the hills rise wild, and there are valleys with deep woods that no axe has ever cut. There are dark narrow glens where the trees slope fantastically, and where thin brooklets trickle without ever having caught the glint of sunlight. On the gentler slopes there are farms, ancient and rocky, with squat, moss-coated cottages brooding eternally over old New England secrets in the lee of great ledges; but these are all vacant now, the wide chimneys crumbling and the shingled sides bulging perilously beneath low gambrel roofs. 
 
@@ -144,3 +147,7 @@ Do not ask me for my opinion. I do not know—that is all. There was no one but 
 What it is, only God knows. In terms of matter I suppose the thing Ammi described would be called a gas, but this gas obeyed laws that are not of our cosmos. This was no fruit of such worlds and suns as shine on the telescopes and photographic plates of our observatories. This was no breath from the skies whose motions and dimensions our astronomers measure or deem too vast to measure. It was just a colour out of space—a frightful messenger from unformed realms of infinity beyond all Nature as we know it; from realms whose mere existence stuns the brain and numbs us with the black extra-cosmic gulfs it throws open before our frenzied eyes. 
 
 I doubt very much if Ammi consciously lied to me, and I do not think his tale was all a freak of madness as the townfolk had forewarned. Something terrible came to the hills and valleys on that meteor, and something terrible—though I know not in what proportion—still remains. I shall be glad to see the water come. Meanwhile I hope nothing will happen to Ammi. He saw so much of the thing—and its influence was so insidious. Why has he never been able to move away? How clearly he recalled those dying words of Nahum’s—“can’t git away&nbsp;.&nbsp;.&nbsp;. draws ye&nbsp;.&nbsp;.&nbsp;. ye know summ’at’s comin’, but ’tain’t no use.&nbsp;.&nbsp;.&nbsp;.” Ammi is such a good old man—when the reservoir gang gets to work I must write the chief engineer to keep a sharp watch on him. I would hate to think of him as the grey, twisted, brittle monstrosity which persists more and more in troubling my sleep.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

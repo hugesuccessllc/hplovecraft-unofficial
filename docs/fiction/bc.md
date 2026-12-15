@@ -14,6 +14,9 @@ capture_date: "2026-11-19"
 # The Beast in the Cave
 
 *by H. P. Lovecraft*
+*First published: The Vagrant no. 7 (June 1918): 113–120.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/bc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/bc.aspx). This copy was captured from the Internet Archive.
 
 The horrible conclusion which had been gradually obtruding itself upon my confused and reluctant mind was now an awful certainty. I was lost, completely, hopelessly lost in the vast and labyrinthine recesses of the Mammoth Cave. Turn as I might, in no direction could my straining vision seize on any object capable of serving as a guidepost to set me on the outward path. That nevermore should I behold the blessed light of day, or scan the pleasant hills and dales of the beautiful world outside, my reason could no longer entertain the slightest unbelief. Hope had departed. Yet, indoctrinated as I was by a life of philosophical study, I derived no small measure of satisfaction from my unimpassioned demeanour; for although I had frequently read of the wild frenzies into which were thrown the victims of similar situations, I experienced none of these, but stood quiet as soon as I clearly realised the loss of my bearings. 
 
@@ -42,3 +45,7 @@ The guide clutched my coat-sleeve and trembled so violently that the light shook
 I made no motion, but stood rigidly still, my horrified eyes fixed upon the floor ahead. 
 
 Then fear left, and wonder, awe, compassion, and reverence succeeded in its place, for the _sounds_ uttered by the stricken figure that lay stretched out on the limestone had told us the awesome truth. The creature I had killed, the strange beast of the unfathomed cave was, or had at one time been, a MAN!!!
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-19. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

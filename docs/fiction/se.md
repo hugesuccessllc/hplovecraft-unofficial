@@ -14,6 +14,9 @@ capture_date: "2026-08-17"
 # Sweet Ermengarde
 
 *by H. P. Lovecraft*
+*First published: Beyond the Wall of Sleep. Sauk City, WI: Arkham House, 1943. 349–353.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/se.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/se.aspx). This copy was captured from the Internet Archive.
 
 Chapter I. _A Simple Rustic Maid_ Ermengarde Stubbs was the beauteous blonde daughter of Hiram Stubbs, a poor but honest farmer-bootlegger of Hogton, Vt. Her name was originally Ethyl Ermengarde, but her father persuaded her to drop the praenomen after the passage of the 18th Amendment, averring that it made him thirsty by reminding him of ethyl alcohol, C2H5OH. His own products contained mostly methyl or wood alcohol, CH3OH. Ermengarde confessed to sixteen summers, and branded as mendacious all reports to the effect that she was thirty. She had large black eyes, a prominent Roman nose, light hair which was never dark at the roots except when the local drug store was short on supplies, and a beautiful but inexpensive complexion. She was about 5ft 5.33...in tall, weighed 115.47 lbs. on her father’s corn scales—also off them—and was adjudged most lovely by all the village swains who admired her father’s farm and liked his liquid crops. 
 
@@ -100,3 +103,7 @@ All this time Mrs. Van Itty had been sitting in the motor waiting for Ermengarde
 But Ermengarde was doing some tall thinking. How could she get away with the sixteen-year-old stuff if she had been stolen twenty-eight years ago? And if she was not Stubbs’ daughter the gold would never be hers. Mrs. Van Itty was rich, but ’Squire Hardman was richer. So, approaching the dejected villain, she inflicted upon him the last terrible punishment. 
 
 “’Squire, dear,” she murmured, “I have reconsidered all. I love you and your naive strength. Marry me at once or I will have you prosecuted for that kidnapping last year. Foreclose your mortgage and enjoy with me the gold your cleverness discovered. Come, dear!” And the poor dub did. THE END.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

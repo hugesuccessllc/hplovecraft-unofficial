@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Challenge from Beyond
 
 *by H. P. Lovecraft*
+*First published: Fantasy Magazine vol. 5, no. 4 (September 1935): 221–229.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cb.aspx). This copy was captured from the Internet Archive.
 
 [C.L. Moore] 
 
@@ -172,3 +175,7 @@ On earth the trapper gazed with unutterable horror into the blackened and hairy 
 “On all earth, living creatures rend one another, and feast with unutterable cruelty on their kith and kin. No worm-mind can control a bestial man-body when it yearns to raven. Only man-minds instinctively conditioned through the course of ten thousand generations can keep the human instincts in thrall. Your body will destroy itself on earth, seeking the blood of its animal kin, seeking the cool water where it can wallow at its ease. Seeking eventually destruction, for the death-instinct is more powerful in it than the instincts of life and it will destroy itself in seeking to return to the slime from which it sprang.” 
 
 Thus spoke the round red god of Yekub in a far-off segment of the space-time continuum to George Campbell as the latter, with all human desire purged away, sat on a throne and ruled an empire of worms more wisely kindly, and benevolently than any man of earth had ever ruled an empire of men.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-11-15"
 # The Unnamable
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 6, no. 1 (July 1925): 78–82.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/u.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/u.aspx). This copy was captured from the Internet Archive.
 
 We were sitting on a dilapidated seventeenth-century tomb in the late afternoon of an autumn day at the old burying-ground in Arkham, and speculating about the unnamable. Looking toward the giant willow in the centre of the cemetery, whose trunk has nearly engulfed an ancient, illegible slab, I had made a fantastic remark about the spectral and unmentionable nourishment which the colossal roots must be sucking in from that hoary, charnel earth; when my friend chided me for such nonsense and told me that since no interments had occurred there for over a century, nothing could possibly exist to nourish the tree in other than an ordinary manner. Besides, he added, my constant talk about “unnamable” and “unmentionable” things was a very puerile device, quite in keeping with my lowly standing as an author. I was too fond of ending my stories with sights or sounds which paralysed my heroes’ faculties and left them without courage, words, or associations to tell what they had experienced. We know things, he said, only through our five senses or our religious intuitions; wherefore it is quite impossible to refer to any object or spectacle which cannot be clearly depicted by the solid definitions of fact or the correct doctrines of theology—preferably those of the Congregationalists, with whatever modifications tradition and Sir Arthur Conan Doyle may supply. 
 
@@ -70,3 +73,7 @@ After the doctors and nurses had left, I whispered an awestruck question:
 And I was too dazed to exult when he whispered back a thing I had half expected— 
 
 _“No—it wasn’t that way at all._ It was everywhere—a gelatin—a slime—yet it had shapes, a thousand shapes of horror beyond all memory. There were eyes—and a blemish. It was the pit—the maelstrom—the ultimate abomination. Carter, _it was the unnamable!”_
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-15. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Tree
 
 *by H. P. Lovecraft*
+*First published: The Tryout vol. 7, no. 7 (October 1921): [3–10].*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tr.aspx). This copy was captured from the Internet Archive.
 
 “Fata viam invenient.” On a verdant slope of Mount Maenalus, in Arcadia, there stands an olive grove about the ruins of a villa. Close by is a tomb, once beautiful with the sublimest sculptures, but now fallen into as great decay as the house. At one end of that tomb, its curious roots displacing the time-stained blocks of Pentelic marble, grows an unnaturally large olive tree of oddly repellent shape; so like to some grotesque man, or death-distorted body of a man, that the country folk fear to pass it at night when the moon shines faintly through the crooked boughs. Mount Maenalus is a chosen haunt of dreaded Pan, whose queer companions are many, and simple swains believe that the tree must have some hideous kinship to these weird Panisci; but an old bee-keeper who lives in the neighbouring cottage told me a different story. 
 
@@ -42,3 +45,7 @@ The sky was dark on the evening that the Tyrant’s emissaries came to Tegea. It
 In the sunshine of the morning the proxenoi led the Tyrant’s messengers up the slope to the abode of the sculptor, but the night-wind had done strange things. Slaves’ cries ascended from a scene of desolation, and no more amidst the olive grove rose the gleaming colonnades of that vast hall wherein Musides had dreamed and toiled. Lone and shaken mourned the humble courts and the lower walls, for upon the sumptuous greater peristyle had fallen squarely the heavy overhanging bough of the strange new tree, reducing the stately poem in marble with odd completeness to a mound of unsightly ruins. Strangers and Tegeans stood aghast, looking from the wreckage to the great, sinister tree whose aspect was so weirdly human and whose roots reached so queerly into the sculptured sepulchre of Kalos. And their fear and dismay increased when they searched the fallen apartment; for of the gentle Musides, and of the marvellously fashioned image of Tyché, no trace could be discovered. Amidst such stupendous ruin only chaos dwelt, and the representatives of two cities left disappointed; Syracusans that they had no statue to bear home, Tegeans that they had no artist to crown. However, the Syracusans obtained after a while a very splendid statue in Athens, and the Tegeans consoled themselves by erecting in the agora a marble temple commemorating the gifts, virtues, and brotherly piety of Musides. 
 
 But the olive grove still stands, as does the tree growing out of the tomb of Kalos, and the old bee-keeper told me that sometimes the boughs whisper to one another in the night-wind, saying over and over again, _“Οἶδα! Οἶδα!—I know! I know!”_
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

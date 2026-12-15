@@ -14,6 +14,9 @@ capture_date: "2026-10-13"
 # The Little Glass Bottle
 
 *by H. P. Lovecraft*
+*First published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 45–46.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lgb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/lgb.aspx). This copy was captured from the Internet Archive.
 
 “Heave to, there’s something floating to the leeward” the speaker was a short stockily built man whose name was William Jones. he was the captain of a small cat boat in which he & a party of men were sailing at the time the story opens. 
 
@@ -24,3 +27,7 @@ Captain Jones turned the sheet over & the other side was a chart ![](../img/writ
 “Towers” Said Capt. Jones exitedly “read this” Towers did as he was directed “I think it would pay to go” said Capt. Jones “do you”? “Just as you say” replied Towers. “We’ll charter a schooner this very day” said the exited captain “All right” said Towers so they hired a boat and started off govnd by the dotted lines of they chart in 4 weeks the reached the place where directed & the divers went down and came up with an iron bottle they found in it the following lines scribbled on a piece of brown paper Dec 3 1880 Dear Searcher excuse me for the practical joke I have played on you but it serves you right to find nothing for your foolish act— 
 
 “Well it does” said Capt Jones “go on” However I will defray your expenses to & from the place you found your bottle I think it will be $25.0.00 so that amount you will find in an Iron box I know where you found the bottle because I put this bottle here & the iron box & then found a good place to put the second bottle hoping the enclosed money will defray your expenses some I close—Anonymus” “I’d like to kick his head off” said Capt Jones “Here diver go & get the $25.0.00 in a minute the diver came up bearing an iron box inside it was found $25.0.00 It defrayed their expenses but I hardly think that they will ever go to a mysterious place as directed by a mysterious bottle.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-13. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

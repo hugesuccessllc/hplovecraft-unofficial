@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # The Whisperer in Darkness
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 18, no. 1 (August 1931): 32–72.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/wid.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/wid.aspx). This copy was captured from the Internet Archive.
 
 I. Bear in mind closely that I did not see any actual visual horror at the end. To say that a mental shock was the cause of what I inferred—that last straw which sent me racing out of the lonely Akeley farmhouse and through the wild domed hills of Vermont in a commandeered motor at night—is to ignore the plainest facts of my final experience. Notwithstanding the deep extent to which I shared the information and speculations of Henry Akeley, the things I saw and heard, and the admitted vividness of the impression produced on me by these things, I cannot prove even now whether I was right or wrong in my hideous inference. For after all, Akeley’s disappearance establishes nothing. People found nothing amiss in his house despite the bullet-marks on the outside and inside. It was just as though he had walked out casually for a ramble in the hills and failed to return. There was not even a sign that a guest had been there, or that those horrible cylinders and machines had been stored in the study. That he had mortally feared the crowded green hills and endless trickle of brooks among which he had been born and reared, means nothing at all, either; for thousands are subject to just such morbid fears. Eccentricity, moreover, could easily account for his strange acts and apprehensions toward the last. 
 
@@ -432,3 +435,7 @@ As I have implied, I let my flashlight return to the vacant easy-chair after its
 The three things were damnably clever constructions of their kind, and were furnished with ingenious metallic clamps to attach them to organic developments of which I dare not form any conjecture. I hope—devoutly hope—that they were the waxen products of a master artist, despite what my inmost fears tell me. Great God! That whisperer in darkness with its morbid odour and vibrations! Sorcerer, emissary, changeling, outsider&nbsp;.&nbsp;.&nbsp;. that hideous repressed buzzing&nbsp;.&nbsp;.&nbsp;. and all the time in that fresh, shiny cylinder on the shelf&nbsp;.&nbsp;.&nbsp;. poor devil&nbsp;.&nbsp;.&nbsp;. “prodigious surgical, biological, chemical, and mechanical skill”.&nbsp;.&nbsp;. 
 
 For the things in the chair, perfect to the last, subtle detail of microscopic resemblance—or identity—were the face and hands of Henry Wentworth Akeley.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

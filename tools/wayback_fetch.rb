@@ -53,6 +53,18 @@ SCOPES = {
     start: "https://#{SITE_HOST}/writings/texts/",
     include: ->(path) { path.start_with?(POETRY_PATH) }
   },
+  # Information pages: one per fiction or poetry text, holding the publication history.
+  # Seeded from the fiction and poetry manifests, with no link-following.
+  "info" => {
+    seeds: lambda {
+      %w[fiction poetry].flat_map do |scope|
+        File.readlines(File.join(ROOT, "archive", "manifest-#{scope}.txt"), chomp: true)
+          .select { |u| u.end_with?(".aspx") }
+          .map { |u| u.sub("/writings/texts/", "/writings/") }
+      end
+    },
+    include: ->(_path) { false }
+  },
   "rest" => {
     start: "https://#{SITE_HOST}/writings/",
     include: lambda { |path|
@@ -183,10 +195,11 @@ def crawl(name, config)
   images = Set.new # canonical URLs of images referenced by fetched pages
   include_path = config[:include]
 
-  start_uri = canonical(config[:start])
-  queue = [start_uri]
-  seen = Set.new([start_uri.to_s])
-  puts "== scope #{name}: starting at #{start_uri}"
+  # A scope starts either from one index page, or from a fixed list of seed URLs.
+  seeds = config[:seeds] ? config[:seeds].call.map { |u| canonical(u) }.compact : [canonical(config[:start])]
+  queue = seeds.dup
+  seen = Set.new(seeds.map(&:to_s))
+  puts "== scope #{name}: #{seeds.size} starting point(s), first #{seeds.first}"
 
   # ---- Discovery and page fetch ----
   until queue.empty?

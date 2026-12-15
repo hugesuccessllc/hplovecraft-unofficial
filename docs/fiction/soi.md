@@ -14,6 +14,9 @@ capture_date: "2026-12-05"
 # The Shadow over Innsmouth
 
 *by H. P. Lovecraft*
+*First published: The Shadow over Innsmouth. Everett, PA: Visionary Publishing Co., 1936. 13–72, 74–125, 127–42, 144–58.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/soi.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/soi.aspx). This copy was captured from the Internet Archive.
 
 I. During the winter of 1927–28 officials of the Federal government made a strange and secret investigation of certain conditions in the ancient Massachusetts seaport of Innsmouth. The public first learned of it in February, when a vast series of raids and arrests occurred, followed by the deliberate burning and dynamiting—under suitable precautions—of an enormous number of crumbling, worm-eaten, and supposedly empty houses along the abandoned waterfront. Uninquiring souls let this occurrence pass as one of the major clashes in a spasmodic war on liquor. 
 
@@ -500,3 +503,7 @@ I met also that which had been her grandmother. For eighty thousand years Pth’
 So far I have not shot myself as my uncle Douglas did. I bought an automatic and almost took the step, but certain dreams deterred me. The tense extremes of horror are lessening, and I feel queerly drawn toward the unknown sea-deeps instead of fearing them. I hear and do strange things in sleep, and awake with a kind of exaltation instead of terror. I do not believe I need to wait for the full change as most have waited. If I did, my father would probably shut me up in a sanitarium as my poor little cousin is shut up. Stupendous and unheard-of splendours await me below, and I shall seek them soon. _Iä-R’lyeh! Cthulhu fhtagn! Iä! Iä!_ No, I shall not shoot myself—I cannot be made to shoot myself! 
 
 I shall plan my cousin’s escape from that Canton madhouse, and together we shall go to marvel-shadowed Innsmouth. We shall swim out to that brooding reef in the sea and dive down through black abysses to Cyclopean and many-columned Y’ha-nthlei, and in that lair of the Deep Ones we shall dwell amidst wonder and glory for ever.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-05. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

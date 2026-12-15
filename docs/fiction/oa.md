@@ -14,6 +14,9 @@ capture_date: "2026-11-22"
 # Out of the Aeons
 
 *by H. P. Lovecraft for Hazel Heald*
+*First published: Weird Tales vol. 25, no. 4 (April 1935): 478–496 (as “Out of the Eons”).*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/oa.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/oa.aspx). This copy was captured from the Internet Archive.
 
 (Ms. found among the effects of the late Richard H. Johnson, Ph.D., curator of the Cabot Museum of Archaeology, Boston, Mass.) I. It is not likely that anyone in Boston—or any alert reader elsewhere—will ever forget the strange affair of the Cabot Museum. The newspaper publicity given to that hellish mummy, the antique and terrible rumours vaguely linked with it, the morbid wave of interest and cult activities during 1932, and the frightful fate of the two intruders on December 1st of that year, all combined to form one of those classic mysteries which go down for generations as folklore and become the nuclei of whole cycles of horrific speculation. 
 
@@ -166,3 +169,7 @@ Dr. Minot arrived shortly after 1:00 p.m., and within a few minutes began his su
 But his exclamation was still louder when he made the first deep incision, for out of that cut there slowly trickled a thick crimson stream whose nature—despite the infinite ages dividing this hellish mummy’s lifetime from the present—was utterly unmistakable. A few more deft strokes revealed various organs in astonishing degrees of non-petrified preservation—all, indeed, being intact except where injuries to the petrified exterior had brought about malformation or destruction. The resemblance of this condition to that found in the fright-killed Fiji-Islander was so strong that the eminent physician gasped in bewilderment. The perfection of those ghastly bulging eyes was uncanny, and their exact state with respect to petrification was very difficult to determine. 
 
 At 3:30 p.m. the brain-case was opened—and ten minutes later our stunned group took an oath of secrecy which only such guarded documents as this manuscript will ever modify. Even the two reporters were glad to confirm the silence. _For the opening had revealed a pulsing, living brain._
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-22. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

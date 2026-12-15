@@ -14,6 +14,9 @@ capture_date: "2026-10-31"
 # In the Vault
 
 *by H. P. Lovecraft*
+*First published: The Tryout vol. 10, no. 6 (November 1925): [3–17].*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/iv.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/iv.aspx). This copy was captured from the Internet Archive.
 
 Dedicated to C. W. Smith, from whose suggestion the central situation is taken. There is nothing more absurd, as I view it, than that conventional association of the homely and the wholesome which seems to pervade the psychology of the multitude. Mention a bucolic Yankee setting, a bungling and thick-fibred village undertaker, and a careless mishap in a tomb, and no average reader can be brought to expect more than a hearty albeit grotesque phase of comedy. God knows, though, that the prosy tale which George Birch’s death permits me to tell has in it aspects beside which some of our darkest tragedies are light. 
 
@@ -60,3 +63,7 @@ When Dr. Davis left Birch that night he had taken a lantern and gone to the old 
 “Why did you do it, Birch? He was a scoundrel, and I don’t blame you for giving him a cast-aside coffin, but you always did go too damned far! Well enough to skimp on the thing some way, but you knew what a little man old Fenner was. 
 
 “I’ll never get the picture out of my head as long as I live. You kicked hard, for Asaph’s coffin was on the floor. His head was broken in, and everything was tumbled about. I’ve seen sights before, but there was one thing too much here. An eye for an eye! Great heavens, Birch, but you got what you deserved. The skull turned my stomach, but the other was worse—_those ankles cut neatly off to fit Matt Fenner’s cast-aside coffin!”_
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

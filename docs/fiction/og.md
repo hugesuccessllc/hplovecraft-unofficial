@@ -14,6 +14,9 @@ capture_date: "2026-12-06"
 # The Other Gods
 
 *by H. P. Lovecraft*
+*First published: The Fantasy Fan vol. 1, no. 3 (November 1933): [35]–38.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/og.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/og.aspx). This copy was captured from the Internet Archive.
 
 Atop the tallest of earth’s peaks dwell the gods of earth, and suffer no man to tell that he hath looked upon them. Lesser peaks they once inhabited; but ever the men from the plains would scale the slopes of rock and snow, driving the gods to higher and higher mountains till now only the last remains. When they left their older peaks they took with them all signs of themselves; save once, it is said, when they left a carven image on the face of the mountain which they called Ngranek. 
 
@@ -56,3 +59,7 @@ And as Atal shut his eyes and stopped his ears and tried to jump downward agains
 Now it is told in the mouldy Pnakotic Manuscripts that Sansu found naught but wordless ice and rock when he climbed Hatheg-Kla in the youth of the world. Yet when the men of Ulthar and Nir and Hatheg crushed their fears and scaled that haunted steep by day in search of Barzai the Wise, they found graven in the naked stone of the summit a curious and Cyclopean symbol fifty cubits wide, as if the rock had been riven by some titanic chisel. And the symbol was like to one that learned men have discerned in those frightful parts of the Pnakotic Manuscripts which are too ancient to be read. This they found. 
 
 Barzai the Wise they never found, nor could the holy priest Atal ever be persuaded to pray for his soul’s repose. Moreover, to this day the people of Ulthar and Nir and Hatheg fear eclipses, and pray by night when pale vapours hide the mountain-top and the moon. And above the mists on Hatheg-Kla earth’s gods sometimes dance reminiscently; for they know they are safe, and love to come from unknown Kadath in ships of cloud and play in the olden way, as they did when earth was new and men not given to the climbing of inaccessible places.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-09-19"
 # The Crawling Chaos
 
 *by H. P. Lovecraft with Winifred V. Jackson*
+*First published: The United Co-operative vol. 1, no. 3 (April 1921): 1–6.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/crc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/crc.aspx). This copy was captured from the Internet Archive.
 
 Of the pleasures and pains of opium much has been written. The ecstasies and horrors of De Quincey and the _paradis artificiels_ of Baudelaire are preserved and interpreted with an art which makes them immortal, and the world knows well the beauty, the terror, and the mystery of those obscure realms into which the inspired dreamer is transported. But much as has been told, no man has yet dared intimate the _nature_ of the phantasms thus unfolded to the mind, or hint at the _direction_ of the unheard-of roads along whose ornate and exotic course the partaker of the drug is so irresistibly borne. De Quincey was drawn back into Asia, that teeming land of nebulous shadows whose hideous antiquity is so impressive that “the vast age of the race and name overpowers the sense of youth in the individual”, but farther than that he dared not go. Those who _have_ gone farther seldom returned; and even when they have, they have been either silent or quite mad. I took opium but once—in the year of the plague, when doctors sought to deaden the agonies they could not cure. There was an overdose—my physician was worn out with horror and exertion—and I travelled very far indeed. In the end I returned and lived, but my nights are filled with strange memories, nor have I ever permitted a doctor to give me opium again. 
 
@@ -44,3 +47,7 @@ There was now no land left but the desert, and still the fuming ocean ate and at
 There was not any pounding now, but only the unearthly roaring and hissing of waters tumbling into the rift. The smoke of that rift had changed to steam, and almost hid the world as it grew denser and denser. It seared my face and hands, and when I looked to see how it affected my companions I found they had all disappeared. Then very suddenly it ended, and I knew no more till I awaked upon a bed of convalescence. As the cloud of steam from the Plutonic gulf finally concealed the entire surface from my sight, all the firmament shrieked at a sudden agony of mad reverberations which shook the trembling aether. In one delirious flash and burst it happened; one blinding, deafening holocaust of fire, smoke, and thunder that dissolved the wan moon as it sped outward to the void. 
 
 And when the smoke cleared away, and I sought to look upon the earth, I beheld against the background of cold, humorous stars only the dying sun and the pale mournful planets searching for their sister.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-09-19. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

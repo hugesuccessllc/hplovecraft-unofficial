@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # The Dream-Quest of Unknown Kadath
 
 *by H. P. Lovecraft*
+*First published: Beyond the Wall of Sleep. Sauk City, WI: Arkham House, 1943. 76–134.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/dq.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/dq.aspx). This copy was captured from the Internet Archive.
 
 Three times Randolph Carter dreamed of the marvellous city, and three times was he snatched away while still he paused on the high terrace above it. All golden and lovely it blazed in the sunset, with walls, temples, colonnades, and arched bridges of veined marble, silver-basined fountains of prismatic spray in broad squares and perfumed gardens, and wide streets marching between delicate trees and blossom-laden urns and ivory statues in gleaming rows; while on steep northward slopes climbed tiers of red roofs and old peaked gables harbouring little lanes of grassy cobbles. It was a fever of the gods; a fanfare of supernal trumpets and a clash of immortal cymbals. Mystery hung about it as clouds about a fabulous unvisited mountain; and as Carter stood breathless and expectant on that balustraded parapet there swept up to him the poignancy and suspense of almost-vanished memory, the pain of lost things, and the maddening need to place again what once had an awesome and momentous place. 
 
@@ -518,3 +521,7 @@ And there was a firmament again, and a wind, and a glare of purple light in the 
 Stars swelled to dawns, and dawns burst into fountains of gold, carmine, and purple, and still the dreamer fell. Cries rent the aether as ribbons of light beat back the fiends from outside. And hoary Nodens raised a howl of triumph when Nyarlathotep, close on his quarry, stopped baffled by a glare that seared his formless hunting-horrors to grey dust. Randolph Carter had indeed descended at last the wide marmoreal flights to his marvellous city, for he was come again to the fair New England world that had wrought him. 
 
 So to the organ chords of morning’s myriad whistles, and dawn’s blaze thrown dazzling through purple panes by the great gold dome of the State House on the hill, Randolph Carter leaped shoutingly awake within his Boston room. Birds sang in hidden gardens and the perfume of trellised vines came wistful from arbours his grandfather had reared. Beauty and light glowed from classic mantel and carven cornice and walls grotesquely figured, while a sleek black cat rose yawning from hearthside sleep that his master’s start and shriek had disturbed. And vast infinities away, past the Gate of Deeper Slumber and the enchanted wood and the garden lands and the Cerenerian Sea and the twilight reaches of Inganok, the crawling chaos Nyarlathotep strode brooding into the onyx castle atop unknown Kadath in the cold waste, and taunted insolently the mild gods of earth whom he had snatched abruptly from their scented revels in the marvellous sunset city.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

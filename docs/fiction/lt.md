@@ -14,6 +14,9 @@ capture_date: "2026-12-07"
 # The Last Test
 
 *by H. P. Lovecraft with Adolphe de Castro*
+*First published: Weird Tales vol. 12, no. 5 (November 1928): 625–656.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lt.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/lt.aspx). This copy was captured from the Internet Archive.
 
 I. Few persons know the inside of the Clarendon story, or even that there is an inside not reached by the newspapers. It was a San Francisco sensation in the days before the fire, both because of the panic and menace that kept it company, and because of its close linkage with the governor of the state. Governor Dalton, it will be recalled, was Clarendon’s best friend, and later married his sister. Neither Dalton nor Mrs. Dalton would ever discuss the painful affair, but somehow the facts have leaked out to a limited circle. But for that and for the years which have given a sort of vagueness and impersonality to the actors, one would still pause before probing into secrets so strictly guarded at the time. 
 
@@ -496,3 +499,7 @@ James Dalton and his wife Georgina have always preserved a reticence which modes
 The Daltons have led, on the whole, a very happy life; for their cloud of terror lies far in the background, and a strong mutual love has kept the world fresh for them. But there are things which disturb them oddly—little things, of which one would scarcely ever think of complaining. They cannot bear persons who are lean or deep-voiced beyond certain limits, and Georgina turns pale at the sound of any guttural chuckling. Senator Dalton has a mixed horror of occultism, travel, hypodermics, and strange alphabets which most find hard to unify, and there are still those who blame him for the vast proportion of the doctor’s library that he destroyed with such painstaking completeness. 
 
 MacNeil, though, seemed to realise. He was a simple man, and he said a prayer as the last of Alfred Clarendon’s strange books crumbled to ashes. Nor would anyone who had peered understandingly within those books wish a word of that prayer unsaid.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

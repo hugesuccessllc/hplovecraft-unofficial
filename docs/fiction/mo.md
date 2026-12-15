@@ -14,6 +14,9 @@ capture_date: "2026-11-15"
 # The Mound
 
 *by H. P. Lovecraft for Zealia Bishop*
+*First published: Weird Tales vol. 35, no. 6 (November 1940): 98–120.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mo.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mo.aspx). This copy was captured from the Internet Archive.
 
 I. It is only within the last few years that most people have stopped thinking of the West as a _new_ land. I suppose the idea gained ground because our own especial civilisation happens to be new there; but nowadays explorers are digging beneath the surface and bringing up whole chapters of life that rose and fell among these plains and mountains before recorded history began. We think nothing of a Pueblo village 2500 years old, and it hardly jolts us when archaeologists put the sub-pedregal culture of Mexico back to 17,000 or 18,000 B. C. We hear rumours of still older things, too—of primitive man contemporaneous with extinct animals and known today only through a few fragmentary bones and artifacts—so that the idea of newness is fading out pretty rapidly. Europeans usually catch the sense of immemorial ancientness and deep deposits from successive life-streams better than we do. Only a couple of years ago a British author spoke of Arizona as a “moon-dim region, very lovely in its way, and stark and old—an ancient, lonely land”. 
 
@@ -350,3 +353,7 @@ But I have resolved to hint here at last what I dared not hint to the people of 
 Well, I saw the same thing that poor Heaton saw—and I saw it after reading the manuscript, so I know more of its history than he did. That makes it worse—for I know all that it _implies;_ all that must be still brooding and festering and waiting down there. I told you it had padded mechanically toward me out of the narrow passage and had stood sentry-like at the entrance between the frightful eidola of Yig and Tulu. That was very natural and inevitable—because the thing _was_ a sentry. It had been made a sentry for punishment, and it was quite dead—besides lacking head, arms, lower legs, and other customary parts of a human being. Yes—it had been a very human being once; and what is more, it had been _white._ Very obviously, if that manuscript was as true as I think it was, this being had been used for the _diversions of the amphitheatre_ before its life had become wholly extinct and supplanted by automatic impulses controlled from outside. 
 
 On its white and only slightly hairy chest some letters had been gashed or branded—I had not stopped to investigate, but had merely noted that they were in an awkward and fumbling Spanish; an awkward Spanish implying a kind of ironic use of the language by an alien inscriber familiar neither with the idiom nor the Roman letters used to record it. The inscription had read “_Secuestrado a la voluntad de Xinaián en el cuerpo decapitado de Tlayúb”—“Seized by the will of K’n-yan in the headless body of T’la-yub.”_
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-15. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

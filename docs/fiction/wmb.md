@@ -14,6 +14,9 @@ capture_date: "2026-08-08"
 # What the Moon Brings
 
 *by H. P. Lovecraft*
+*First published: The National Amateur vol. 45, no. 5 (May 1923): 9.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/wmb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/wmb.aspx). This copy was captured from the Internet Archive.
 
 I hate the moon—I am afraid of it—for when it shines on certain scenes familiar and loved it sometimes makes them unfamiliar and hideous. 
 
@@ -32,3 +35,7 @@ Over those horrors the evil moon now hung very low, but the puffy worms of the s
 Nor had my flesh trembled without cause, for when I raised my eyes I saw that the waters had ebbed very low, shewing much of the vast reef whose rim I had seen before. And when I saw that this reef was but the black basalt crown of a shocking eikon whose monstrous forehead now shone in the dim moonlight and whose vile hooves must paw the hellish ooze miles below, I shrieked and shrieked lest the hidden face rise above the waters, and lest the hidden eyes look at me after the slinking away of that leering and treacherous yellow moon. 
 
 And to escape this relentless thing I plunged gladly and unhesitatingly into the stinking shallows where amidst weedy walls and sunken streets fat sea-worms feast upon the world’s dead.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-08. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

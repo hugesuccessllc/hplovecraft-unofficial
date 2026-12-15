@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Horror in the Burying-Ground
 
 *by H. P. Lovecraft for Hazel Heald*
+*First published: Weird Tales vol. 29, no. 5 (May 1937): 596–606.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hb.aspx). This copy was captured from the Internet Archive.
 
 When the state highway to Rutland is closed, travellers are forced to take the Stillwater road past Swamp Hollow. The scenery is superb in places, yet somehow the route has been unpopular for years. There is something depressing about it, especially near Stillwater itself. Motorists feel subtly uncomfortable about the tightly shuttered farmhouse on the knoll just north of the village, and about the white-bearded half-wit who haunts the old burying-ground on the south, apparently talking to the occupants of some of the graves. 
 
@@ -130,3 +133,7 @@ Here the old man ejects his cud of tobacco and leans forward to buttonhole the l
 “‘She-devil’&nbsp;.&nbsp;.&nbsp;. ‘all the time’&nbsp;.&nbsp;.&nbsp;. ‘Henry’&nbsp;.&nbsp;.&nbsp;. and ‘alive’ was plain&nbsp;.&nbsp;.&nbsp;. and so was ‘you know’&nbsp;.&nbsp;.&nbsp;. ‘said you’d stand by’&nbsp;.&nbsp;.&nbsp;. ‘get rid of him’ and ‘bury me’&nbsp;.&nbsp;.&nbsp;. in a kind of changed voice.&nbsp;.&nbsp;.&nbsp;. Then there was that awful ‘comin’ again some day’—in a death-like squawk&nbsp;.&nbsp;.&nbsp;. but you can’t tell me Johnny couldn’t have made those sounds.&nbsp;.&nbsp;.&nbsp;. 
 
 “Hey, you! What’s takin’ you off in such a hurry? Mebbe there’s more I could tell you if I had a mind.&nbsp;.&nbsp;.&nbsp;.”
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

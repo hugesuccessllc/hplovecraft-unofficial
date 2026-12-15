@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Transition of Juan Romero
 
 *by H. P. Lovecraft*
+*First published: Marginalia. Sauk City, WI: Arkham House, 1944. [276]–284.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tjr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tjr.aspx). This copy was captured from the Internet Archive.
 
 Of the events which took place at the Norton Mine on October 18th and 19th, 1894, I have no desire to speak. A sense of duty to science is all that impels me to recall, in these last years of my life, scenes and happenings fraught with a terror doubly acute because I cannot wholly define it. But I believe that before I die I should tell what I know of the—shall I say transition—of Juan Romero. 
 
@@ -62,3 +65,7 @@ Upon the resumption of work Superintendent Arthur called on some especially depe
 One other thing is curious. Shortly after waking on that morning after the storm, I noticed the unaccountable absence of my Hindoo ring from my finger. I had prized it greatly, yet nevertheless felt a sensation of relief at its disappearance. If one of my fellow-miners appropriated it, he must have been quite clever in disposing of his booty, for despite advertisements and a police search the ring was never seen again. Somehow I doubt if it was stolen by mortal hands, for many strange things were taught me in India. 
 
 My opinion of my whole experience varies from time to time. In broad daylight, and at most seasons I am apt to think the greater part of it a mere dream; but sometimes in the autumn, about two in the morning when winds and animals howl dismally, there comes from inconceivable depths below a damnable suggestion of rhythmical throbbing&nbsp;.&nbsp;.&nbsp;. and I feel that the transition of Juan Romero was a terrible one indeed.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

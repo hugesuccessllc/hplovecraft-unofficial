@@ -14,6 +14,9 @@ capture_date: "2026-11-19"
 # The Picture in the House
 
 *by H. P. Lovecraft*
+*First published: The National Amateur vol. 41, no. 6 (July 1919 [sic]): 246–249.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ph.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ph.aspx). This copy was captured from the Internet Archive.
 
 Searchers after horror haunt strange, far places. For them are the catacombs of Ptolemais, and the carven mausolea of the nightmare countries. They climb to the moonlit towers of ruined Rhine castles, and falter down black cobwebbed steps beneath the scattered stones of forgotten cities in Asia. The haunted wood and the desolate mountain are their shrines, and they linger around the sinister monoliths on uninhabited islands. But the true epicure in the terrible, to whom a new thrill of unutterable ghastliness is the chief end and justification of existence, esteems most of all the ancient, lonely farmhouses of backwoods New England; for there the dark elements of strength, solitude, grotesqueness, and ignorance combine to form the perfection of the hideous. 
 
@@ -60,3 +63,7 @@ As the man mumbled on in his shocking ecstasy the expression on his hairy, spect
 “Killin’ sheep was kinder more fun—but d’ye know, ’twan’t quite _satisfyin’._ Queer haow a _cravin’_ gits a holt on ye— As ye love the Almighty, young man, don’t tell nobody, but I swar ter Gawd thet picter begun ta make me _hungry fer victuals I couldn’t raise nor buy_—here, set still, what’s ailin’ ye?—I didn’t do nothin’, only I wondered haow ’twud be ef I _did_— They say meat makes blood an’ flesh, an’ gives ye new life, so I wondered ef ’twudn’t make a man live longer an’ longer ef ’twas _more the same_—” But the whisperer never continued. The interruption was not produced by my fright, nor by the rapidly increasing storm amidst whose fury I was presently to open my eyes on a smoky solitude of blackened ruins. It was produced by a very simple though somewhat unusual happening. 
 
 The open book lay flat between us, with the picture staring repulsively upward. As the old man whispered the words _“more the same”_ a tiny spattering impact was heard, and something shewed on the yellowed paper of the upturned volume. I thought of the rain and of a leaky roof, but rain is not red. On the butcher’s shop of the Anzique cannibals a small red spattering glistened picturesquely, lending vividness to the horror of the engraving. The old man saw it, and stopped whispering even before my expression of horror made it necessary; saw it and glanced quickly toward the floor of the room he had left an hour before. I followed his glance, and beheld just above us on the loose plaster of the ancient ceiling a large irregular spot of wet crimson which seemed to spread even as I viewed it. I did not shriek or move, but merely shut my eyes. A moment later came the titanic thunderbolt of thunderbolts; blasting that accursed house of unutterable secrets and bringing the oblivion which alone saved my mind.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-19. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

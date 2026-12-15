@@ -59,8 +59,11 @@ all_md.each do |path|
   rel = path.delete_prefix("#{DOCS_DIR}/")
   File.read(path, encoding: "UTF-8").scan(LINK_PATTERN).each do |(target)|
     if target =~ %r{\Ahttps?://}i || target.start_with?("mailto:")
-      if target.include?("web.archive.org") || target.include?("hplovecraft.com")
-        fail_check(failures, "external link back to source: #{rel} -> #{target}")
+      # Source links to the original writings are intended. Wayback links, and
+      # hplovecraft.com links outside /writings/, are not.
+      original = target.start_with?("https://www.hplovecraft.com/writings/")
+      if target.include?("web.archive.org") || (target.include?("hplovecraft.com") && !original)
+        fail_check(failures, "unexpected external link: #{rel} -> #{target}")
       end
       next
     end

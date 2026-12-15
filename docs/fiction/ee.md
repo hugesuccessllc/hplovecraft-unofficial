@@ -14,6 +14,9 @@ capture_date: "2026-11-25"
 # The Electric Executioner
 
 *by H. P. Lovecraft with Adolphe de Castro*
+*First published: Weird Tales vol. 16, no. 2 (August 1930): 223–236.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ee.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ee.aspx). This copy was captured from the Internet Archive.
 
 For one who has never faced the danger of legal execution, I have a rather queer horror of the electric chair as a subject. Indeed, I think the topic gives me more of a shudder than it gives many a man who has been on trial for his life. The reason is that I associate the thing with an incident of forty years ago—a very strange incident which brought me close to the edge of the unknown’s black abyss. 
 
@@ -192,3 +195,7 @@ So in the end I went home still puzzled—mercifully puzzled, perhaps. The priva
 As to what really happened that night—as I’ve said, I simply don’t dare to speculate. That chap Feldon was insane to start with, and on top of his insanity he had piled a lot of prehistoric Aztec witch-lore that nobody has any right to know. He was really an inventive genius, and that battery must have been the genuine stuff. I heard later how he had been brushed aside in former years by press, public, and potentates alike. Too much disappointment isn’t good for men of a certain kind. Anyhow, some unholy combination of influences was at work. He had really, by the way, been a soldier of Maximilian’s. 
 
 When I tell my story most people call me a plain liar. Others lay it to abnormal psychology—and heaven knows I _was_ overwrought—while still others talk of “astral projection” of some sort. My zeal to catch Feldon certainly sent my thoughts ahead toward him, and with all his Indian magic he’d be about the first one to recognise and meet them. Was he in the railway carriage or was I in the cave on the corpse-shaped haunted mountain? What would have happened to me, had I not delayed him as I did? I’ll confess I don’t know, and I’m not sure that I want to know. I’ve never been in Mexico since—and as I said at the start, I don’t enjoy hearing about electric executions.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-25. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

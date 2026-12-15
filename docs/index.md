@@ -14,162 +14,168 @@ The snapshot requested was December 6, 2026. Where that capture has no copy of a
 
 Currently included: fiction and poetry texts. Other sections are not yet included.
 
+## About this restoration
+
+HPLovecraft-Unofficial is a temporary, emergency rescue operation begun on December 14, 2026, performed by [Huge Success, LLC](https://hugesuccess.org), the makers of [Podsothoth](https://podsothoth.club): A Lovecraft Book Club. We're all deeply indebted to Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com for many decades.
+
+Note that the original site was compromised, almost certainly using an exploit derived from [NemesIIS](https://nemesiis.org) by fuckheaded cretins who hate beauty and art.
+
 ## Fiction
 
-- [A Reminiscence of Dr. Samuel Johnson](fiction/rdsj.html), captured 2026-12-07
-- [Ashes](fiction/as.html), captured 2026-07-31
-- [At the Mountains of Madness](fiction/mm.html), captured 2026-12-07
-- [Azathoth](fiction/az.html), captured 2026-11-12
-- [Beyond the Wall of Sleep](fiction/bws.html), captured 2026-11-12
-- [Celephais](fiction/c.html), captured 2026-12-06
-- [Collapsing Cosmoses](fiction/clc.html), captured 2026-07-31
-- [Cool Air](fiction/ca.html), captured 2026-12-03
-- [Dagon](fiction/d.html), captured 2026-11-23
-- [Deaf, Dumb, and Blind](fiction/ddb.html), captured 2026-11-12
-- [Discarded Draft of "The Shadow over Innsmouth](fiction/soidd.html), captured 2026-07-31
-- [Ex Oblivione](fiction/eo.html), captured 2026-10-22
-- [Facts concerning the Late Arthur Jermyn and His Family](fiction/faj.html), captured 2026-10-22
-- [From Beyond](fiction/fb.html), captured 2026-11-13
-- [H.P. Lovecraft’s "The Thing in the Moonlight](fiction/tm.html), captured 2026-08-30
-- [He](fiction/he.html), captured 2026-12-09
-- [Herbert West—Reanimator](fiction/hwr.html), captured 2026-12-03
-- [History of the Necronomicon](fiction/hn.html), captured 2026-11-25
-- [Hypnos](fiction/hy.html), captured 2026-10-02
-- [Ibid](fiction/ibid.html), captured 2026-10-08
-- [In the Vault](fiction/iv.html), captured 2026-10-31
-- [In the Walls of Eryx](fiction/iwe.html), captured 2026-11-01
-- [Medusa’s Coil](fiction/mc.html), captured 2026-10-12
-- [Memory](fiction/m.html), captured 2026-08-08
-- [Nyarlathotep](fiction/n.html), captured 2026-12-01
-- [Old Bugs](fiction/ob.html), captured 2026-07-31
-- [Out of the Aeons](fiction/oa.html), captured 2026-11-22
-- [Pickman’s Model](fiction/pm.html), captured 2026-11-08
-- [Poetry and the Gods](fiction/pg.html), captured 2026-08-08
-- [Polaris](fiction/p.html), captured 2026-12-07
-- [Sweet Ermengarde](fiction/se.html), captured 2026-08-17
-- [The Alchemist](fiction/a.html), captured 2026-07-31
-- [The Battle that Ended the Century](fiction/bec.html), captured 2026-08-17
-- [The Beast in the Cave](fiction/bc.html), captured 2026-11-19
-- [The Book](fiction/b.html), captured 2026-11-12
-- [The Call of Cthulhu](fiction/cc.html), captured 2026-12-07
-- [The Case of Charles Dexter Ward](fiction/cdw.html), captured 2026-12-01
-- [The Cats of Ulthar](fiction/cu.html), captured 2026-10-31
-- [The Challenge from Beyond](fiction/cb.html), captured 2026-07-31
-- [The Colour out of Space](fiction/cs.html), captured 2026-12-01
-- [The Crawling Chaos](fiction/crc.html), captured 2026-09-19
-- [The Curse of Yig](fiction/cy.html), captured 2026-11-25
-- [The Descendant](fiction/de.html), captured 2026-08-03
-- [The Diary of Alonzo Typer](fiction/dat.html), captured 2026-07-31
-- [The Disinterment](fiction/di.html), captured 2026-12-06
-- [The Doom That Came to Sarnath](fiction/ds.html), captured 2026-12-02
-- [The Dream-Quest of Unknown Kadath](fiction/dq.html), captured 2026-12-01
-- [The Dreams in the Witch House](fiction/dwh.html), captured 2026-11-16
-- [The Dunwich Horror](fiction/dh.html), captured 2026-12-01
-- [The Electric Executioner](fiction/ee.html), captured 2026-11-25
-- [The Evil Clergyman](fiction/ec.html), captured 2026-12-07
-- [The Festival](fiction/f.html), captured 2026-11-25
-- [The Ghost-Eater](fiction/ge.html), captured 2026-10-07
-- [The Green Meadow](fiction/gm.html), captured 2026-07-31
-- [The Haunter of the Dark](fiction/hd.html), captured 2026-12-10
-- [The Hoard of the Wizard-Beast](fiction/hwb.html), captured 2026-08-25
-- [The Horror at Martin’s Beach](fiction/hmb.html), captured 2026-08-17
-- [The Horror at Red Hook](fiction/hrh.html), captured 2026-11-15
-- [The Horror in the Burying-Ground](fiction/hb.html), captured 2026-07-31
-- [The Horror in the Museum](fiction/hm.html), captured 2026-09-18
-- [The Hound](fiction/h.html), captured 2026-11-15
-- [The Last Test](fiction/lt.html), captured 2026-12-07
-- [The Little Glass Bottle](fiction/lgb.html), captured 2026-10-13
-- [The Loved Dead](fiction/ld.html), captured 2026-12-07
-- [The Lurking Fear](fiction/lf.html), captured 2026-12-01
-- [The Man of Stone](fiction/ms.html), captured 2026-11-21
-- [The Moon-Bog](fiction/mb.html), captured 2026-08-17
-- [The Mound](fiction/mo.html), captured 2026-11-15
-- [The Music of Erich Zann](fiction/mez.html), captured 2026-12-07
-- [The Mysterious Ship](fiction/mys.html), captured 2026-08-17
-- [The Mystery of the Grave-Yard](fiction/mg.html), captured 2026-08-17
-- [The Nameless City](fiction/nc.html), captured 2026-12-06
-- [The Night Ocean](fiction/no.html), captured 2026-07-31
-- [The Other Gods](fiction/og.html), captured 2026-12-06
-- [The Outsider](fiction/o.html), captured 2026-12-07
-- [The Picture in the House](fiction/ph.html), captured 2026-11-19
-- [The Quest of Iranon](fiction/qi.html), captured 2026-07-31
-- [The Rats in the Walls](fiction/rw.html), captured 2026-11-16
-- [The Secret Cave](fiction/sc.html), captured 2026-07-31
-- [The Shadow out of Time](fiction/sot.html), captured 2026-12-01
-- [The Shadow over Innsmouth](fiction/soi.html), captured 2026-12-05
-- [The Shunned House](fiction/sh.html), captured 2026-12-10
-- [The Silver Key](fiction/sk.html), captured 2026-12-06
-- [The Slaying of the Monster](fiction/sm.html), captured 2026-07-31
-- [The Statement of Randolph Carter](fiction/src.html), captured 2026-10-31
-- [The Strange High House in the Mist](fiction/shh.html), captured 2026-12-01
-- [The Street](fiction/s.html), captured 2026-07-31
-- [The Temple](fiction/te.html), captured 2026-12-07
-- [The Terrible Old Man](fiction/tom.html), captured 2026-09-18
-- [The Thing on the Doorstep](fiction/td.html), captured 2026-12-01
-- [The Tomb](fiction/t.html), captured 2026-12-07
-- [The Transition of Juan Romero](fiction/tjr.html), captured 2026-07-31
-- [The Trap](fiction/trap.html), captured 2026-07-31
-- [The Tree](fiction/tr.html), captured 2026-07-31
-- [The Tree on the Hill](fiction/th.html), captured 2026-07-31
-- [The Unnamable](fiction/u.html), captured 2026-11-15
-- [The Very Old Folk](fiction/vof.html), captured 2026-07-31
-- [The Whisperer in Darkness](fiction/wid.html), captured 2026-12-01
-- [The White Ship](fiction/ws.html), captured 2026-10-05
-- [Through the Gates of the Silver Key](fiction/tgsk.html), captured 2026-12-01
-- [Till A’ the Seas](fiction/tas.html), captured 2026-08-17
-- [Two Black Bottles](fiction/tbb.html), captured 2026-08-17
-- [Under the Pyramids](fiction/up.html), captured 2026-12-07
-- [What the Moon Brings](fiction/wmb.html), captured 2026-08-08
-- [Winged Death](fiction/wd.html), captured 2026-07-31
+- [A Reminiscence of Dr. Samuel Johnson](fiction/rdsj.html), captured 2026-12-07; first published: The United Amateur vol. 17, no. 2 (November 1917): 21–24. [original](https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx)
+- [Ashes](fiction/as.html), captured 2026-07-31; first published: Weird Tales vol. 3, no. 3 (March 1924): 22–24. [original](https://www.hplovecraft.com/writings/texts/fiction/as.aspx)
+- [At the Mountains of Madness](fiction/mm.html), captured 2026-12-07; first published: Astounding Stories vol. 16, no. 6 (February 1936): 8–32; vol. 17, no. 1 (March 1936): 125–155; vol. 17, no. 2 (April 1936): 132–150. [original](https://www.hplovecraft.com/writings/texts/fiction/mm.aspx)
+- [Azathoth](fiction/az.html), captured 2026-11-12; first published: Leaves no. 2 (1938): 107. [original](https://www.hplovecraft.com/writings/texts/fiction/az.aspx)
+- [Beyond the Wall of Sleep](fiction/bws.html), captured 2026-11-12; first published: Pine Cones vol. 1, no. 6 (October 1919): 2–10. [original](https://www.hplovecraft.com/writings/texts/fiction/bws.aspx)
+- [Celephais](fiction/c.html), captured 2026-12-06; first published: The Rainbow vol. 2, no. 2 (May 1922): 10–12. [original](https://www.hplovecraft.com/writings/texts/fiction/c.aspx)
+- [Collapsing Cosmoses](fiction/clc.html), captured 2026-07-31; first published: Leaves no. 2 (1938): 100–101. [original](https://www.hplovecraft.com/writings/texts/fiction/clc.aspx)
+- [Cool Air](fiction/ca.html), captured 2026-12-03; first published: Tales of Magic and Mystery vol. 1, no. 4 (March 1928): 29–34. [original](https://www.hplovecraft.com/writings/texts/fiction/ca.aspx)
+- [Dagon](fiction/d.html), captured 2026-11-23; first published: The Vagrant no. 11 (November 1919): 23–29. [original](https://www.hplovecraft.com/writings/texts/fiction/d.aspx)
+- [Deaf, Dumb, and Blind](fiction/ddb.html), captured 2026-11-12; first published: Weird Tales vol. 5, no. 4 (April 1925): 25–30, 177–179. [original](https://www.hplovecraft.com/writings/texts/fiction/ddb.aspx)
+- [Discarded Draft of "The Shadow over Innsmouth](fiction/soidd.html), captured 2026-07-31; first published: The Acolyte vol. 2, no. 2 (Spring 1944): 3–7. [original](https://www.hplovecraft.com/writings/texts/fiction/soidd.aspx)
+- [Ex Oblivione](fiction/eo.html), captured 2026-10-22; first published: The United Amateur vol. 20, no. 4 (March 1921): 59–60. [original](https://www.hplovecraft.com/writings/texts/fiction/eo.aspx)
+- [Facts concerning the Late Arthur Jermyn and His Family](fiction/faj.html), captured 2026-10-22; first published: The Wolverine no. 9 (March 1921): 3–11; no. 10 (June 1921): 6–11. [original](https://www.hplovecraft.com/writings/texts/fiction/faj.aspx)
+- [From Beyond](fiction/fb.html), captured 2026-11-13; first published: The Fantasy Fan vol. 1, no. 10 (June 1934): [147]–151, 160. [original](https://www.hplovecraft.com/writings/texts/fiction/fb.aspx)
+- [H.P. Lovecraft’s "The Thing in the Moonlight](fiction/tm.html), captured 2026-08-30; first published: Bizarre vol. 4, no. 1 (January 1941): 5, 20. [original](https://www.hplovecraft.com/writings/texts/fiction/tm.aspx)
+- [He](fiction/he.html), captured 2026-12-09; first published: Weird Tales vol. 8, no. 3 (September 1926): 373–380. [original](https://www.hplovecraft.com/writings/texts/fiction/he.aspx)
+- [Herbert West—Reanimator](fiction/hwr.html), captured 2026-12-03; first published: Home Brew vol. 1, no. 1 (February 1922): 19–25 (as “Grewsome Tales: I—From the Dark”); vol. 1, no. 2 (March 1922): 45–50 (as “Grewsome Tales: II. The Plague Demon”); vol. 1, no. 3 (April 1922): 21–26 (as “Grewsome Tales: III—Six Shots by Moonlight”); vol. 1, no. 4 (May 1922): 53–58 (as “Grewsome Tales: IV—The Scream of the Dead”); vol. 1, no. 5 (June 1922): 45–50 (as “The Horror from the Shadows”); vol. 1, no. 6 (July 1922): 57–62 (as “The Tomb-Legions”). [original](https://www.hplovecraft.com/writings/texts/fiction/hwr.aspx)
+- [History of the Necronomicon](fiction/hn.html), captured 2026-11-25; first published: A History of the Necronomicon. Oakman, AL: Wilson H. Shepherd (The Rebel Press), November 1937. 2–4. [original](https://www.hplovecraft.com/writings/texts/fiction/hn.aspx)
+- [Hypnos](fiction/hy.html), captured 2026-10-02; first published: The National Amateur vol. 45, no. 5 (May 1923): 1–3. [original](https://www.hplovecraft.com/writings/texts/fiction/hy.aspx)
+- [Ibid](fiction/ibid.html), captured 2026-10-08; first published: O-Wash-Ta-Nong vol. 3, no. 1 (January 1938): 11–13. [original](https://www.hplovecraft.com/writings/texts/fiction/ibid.aspx)
+- [In the Vault](fiction/iv.html), captured 2026-10-31; first published: The Tryout vol. 10, no. 6 (November 1925): [3–17]. [original](https://www.hplovecraft.com/writings/texts/fiction/iv.aspx)
+- [In the Walls of Eryx](fiction/iwe.html), captured 2026-11-01; first published: Weird Tales vol. 34, no. 4 (October 1939): 50–68. [original](https://www.hplovecraft.com/writings/texts/fiction/iwe.aspx)
+- [Medusa’s Coil](fiction/mc.html), captured 2026-10-12; first published: Weird Tales vol. 33, no. 1 (January 1938 [1939]): 26–53. [original](https://www.hplovecraft.com/writings/texts/fiction/mc.aspx)
+- [Memory](fiction/m.html), captured 2026-08-08; first published: The United Co-operative vol. 1, no. 2 (June 1919): 8. [original](https://www.hplovecraft.com/writings/texts/fiction/m.aspx)
+- [Nyarlathotep](fiction/n.html), captured 2026-12-01; first published: The United Amateur vol. 20, no. 2 (November 1920): 19–21. [original](https://www.hplovecraft.com/writings/texts/fiction/n.aspx)
+- [Old Bugs](fiction/ob.html), captured 2026-07-31; first published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. [76]–84. [original](https://www.hplovecraft.com/writings/texts/fiction/ob.aspx)
+- [Out of the Aeons](fiction/oa.html), captured 2026-11-22; first published: Weird Tales vol. 25, no. 4 (April 1935): 478–496 (as “Out of the Eons”). [original](https://www.hplovecraft.com/writings/texts/fiction/oa.aspx)
+- [Pickman’s Model](fiction/pm.html), captured 2026-11-08; first published: Weird Tales vol. 10, no. 4 (October 1927): 505–514. [original](https://www.hplovecraft.com/writings/texts/fiction/pm.aspx)
+- [Poetry and the Gods](fiction/pg.html), captured 2026-08-08; first published: The United Amateur vol. 20, no. 1 (September 1920): 1–4. [original](https://www.hplovecraft.com/writings/texts/fiction/pg.aspx)
+- [Polaris](fiction/p.html), captured 2026-12-07; first published: The Philosopher vol. 1, no. 1 (December 1920): 3–5. [original](https://www.hplovecraft.com/writings/texts/fiction/p.aspx)
+- [Sweet Ermengarde](fiction/se.html), captured 2026-08-17; first published: Beyond the Wall of Sleep. Sauk City, WI: Arkham House, 1943. 349–353. [original](https://www.hplovecraft.com/writings/texts/fiction/se.aspx)
+- [The Alchemist](fiction/a.html), captured 2026-07-31; first published: The United Amateur vol. 16, no. 4 (November 1916): 53–57. [original](https://www.hplovecraft.com/writings/texts/fiction/a.aspx)
+- [The Battle that Ended the Century](fiction/bec.html), captured 2026-08-17; first published: The Battle That Ended the Century. De Land, FL: R. H. Barlow, [1934]. [1–2]. [original](https://www.hplovecraft.com/writings/texts/fiction/bec.aspx)
+- [The Beast in the Cave](fiction/bc.html), captured 2026-11-19; first published: The Vagrant no. 7 (June 1918): 113–120. [original](https://www.hplovecraft.com/writings/texts/fiction/bc.aspx)
+- [The Book](fiction/b.html), captured 2026-11-12; first published: Leaves no. 2 (1938): 110–112. [original](https://www.hplovecraft.com/writings/texts/fiction/b.aspx)
+- [The Call of Cthulhu](fiction/cc.html), captured 2026-12-07; first published: Weird Tales vol. 11, no. 2 (February 1928): 159–178, 287. [original](https://www.hplovecraft.com/writings/texts/fiction/cc.aspx)
+- [The Case of Charles Dexter Ward](fiction/cdw.html), captured 2026-12-01; first published: Weird Tales vol. 35, no. 9 (May 1941): 8–40; vol. 35, no. 10 (July 1941): 84–121. [original](https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx)
+- [The Cats of Ulthar](fiction/cu.html), captured 2026-10-31; first published: The Tryout vol. 6, no. 11 (November 1920): [3–9]. [original](https://www.hplovecraft.com/writings/texts/fiction/cu.aspx)
+- [The Challenge from Beyond](fiction/cb.html), captured 2026-07-31; first published: Fantasy Magazine vol. 5, no. 4 (September 1935): 221–229. [original](https://www.hplovecraft.com/writings/texts/fiction/cb.aspx)
+- [The Colour out of Space](fiction/cs.html), captured 2026-12-01; first published: Amazing Stories vol. 2, no. 6 (September 1927): 557–567. [original](https://www.hplovecraft.com/writings/texts/fiction/cs.aspx)
+- [The Crawling Chaos](fiction/crc.html), captured 2026-09-19; first published: The United Co-operative vol. 1, no. 3 (April 1921): 1–6. [original](https://www.hplovecraft.com/writings/texts/fiction/crc.aspx)
+- [The Curse of Yig](fiction/cy.html), captured 2026-11-25; first published: Weird Tales vol. 14, no. 5 (November 1929): 625–636. [original](https://www.hplovecraft.com/writings/texts/fiction/cy.aspx)
+- [The Descendant](fiction/de.html), captured 2026-08-03; first published: Leaves no. 2 (1938): 107–110. [original](https://www.hplovecraft.com/writings/texts/fiction/de.aspx)
+- [The Diary of Alonzo Typer](fiction/dat.html), captured 2026-07-31; first published: Weird Tales vol. 31, no. 2 (February 1938): 152–166. [original](https://www.hplovecraft.com/writings/texts/fiction/dat.aspx)
+- [The Disinterment](fiction/di.html), captured 2026-12-06; first published: Weird Tales vol. 29, no. 1 (January 1937): 95–102. [original](https://www.hplovecraft.com/writings/texts/fiction/di.aspx)
+- [The Doom That Came to Sarnath](fiction/ds.html), captured 2026-12-02; first published: The Scot no. 44 (June 1920): 90–98. [original](https://www.hplovecraft.com/writings/texts/fiction/ds.aspx)
+- [The Dream-Quest of Unknown Kadath](fiction/dq.html), captured 2026-12-01; first published: Beyond the Wall of Sleep. Sauk City, WI: Arkham House, 1943. 76–134. [original](https://www.hplovecraft.com/writings/texts/fiction/dq.aspx)
+- [The Dreams in the Witch House](fiction/dwh.html), captured 2026-11-16; first published: Weird Tales vol. 22, no. 1 (July 1933): 86–111. [original](https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx)
+- [The Dunwich Horror](fiction/dh.html), captured 2026-12-01; first published: Weird Tales vol. 13, no. 4 (April 1929): 481–508. [original](https://www.hplovecraft.com/writings/texts/fiction/dh.aspx)
+- [The Electric Executioner](fiction/ee.html), captured 2026-11-25; first published: Weird Tales vol. 16, no. 2 (August 1930): 223–236. [original](https://www.hplovecraft.com/writings/texts/fiction/ee.aspx)
+- [The Evil Clergyman](fiction/ec.html), captured 2026-12-07; first published: Weird Tales vol. 33, no. 4 (April 1939): 135–137 (as “The Wicked Clergyman”). [original](https://www.hplovecraft.com/writings/texts/fiction/ec.aspx)
+- [The Festival](fiction/f.html), captured 2026-11-25; first published: Weird Tales vol. 5, no. 1 (January 1925): 169–174. [original](https://www.hplovecraft.com/writings/texts/fiction/f.aspx)
+- [The Ghost-Eater](fiction/ge.html), captured 2026-10-07; first published: Weird Tales vol. 3, no. 4 (April 1924): 72–75. [original](https://www.hplovecraft.com/writings/texts/fiction/ge.aspx)
+- [The Green Meadow](fiction/gm.html), captured 2026-07-31; first published: The Vagrant no. 15 (Spring 1927): 188–195. [original](https://www.hplovecraft.com/writings/texts/fiction/gm.aspx)
+- [The Haunter of the Dark](fiction/hd.html), captured 2026-12-10; first published: Weird Tales vol. 28, no. 5 (December 1936): 538–553. [original](https://www.hplovecraft.com/writings/texts/fiction/hd.aspx)
+- [The Hoard of the Wizard-Beast](fiction/hwb.html), captured 2026-08-25; first published: “The Hoard of the Wizard-Beast” and One Other. West Warwick, RI: Necronomicon Press, October 1994. 9–13. [original](https://www.hplovecraft.com/writings/texts/fiction/hwb.aspx)
+- [The Horror at Martin’s Beach](fiction/hmb.html), captured 2026-08-17; first published: Weird Tales vol. 2, no. 4 (November 1923): 75–76, 83 (as “The Invisible Monster”). [original](https://www.hplovecraft.com/writings/texts/fiction/hmb.aspx)
+- [The Horror at Red Hook](fiction/hrh.html), captured 2026-11-15; first published: Weird Tales vol. 9, no. 1 (January 1927): 59–73. [original](https://www.hplovecraft.com/writings/texts/fiction/hrh.aspx)
+- [The Horror in the Burying-Ground](fiction/hb.html), captured 2026-07-31; first published: Weird Tales vol. 29, no. 5 (May 1937): 596–606. [original](https://www.hplovecraft.com/writings/texts/fiction/hb.aspx)
+- [The Horror in the Museum](fiction/hm.html), captured 2026-09-18; first published: Weird Tales vol. 22, no. 1 (July 1933): 49–68. [original](https://www.hplovecraft.com/writings/texts/fiction/hm.aspx)
+- [The Hound](fiction/h.html), captured 2026-11-15; first published: Weird Tales vol. 3, no. 2 (February 1924): 50–52, 78. [original](https://www.hplovecraft.com/writings/texts/fiction/h.aspx)
+- [The Last Test](fiction/lt.html), captured 2026-12-07; first published: Weird Tales vol. 12, no. 5 (November 1928): 625–656. [original](https://www.hplovecraft.com/writings/texts/fiction/lt.aspx)
+- [The Little Glass Bottle](fiction/lgb.html), captured 2026-10-13; first published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 45–46. [original](https://www.hplovecraft.com/writings/texts/fiction/lgb.aspx)
+- [The Loved Dead](fiction/ld.html), captured 2026-12-07; first published: Weird Tales vol. 4, no. 2 (May-June-July 1924): 54–57. [original](https://www.hplovecraft.com/writings/texts/fiction/ld.aspx)
+- [The Lurking Fear](fiction/lf.html), captured 2026-12-01; first published: Home Brew vol. 2, no. 6 (January, 1923): 4–10; vol. 3, no. 1 (February, 1923): 18–23; vol. 3, no. 2 (March, 1923): 31–37, 44; vol. 3, no. 3 (April, 1923): 35–42. [original](https://www.hplovecraft.com/writings/texts/fiction/lf.aspx)
+- [The Man of Stone](fiction/ms.html), captured 2026-11-21; first published: Wonder Stories vol. 4, no. 5 (October 1932): 440–445, 470. [original](https://www.hplovecraft.com/writings/texts/fiction/ms.aspx)
+- [The Moon-Bog](fiction/mb.html), captured 2026-08-17; first published: Weird Tales vol. 7, no. 6 (June 1926): 805–810. [original](https://www.hplovecraft.com/writings/texts/fiction/mb.aspx)
+- [The Mound](fiction/mo.html), captured 2026-11-15; first published: Weird Tales vol. 35, no. 6 (November 1940): 98–120. [original](https://www.hplovecraft.com/writings/texts/fiction/mo.aspx)
+- [The Music of Erich Zann](fiction/mez.html), captured 2026-12-07; first published: The National Amateur vol. 44, no. 4 (March 1922): 38–39, 40. [original](https://www.hplovecraft.com/writings/texts/fiction/mez.aspx)
+- [The Mysterious Ship](fiction/mys.html), captured 2026-08-17; first published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 52–53. [original](https://www.hplovecraft.com/writings/texts/fiction/mys.aspx)
+- [The Mystery of the Grave-Yard](fiction/mg.html), captured 2026-08-17; first published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 48–52. [original](https://www.hplovecraft.com/writings/texts/fiction/mg.aspx)
+- [The Nameless City](fiction/nc.html), captured 2026-12-06; first published: The Wolverine no. 11 (November 1921): 3–15. [original](https://www.hplovecraft.com/writings/texts/fiction/nc.aspx)
+- [The Night Ocean](fiction/no.html), captured 2026-07-31; first published: The Californian vol. 4, no. 3 (Winter 1936): [41]–56. [original](https://www.hplovecraft.com/writings/texts/fiction/no.aspx)
+- [The Other Gods](fiction/og.html), captured 2026-12-06; first published: The Fantasy Fan vol. 1, no. 3 (November 1933): [35]–38. [original](https://www.hplovecraft.com/writings/texts/fiction/og.aspx)
+- [The Outsider](fiction/o.html), captured 2026-12-07; first published: Weird Tales vol. 7, no. 4 (April 1926): 449–453. [original](https://www.hplovecraft.com/writings/texts/fiction/o.aspx)
+- [The Picture in the House](fiction/ph.html), captured 2026-11-19; first published: The National Amateur vol. 41, no. 6 (July 1919 [sic]): 246–249. [original](https://www.hplovecraft.com/writings/texts/fiction/ph.aspx)
+- [The Quest of Iranon](fiction/qi.html), captured 2026-07-31; first published: Galleon vol. 1, no. 5 (July–August 1935): 12–20. [original](https://www.hplovecraft.com/writings/texts/fiction/qi.aspx)
+- [The Rats in the Walls](fiction/rw.html), captured 2026-11-16; first published: Weird Tales vol. 3, no. 3 (March 1924): 25–31. [original](https://www.hplovecraft.com/writings/texts/fiction/rw.aspx)
+- [The Secret Cave](fiction/sc.html), captured 2026-07-31; first published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 46–47. [original](https://www.hplovecraft.com/writings/texts/fiction/sc.aspx)
+- [The Shadow out of Time](fiction/sot.html), captured 2026-12-01; first published: Astounding Stories vol. 17, no. 4 (June 1936): 110–154. [original](https://www.hplovecraft.com/writings/texts/fiction/sot.aspx)
+- [The Shadow over Innsmouth](fiction/soi.html), captured 2026-12-05; first published: The Shadow over Innsmouth. Everett, PA: Visionary Publishing Co., 1936. 13–72, 74–125, 127–42, 144–58. [original](https://www.hplovecraft.com/writings/texts/fiction/soi.aspx)
+- [The Shunned House](fiction/sh.html), captured 2026-12-10; first published: The Shunned House. Athol, MA: W. Paul Cook (The Recluse Press), 1928. 9–59. [original](https://www.hplovecraft.com/writings/texts/fiction/sh.aspx)
+- [The Silver Key](fiction/sk.html), captured 2026-12-06; first published: Weird Tales vol. 13, no. 1 (January 1929): 41–49, 144. [original](https://www.hplovecraft.com/writings/texts/fiction/sk.aspx)
+- [The Slaying of the Monster](fiction/sm.html), captured 2026-07-31; first published: “The Hoard of the Wizard-Beast” and One Other. West Warwick, RI: Necronomicon Press, October 1994. 14. [original](https://www.hplovecraft.com/writings/texts/fiction/sm.aspx)
+- [The Statement of Randolph Carter](fiction/src.html), captured 2026-10-31; first published: The Vagrant no. 13 (May 1920): 41–48. [original](https://www.hplovecraft.com/writings/texts/fiction/src.aspx)
+- [The Strange High House in the Mist](fiction/shh.html), captured 2026-12-01; first published: Weird Tales vol. 18, no. 3 (October 1931): 394–400. [original](https://www.hplovecraft.com/writings/texts/fiction/shh.aspx)
+- [The Street](fiction/s.html), captured 2026-07-31; first published: The Wolverine no. 8 (December 1920): 2–12. [original](https://www.hplovecraft.com/writings/texts/fiction/s.aspx)
+- [The Temple](fiction/te.html), captured 2026-12-07; first published: Weird Tales vol. 6, no. 3 (September 1925): 329–336, 429–431. [original](https://www.hplovecraft.com/writings/texts/fiction/te.aspx)
+- [The Terrible Old Man](fiction/tom.html), captured 2026-09-18; first published: The Tryout vol. 7, no. 4 (July 1921): [12–16]. [original](https://www.hplovecraft.com/writings/texts/fiction/tom.aspx)
+- [The Thing on the Doorstep](fiction/td.html), captured 2026-12-01; first published: Weird Tales vol. 29, no. 1 (January 1937): 52–70. [original](https://www.hplovecraft.com/writings/texts/fiction/td.aspx)
+- [The Tomb](fiction/t.html), captured 2026-12-07; first published: The Vagrant no. 14 (March 1922): 50–64. [original](https://www.hplovecraft.com/writings/texts/fiction/t.aspx)
+- [The Transition of Juan Romero](fiction/tjr.html), captured 2026-07-31; first published: Marginalia. Sauk City, WI: Arkham House, 1944. [276]–284. [original](https://www.hplovecraft.com/writings/texts/fiction/tjr.aspx)
+- [The Trap](fiction/trap.html), captured 2026-07-31; first published: Strange Tales of Mystery and Terror vol. 2, no. 1 (March 1932): 73–88. [original](https://www.hplovecraft.com/writings/texts/fiction/trap.aspx)
+- [The Tree](fiction/tr.html), captured 2026-07-31; first published: The Tryout vol. 7, no. 7 (October 1921): [3–10]. [original](https://www.hplovecraft.com/writings/texts/fiction/tr.aspx)
+- [The Tree on the Hill](fiction/th.html), captured 2026-07-31; first published: Polaris vol. 1, no. 4 (September 1940): 4–11. [original](https://www.hplovecraft.com/writings/texts/fiction/th.aspx)
+- [The Unnamable](fiction/u.html), captured 2026-11-15; first published: Weird Tales vol. 6, no. 1 (July 1925): 78–82. [original](https://www.hplovecraft.com/writings/texts/fiction/u.aspx)
+- [The Very Old Folk](fiction/vof.html), captured 2026-07-31; first published: Scienti-Snaps vol. 3, no. 3 (Summer 1940): 4–8. [original](https://www.hplovecraft.com/writings/texts/fiction/vof.aspx)
+- [The Whisperer in Darkness](fiction/wid.html), captured 2026-12-01; first published: Weird Tales vol. 18, no. 1 (August 1931): 32–72. [original](https://www.hplovecraft.com/writings/texts/fiction/wid.aspx)
+- [The White Ship](fiction/ws.html), captured 2026-10-05; first published: The United Amateur vol. 19, no. 2 (November 1919): 30–33. [original](https://www.hplovecraft.com/writings/texts/fiction/ws.aspx)
+- [Through the Gates of the Silver Key](fiction/tgsk.html), captured 2026-12-01; first published: Weird Tales vol. 24, no. 1 (July 1934): 60–85. [original](https://www.hplovecraft.com/writings/texts/fiction/tgsk.aspx)
+- [Till A’ the Seas](fiction/tas.html), captured 2026-08-17; first published: The Californian vol. 3, no. 1 (Summer 1935): 3–7. [original](https://www.hplovecraft.com/writings/texts/fiction/tas.aspx)
+- [Two Black Bottles](fiction/tbb.html), captured 2026-08-17; first published: Weird Tales vol. 10, no. 2 (August 1927): 251–258, 287. [original](https://www.hplovecraft.com/writings/texts/fiction/tbb.aspx)
+- [Under the Pyramids](fiction/up.html), captured 2026-12-07; first published: Weird Tales vol. 4, no. 2 (May-June-July 1924): 3–12 (as “Imprisoned with the Pharaohs”). [original](https://www.hplovecraft.com/writings/texts/fiction/up.aspx)
+- [What the Moon Brings](fiction/wmb.html), captured 2026-08-08; first published: The National Amateur vol. 45, no. 5 (May 1923): 9. [original](https://www.hplovecraft.com/writings/texts/fiction/wmb.aspx)
+- [Winged Death](fiction/wd.html), captured 2026-07-31; first published: Weird Tales vol. 23, no. 3 (March 1934): 299–315. [original](https://www.hplovecraft.com/writings/texts/fiction/wd.aspx)
 
 ## Poetry
 
-- [[Christmas Greetings to Annie E. P. Gamwell]](poetry/p470.html), captured 2026-07-31
-- [[Christmas Greetings to Eugene B. Kuntz et al.]](poetry/p367.html), captured 2026-07-31
-- [[Christmas Greetings to Felis (Frank Belknap Long's cat)]](poetry/p473.html), captured 2026-08-12
-- [[Christmas Greetings to Felis (Frank Belknap Long's cat)]](poetry/p445.html), captured 2026-07-30
-- [[Christmas Greetings to Laurie A. Sawyer]](poetry/p395.html), captured 2026-07-30
-- [[Christmas Greetings to Rheinhart Kleiner]](poetry/p441.html), captured 2026-07-30
-- [[Christmas Greetings to Sonia H. Greene]](poetry/p432.html), captured 2026-08-17
-- [A Garden](poetry/p100.html), captured 2026-08-08
-- [An American to Mother England](poetry/p061.html), captured 2026-07-31
-- [Arcadia](poetry/p337.html), captured 2026-07-31
-- [Astrophobos](poetry/p122.html), captured 2026-11-15
-- [Christmas](poetry/p209.html), captured 2026-11-15
-- [Dead Passion's Flame](poetry/p336.html), captured 2026-07-31
-- [Despair](poetry/p168.html), captured 2026-11-15
-- [Fact and Fancy](poetry/p093.html), captured 2026-07-31
-- [Festival](poetry/p265.html), captured 2026-07-31
-- [Fungi from Yuggoth](poetry/p289.html), captured 2026-11-15
-- [Hallowe'en in a Suburb](poetry/p267.html), captured 2026-07-31
-- [In a Sequester'd Providence Churchyard Where Once Poe Walk'd](poetry/p340.html), captured 2026-07-31
-- [Laeta; a Lament](poetry/p131.html), captured 2026-08-08
-- [Life's Mystery](poetry/p353.html), captured 2026-07-31
-- [Lines on Gen. Robert Edward Lee](poetry/p068.html), captured 2026-07-31
-- [Nathicana](poetry/p355.html), captured 2026-12-07
-- [Nemesis](poetry/p121.html), captured 2026-11-15
-- [Ode for July Fourth, 1917](poetry/p109.html), captured 2026-07-31
-- [On Reading Lord Dunsany's Book of Wonder](poetry/p196.html), captured 2026-07-31
-- [On Receiving a Picture of Swans](poetry/p051.html), captured 2026-12-10
-- [Pacifist War Song--1917](poetry/p095.html), captured 2026-07-31
-- [Poemata Minora, Volume II](poetry/p004.html), captured 2026-07-31
-- [Providence](poetry/p245.html), captured 2026-07-31
-- [Psychopompos: A Tale in Rhyme](poetry/p139.html), captured 2026-07-31
-- [Revelation](poetry/p170.html), captured 2026-07-31
-- [Sunset](poetry/p124.html), captured 2026-07-31
-- [The Ancient Track](poetry/p286.html), captured 2026-08-08
-- [The Cats](poetry/p253.html), captured 2026-11-10
-- [The City](poetry/p184.html), captured 2026-11-15
-- [The Conscript](poetry/p163.html), captured 2026-07-31
-- [The House](poetry/p181.html), captured 2026-10-22
-- [The Messenger](poetry/p287.html), captured 2026-07-31
-- [The Nightmare Lake](poetry/p190.html), captured 2026-08-08
-- [The Outpost](poetry/p285.html), captured 2026-07-31
-- [The Peace Advocate](poetry/p104.html), captured 2026-07-31
-- [The Poe-et's Nightmare](poetry/p085.html), captured 2026-07-31
-- [The Rose of England](poetry/p078.html), captured 2026-07-31
-- [The Wood](poetry/p281.html), captured 2026-08-08
-- [To Clark Ashton Smith, Esq., upon His Phantastick Tales, Verses, Pictures, and Sculptures](poetry/p342.html), captured 2026-08-17
-- [To Edward John Moreton Drax Plunkett, Eighteenth Baron Dunsany](poetry/p187.html), captured 2026-07-31
-- [Unda; or, The Bride of the Sea](poetry/p052.html), captured 2026-07-31
-- [Waste Paper - A Poem of Profound Insignificance](poetry/p228.html), captured 2026-12-08
+- [[Christmas Greetings to Annie E. P. Gamwell]](poetry/p470.html), captured 2026-07-31; first published: The Ancient Track: The Complete Poetical Works of H. P. Lovecraft. San Francisco, CA: Night Shade Books, 2001, 330. [original](https://www.hplovecraft.com/writings/texts/poetry/p470.aspx)
+- [[Christmas Greetings to Eugene B. Kuntz et al.]](poetry/p367.html), captured 2026-07-31; first published: The Ancient Track: The Complete Poetical Works of H. P. Lovecraft. San Francisco, CA: Night Shade Books, 2001, 310. [original](https://www.hplovecraft.com/writings/texts/poetry/p367.aspx)
+- [[Christmas Greetings to Felis (Frank Belknap Long's cat)]](poetry/p473.html), captured 2026-08-12; first published: The Ancient Track: The Complete Poetical Works of H. P. Lovecraft. San Francisco, CA: Night Shade Books, 2001, 330. [original](https://www.hplovecraft.com/writings/texts/poetry/p473.aspx)
+- [[Christmas Greetings to Felis (Frank Belknap Long's cat)]](poetry/p445.html), captured 2026-07-30; first published: The Ancient Track: The Complete Poetical Works of H. P. Lovecraft. San Francisco, CA: Night Shade Books, 2001, 324–25. [original](https://www.hplovecraft.com/writings/texts/poetry/p445.aspx)
+- [[Christmas Greetings to Laurie A. Sawyer]](poetry/p395.html), captured 2026-07-30; first published: The Ancient Track: The Complete Poetical Works of H. P. Lovecraft. San Francisco, CA: Night Shade Books, 2001, 316. [original](https://www.hplovecraft.com/writings/texts/poetry/p395.aspx)
+- [[Christmas Greetings to Rheinhart Kleiner]](poetry/p441.html), captured 2026-07-30; first published: The Ancient Track: The Complete Poetical Works of H. P. Lovecraft. San Francisco, CA: Night Shade Books, 2001, 324. [original](https://www.hplovecraft.com/writings/texts/poetry/p441.aspx)
+- [[Christmas Greetings to Sonia H. Greene]](poetry/p432.html), captured 2026-08-17; first published: The Ancient Track: The Complete Poetical Works of H. P. Lovecraft. San Francisco, CA: Night Shade Books, 2001, 322. [original](https://www.hplovecraft.com/writings/texts/poetry/p432.aspx)
+- [A Garden](poetry/p100.html), captured 2026-08-08; first published: The Vagrant, [Spring 1927], 60. [original](https://www.hplovecraft.com/writings/texts/poetry/p100.aspx)
+- [An American to Mother England](poetry/p061.html), captured 2026-07-31; first published: Poesy, 1, No. 7 (January 1916), 62. [original](https://www.hplovecraft.com/writings/texts/poetry/p061.aspx)
+- [Arcadia](poetry/p337.html), captured 2026-07-31; first published: A Winter Wish. By H. P. Lovecraft, Edited by Tom Collins. Chapel Hill, NC: Whispers Press, 1977, 136. [original](https://www.hplovecraft.com/writings/texts/poetry/p337.aspx)
+- [Astrophobos](poetry/p122.html), captured 2026-11-15; first published: The United Amateur, 17, No. 3 (January 1918), 38. [original](https://www.hplovecraft.com/writings/texts/poetry/p122.aspx)
+- [Christmas](poetry/p209.html), captured 2026-11-15; first published: The Tryout, 6, No. 11 (November 1920), 16. [original](https://www.hplovecraft.com/writings/texts/poetry/p209.aspx)
+- [Dead Passion's Flame](poetry/p336.html), captured 2026-07-31; first published: A Winter Wish. By H. P. Lovecraft, Edited by Tom Collins. Chapel Hill, NC: Whispers Press, 1977, 136. [original](https://www.hplovecraft.com/writings/texts/poetry/p336.aspx)
+- [Despair](poetry/p168.html), captured 2026-11-15; first published: Pine Cones, 1, No. 4 (June 1919), 13. [original](https://www.hplovecraft.com/writings/texts/poetry/p168.aspx)
+- [Fact and Fancy](poetry/p093.html), captured 2026-07-31; first published: The Tryout, 3, No. 3 (February 1917), 7. [original](https://www.hplovecraft.com/writings/texts/poetry/p093.aspx)
+- [Festival](poetry/p265.html), captured 2026-07-31; first published: Weird Tales, 8, No. 6 (December 1926), 846 (as “Yule Horror”). [original](https://www.hplovecraft.com/writings/texts/poetry/p265.aspx)
+- [Fungi from Yuggoth](poetry/p289.html), captured 2026-11-15; first published: Beyond the Wall of Sleep. Sauk City, WI: Arkham House, 1943, 395–407. [original](https://www.hplovecraft.com/writings/texts/poetry/p289.aspx)
+- [Hallowe'en in a Suburb](poetry/p267.html), captured 2026-07-31; first published: The National Amateur, 48, No. 4 (March 1926), 33 (as “In a Suburb”). [original](https://www.hplovecraft.com/writings/texts/poetry/p267.aspx)
+- [In a Sequester'd Providence Churchyard Where Once Poe Walk'd](poetry/p340.html), captured 2026-07-31; first published: Four Acrostic Sonnets on Edgar Allan Poe. Milwaukee, WI: Maurice W. Moe, 1936. [original](https://www.hplovecraft.com/writings/texts/poetry/p340.aspx)
+- [Laeta; a Lament](poetry/p131.html), captured 2026-08-08; first published: The Tryout, 4, No. 2 (February 1918), 15–16. [original](https://www.hplovecraft.com/writings/texts/poetry/p131.aspx)
+- [Life's Mystery](poetry/p353.html), captured 2026-07-31; first published: A Winter Wish. By H. P. Lovecraft, Edited by Tom Collins. Chapel Hill, NC: Whispers Press, 1977, 137. [original](https://www.hplovecraft.com/writings/texts/poetry/p353.aspx)
+- [Lines on Gen. Robert Edward Lee](poetry/p068.html), captured 2026-07-31; first published: The Coyote, 3, No. 1 (January 1917), 1–2. [original](https://www.hplovecraft.com/writings/texts/poetry/p068.aspx)
+- [Nathicana](poetry/p355.html), captured 2026-12-07; first published: The Vagrant, [Spring 1927], 61–64. [original](https://www.hplovecraft.com/writings/texts/poetry/p355.aspx)
+- [Nemesis](poetry/p121.html), captured 2026-11-15; first published: The Vagrant, No. 7 (June 1918), 41–43. [original](https://www.hplovecraft.com/writings/texts/poetry/p121.aspx)
+- [Ode for July Fourth, 1917](poetry/p109.html), captured 2026-07-31; first published: The United Amateur, 16, No. 9 (July 1917), 121. [original](https://www.hplovecraft.com/writings/texts/poetry/p109.aspx)
+- [On Reading Lord Dunsany's Book of Wonder](poetry/p196.html), captured 2026-07-31; first published: The Silver Clarion, 3, No. 12 (March 1920), 4. [original](https://www.hplovecraft.com/writings/texts/poetry/p196.aspx)
+- [On Receiving a Picture of Swans](poetry/p051.html), captured 2026-12-10; first published: The Conservative, 1, No. 4 (January 1916), 2–3. [original](https://www.hplovecraft.com/writings/texts/poetry/p051.aspx)
+- [Pacifist War Song--1917](poetry/p095.html), captured 2026-07-31; first published: The Tryout, 3, No. 4 (March 1917), 10. [original](https://www.hplovecraft.com/writings/texts/poetry/p095.aspx)
+- [Poemata Minora, Volume II](poetry/p004.html), captured 2026-07-31; first published: “Ode to Selene or Diana” (as “To Selene”). The Tryout, 5, No. 4 (April 1919), 18. [original](https://www.hplovecraft.com/writings/texts/poetry/p004.aspx)
+- [Providence](poetry/p245.html), captured 2026-07-31; first published: The Brooklynite, 14, No. 4 (November 1924), 2–3. [original](https://www.hplovecraft.com/writings/texts/poetry/p245.aspx)
+- [Psychopompos: A Tale in Rhyme](poetry/p139.html), captured 2026-07-31; first published: Vagrant, No. 10 (October 1919), 13–22. [original](https://www.hplovecraft.com/writings/texts/poetry/p139.aspx)
+- [Revelation](poetry/p170.html), captured 2026-07-31; first published: The Tryout, 5, No. 3 (March 1919), 3–4. [original](https://www.hplovecraft.com/writings/texts/poetry/p170.aspx)
+- [Sunset](poetry/p124.html), captured 2026-07-31; first published: The Tryout, 4, No. 1 (December 1917), 8. [original](https://www.hplovecraft.com/writings/texts/poetry/p124.aspx)
+- [The Ancient Track](poetry/p286.html), captured 2026-08-08; first published: Weird Tales, 15, No. 3 (March 1930), 300. [original](https://www.hplovecraft.com/writings/texts/poetry/p286.aspx)
+- [The Cats](poetry/p253.html), captured 2026-11-10; first published: A Winter Wish. By H. P. Lovecraft, Edited by Tom Collins. Chapel Hill, NC: Whispers Press, 1977, 116–17. [original](https://www.hplovecraft.com/writings/texts/poetry/p253.aspx)
+- [The City](poetry/p184.html), captured 2026-11-15; first published: The Vagrant, No. 10 (October 1919), 6–7. [original](https://www.hplovecraft.com/writings/texts/poetry/p184.aspx)
+- [The Conscript](poetry/p163.html), captured 2026-07-31; first published: A Winter Wish. By H. P. Lovecraft, Edited by Tom Collins. Chapel Hill, NC: Whispers Press, 1977, 117–18. [original](https://www.hplovecraft.com/writings/texts/poetry/p163.aspx)
+- [The House](poetry/p181.html), captured 2026-10-22; first published: National Enquirer, 9, No. 11 (11 December 1919), 3. [original](https://www.hplovecraft.com/writings/texts/poetry/p181.aspx)
+- [The Messenger](poetry/p287.html), captured 2026-07-31; first published: Weird Tales, 32, No. 1 (July 1938), 52. [original](https://www.hplovecraft.com/writings/texts/poetry/p287.aspx)
+- [The Nightmare Lake](poetry/p190.html), captured 2026-08-08; first published: The Vagrant, No. 12 (December 1919), 13–14. [original](https://www.hplovecraft.com/writings/texts/poetry/p190.aspx)
+- [The Outpost](poetry/p285.html), captured 2026-07-31; first published: Bacon’s Essays, 3, No. 1 (Spring 1930), 7. [original](https://www.hplovecraft.com/writings/texts/poetry/p285.aspx)
+- [The Peace Advocate](poetry/p104.html), captured 2026-07-31; first published: The Tryout, 3, No. 6 (May 1917), 12–14. [original](https://www.hplovecraft.com/writings/texts/poetry/p104.aspx)
+- [The Poe-et's Nightmare](poetry/p085.html), captured 2026-07-31; first published: The Vagrant, No. 8 (July 1918), 13–23. [original](https://www.hplovecraft.com/writings/texts/poetry/p085.aspx)
+- [The Rose of England](poetry/p078.html), captured 2026-07-31; first published: The Scot, No. 14 (October 1916), 7. [original](https://www.hplovecraft.com/writings/texts/poetry/p078.aspx)
+- [The Wood](poetry/p281.html), captured 2026-08-08; first published: The Tryout, 11, No. 2 (January 1929), 16. [original](https://www.hplovecraft.com/writings/texts/poetry/p281.aspx)
+- [To Clark Ashton Smith, Esq., upon His Phantastick Tales, Verses, Pictures, and Sculptures](poetry/p342.html), captured 2026-08-17; first published: Weird Tales, 31, No. 5 (April 1938), 392. [original](https://www.hplovecraft.com/writings/texts/poetry/p342.aspx)
+- [To Edward John Moreton Drax Plunkett, Eighteenth Baron Dunsany](poetry/p187.html), captured 2026-07-31; first published: The Tryout, 5, No. 11 (November 1919), 11–12. [original](https://www.hplovecraft.com/writings/texts/poetry/p187.aspx)
+- [Unda; or, The Bride of the Sea](poetry/p052.html), captured 2026-07-31; first published: The Providence Amateur, 1, No. 2 (February 1916), 14–16. [original](https://www.hplovecraft.com/writings/texts/poetry/p052.aspx)
+- [Waste Paper - A Poem of Profound Insignificance](poetry/p228.html), captured 2026-12-08; first published: A Winter Wish. By H. P. Lovecraft, Edited by Tom Collins. Chapel Hill, NC: Whispers Press, 1977, 138–41. [original](https://www.hplovecraft.com/writings/texts/poetry/p228.aspx)

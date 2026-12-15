@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # The Strange High House in the Mist
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 18, no. 3 (October 1931): 394–400.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/shh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/shh.aspx). This copy was captured from the Internet Archive.
 
 In the morning mist comes up from the sea by the cliffs beyond Kingsport. White and feathery it comes from the deep to its brothers the clouds, full of dreams of dank pastures and caves of leviathan. And later, in still summer rains on the steep roofs of poets, the clouds scatter bits of those dreams, that men shall not live without rumour of old, strange secrets, and wonders that planets tell planets alone in the night. When tales fly thick in the grottoes of tritons, and conches in seaweed cities blow wild tunes learned from the Elder Ones, then great eager mists flock to heaven laden with lore, and oceanward eyes on the rocks see only a mystic whiteness, as if the cliff’s rim were the rim of all earth, and the solemn bells of buoys tolled free in the aether of faery. 
 
@@ -58,3 +61,7 @@ Worst of all, though, is the shrivelling of old fears in the hearts of Kingsport
 They do not wish the souls of their young men to leave the pleasant hearths and gambrel-roofed taverns of old Kingsport, nor do they wish the laughter and song in that high rocky place to grow louder. For as the voice which has come has brought fresh mists from the sea and from the north fresh lights, so do they say that still other voices will bring more mists and more lights, till perhaps the olden gods (whose existence they hint only in whispers for fear the Congregational parson shall hear) may come out of the deep and from unknown Kadath in the cold waste and make their dwelling on that evilly appropriate crag so close to the gentle hills and valleys of quiet simple fisherfolk. This they do not wish, for to plain people things not of earth are unwelcome; and besides, the Terrible Old Man often recalls what Olney said about a knock that the lone dweller feared, and a shape seen black and inquisitive against the mist through those queer translucent windows of leaded bull’s-eyes. 
 
 All these things, however, the Elder Ones only may decide; and meanwhile the morning mist still comes up by that lonely vertiginous peak with the steep ancient house, that grey low-eaved house where none is seen but where evening brings furtive lights while the north wind tells of strange revels. White and feathery it comes from the deep to its brothers the clouds, full of dreams of dank pastures and caves of leviathan. And when tales fly thick in the grottoes of tritons, and conches in seaweed cities blow wild tunes learned from the Elder Ones, then great eager vapours flock to heaven laden with lore; and Kingsport, nestling uneasy on its lesser cliffs below that awesome hanging sentinel of rock, sees oceanward only a mystic whiteness, as if the cliff’s rim were the rim of all earth, and the solemn bells of the buoys tolled free in the aether of faery.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

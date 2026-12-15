@@ -14,6 +14,9 @@ capture_date: "2026-12-07"
 # The Evil Clergyman
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 33, no. 4 (April 1939): 135–137 (as “The Wicked Clergyman”).*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ec.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ec.aspx). This copy was captured from the Internet Archive.
 
 I was shewn into the attic chamber by a grave, intelligent-looking man with quiet clothes and an iron-grey beard, who spoke to me in this fashion: 
 
@@ -54,3 +57,7 @@ A thin, dark man of medium stature attired in the clerical garb of the Anglican 
 It was the silent first-comer who had burned his books. 
 
 For all the rest of my life, in outward form, I was to be that man!
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-12-07"
 # Under the Pyramids
 
 *by H. P. Lovecraft for Harry Houdini*
+*First published: Weird Tales vol. 4, no. 2 (May-June-July 1924): 3–12 (as “Imprisoned with the Pharaohs”).*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/up.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/up.aspx). This copy was captured from the Internet Archive.
 
 I. Mystery attracts mystery. Ever since the wide appearance of my name as a performer of unexplained feats, I have encountered strange narratives and events which my calling has led people to link with my interests and activities. Some of these have been trivial and irrelevant, some deeply dramatic and absorbing, some productive of weird and perilous experiences, and some involving me in extensive scientific and historical research. Many of these matters I have told and shall continue to tell freely; but there is one of which I speak with great reluctance, and which I am now relating only after a session of grilling persuasion from the publishers of this magazine, who had heard vague rumours of it from other members of my family. 
 
@@ -158,3 +161,7 @@ Then it _did_ emerge&nbsp;.&nbsp;.&nbsp;. it _did_ emerge, and at the sight I tu
 The Great Sphinx! God!—that _idle question_ I asked myself on that sun-blest morning before&nbsp;.&nbsp;.&nbsp;. _what huge and loathsome abnormality was the Sphinx originally carven to represent?_ Accursed is the sight, be it in dream or not, that revealed to me the supreme horror—the Unknown God of the Dead, which licks its colossal chops in the unsuspected abyss, fed hideous morsels by soulless absurdities that should not exist. The five-headed monster that emerged&nbsp;.&nbsp;.&nbsp;. that five-headed monster as large as a hippopotamus&nbsp;.&nbsp;.&nbsp;. the five-headed monster—_and that of which it is the merest fore paw.&nbsp;.&nbsp;.&nbsp;._ 
 
 But I survived, and I know it was only a dream.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

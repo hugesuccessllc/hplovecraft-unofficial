@@ -14,6 +14,9 @@ capture_date: "2026-11-23"
 # Dagon
 
 *by H. P. Lovecraft*
+*First published: The Vagrant no. 11 (November 1919): 23–29.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/d.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/d.aspx). This copy was captured from the Internet Archive.
 
 I am writing this under an appreciable mental strain, since by tonight I shall be no more. Penniless, and at the end of my supply of the drug which alone makes life endurable, I can bear the torture no longer; and shall cast myself from this garret window into the squalid street below. Do not think from my slavery to morphine that I am a weakling or a degenerate. When you have read these hastily scrawled pages you may guess, though never fully realise, why it is that I must have forgetfulness or death. 
 
@@ -52,3 +55,7 @@ When I came out of the shadows I was in a San Francisco hospital; brought thithe
 It is at night, especially when the moon is gibbous and waning, that I see the thing. I tried morphine; but the drug has given only transient surcease, and has drawn me into its clutches as a hopeless slave. So now I am to end it all, having written a full account for the information or the contemptuous amusement of my fellow-men. Often I ask myself if it could not all have been a pure phantasm—a mere freak of fever as I lay sun-stricken and raving in the open boat after my escape from the German man-of-war. This I ask myself, but ever does there come before me a hideously vivid vision in reply. I cannot think of the deep sea without shuddering at the nameless things that may at this very moment be crawling and floundering on its slimy bed, worshipping their ancient stone idols and carving their own detestable likenesses on submarine obelisks of water-soaked granite. I dream of a day when they may rise above the billows to drag down in their reeking talons the remnants of puny, war-exhausted mankind—of a day when the land shall sink, and the dark ocean floor shall ascend amidst universal pandemonium. 
 
 The end is near. I hear a noise at the door, as of some immense slippery body lumbering against it. It shall not find me. God, _that hand!_ The window! The window!
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-23. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

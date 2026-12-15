@@ -14,6 +14,9 @@ capture_date: "2026-10-08"
 # Ibid
 
 *by H. P. Lovecraft*
+*First published: O-Wash-Ta-Nong vol. 3, no. 1 (January 1938): 11–13.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ibid.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ibid.aspx). This copy was captured from the Internet Archive.
 
 (“.&nbsp;.&nbsp;.&nbsp;as Ibid says in his famous _Lives of the Poets._”—From a student theme.) The erroneous idea that Ibid is the author of the _Lives_ is so frequently met with, even among those pretending to a degree of culture, that it is worth correcting. It should be a matter of general knowledge that Cf. is responsible for this work. Ibid’s masterpiece, on the other hand, was the famous _Op. Cit._ wherein all the significant undercurrents of Graeco-Roman expression were crystallised once for all—and with admirable acuteness, notwithstanding the surprisingly late date at which Ibid wrote. There is a false report—very commonly reproduced in modern books prior to Von Schweinkopf’s monumental _Geschichte der Ostrogothen in Italien_—that Ibid was a Romanised Visigoth of Ataulf’s horde who settled in Placentia about 410 A.D. The contrary cannot be too strongly emphasised; for Von Schweinkopf, and since his time Littlewit1 and Bêtenoir,2 have shewn with irrefutable force that this strikingly isolated figure was a genuine Roman—or at least as genuine a Roman as that degenerate and mongrelised age could produce—of whom one might well say what Gibbon said of Boethius, “that he was the last whom Cato or Tully could have acknowledged for their countryman.” He was, like Boethius and nearly all the eminent men of his age, of the great Anician family, and traced his genealogy with much exactitude and self-satisfaction to all the heroes of the republic. His full name—long and pompous according to the custom of an age which had lost the trinomial simplicity of classic Roman nomenclature—is stated by Von Schweinkopf3 to have been Caius Anicius Magnus Furius Camillus Æmilianus Cornelius Valerius Pompeius Julius Ibidus; though Littlewit4 rejects _Æmilianus_ and adds _Claudius Decius Junianus;_ whilst Bêtenoir5 differs radically, giving the full name as Magnus Furius Camillus Aurelius Antoninus Flavius Anicius Petronius Valentinianus Aegidus Ibidus. 
 
@@ -50,3 +53,7 @@ So for generations did the sainted skull of Caius Anicius Magnus Furius Camillus
 5 After Pagi, 50–50. 
 
 6 Not till the appearance of von Schweinkopf’s work in 1797 were St. Ibid and the rhetorician properly re-identified.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-08. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

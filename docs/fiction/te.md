@@ -14,6 +14,9 @@ capture_date: "2026-12-07"
 # The Temple
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 6, no. 3 (September 1925): 329–336, 429–431.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/te.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/te.aspx). This copy was captured from the Internet Archive.
 
 (Manuscript found on the coast of Yucatan.) On August 20, 1917, I, Karl Heinrich, Graf von Altberg-Ehrenstein, Lieutenant-Commander in the Imperial German Navy and in charge of the submarine U-29, deposit this bottle and record in the Atlantic Ocean at a point to me unknown but probably about N. Latitude 20°, W. Longitude 35°, where my ship lies disabled on the ocean floor. I do so because of my desire to set certain unusual facts before the public; a thing I shall not in all probability survive to accomplish in person, since the circumstances surrounding me are as menacing as they are extraordinary, and involve not only the hopeless crippling of the U-29, but the impairment of my iron German will in a manner most disastrous. 
 
@@ -86,3 +89,7 @@ Later incidents are chaotic. As I stared at the uncannily lighted door and windo
 The rest is very simple. My impulse to visit and enter the temple has now become an inexplicable and imperious command which ultimately cannot be denied. My own German will no longer controls my acts, and volition is henceforward possible only in minor matters. Such madness it was which drove Klenze to his death, bareheaded and unprotected in the ocean; but I am a Prussian and a man of sense, and will use to the last what little will I have. When first I saw that I must go, I prepared my diving suit, helmet, and air regenerator for instant donning; and immediately commenced to write this hurried chronicle in the hope that it may some day reach the world. I shall seal the manuscript in a bottle and entrust it to the sea as I leave the U-29 forever. 
 
 I have no fear, not even from the prophecies of the madman Klenze. What I have seen cannot be true, and I know that this madness of my own will at most lead only to suffocation when my air is gone. The light in the temple is a sheer delusion, and I shall die calmly, like a German, in the black and forgotten depths. This daemoniac laughter which I hear as I write comes only from my own weakening brain. So I will carefully don my diving suit and walk boldly up the steps into that primal shrine; that silent secret of unfathomed waters and uncounted years.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-12-06"
 # The Silver Key
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 13, no. 1 (January 1929): 41–49, 144.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sk.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sk.aspx). This copy was captured from the Internet Archive.
 
 When Randolph Carter was thirty he lost the key of the gate of dreams. Prior to that time he had made up for the prosiness of life by nightly excursions to strange and ancient cities beyond space, and lovely, unbelievable garden lands across ethereal seas; but as middle age hardened upon him he felt these liberties slipping away little by little, until at last he was cut off altogether. No more could his galleys sail up the river Oukranos past the gilded spires of Thran, or his elephant caravans tramp through perfumed jungles in Kled, where forgotten palaces with veined ivory columns sleep lovely and unbroken under the moon. 
 
@@ -86,3 +89,7 @@ Half way up Elm Mountain, on the way to the ruins of the old Carter place, they 
 There is talk of apportioning Randolph Carter’s estate among his heirs, but I shall stand firmly against this course because I do not believe he is dead. There are twists of time and space, of vision and reality, which only a dreamer can divine; and from what I know of Carter I think he has merely found a way to traverse these mazes. Whether or not he will ever come back, I cannot say. He wanted the lands of dream he had lost, and yearned for the days of his childhood. Then he found a key, and I somehow believe he was able to use it to strange advantage. 
 
 I shall ask him when I see him, for I expect to meet him shortly in a certain dream-city we both used to haunt. It is rumoured in Ulthar, beyond the river Skai, that a new king reigns on the opal throne in Ilek-Vad, that fabulous town of turrets atop the hollow cliffs of glass overlooking the twilight sea wherein the bearded and finny Gnorri build their singular labyrinths, and I believe I know how to interpret this rumour. Certainly, I look forward impatiently to the sight of that great silver key, for in its cryptical arabesques there may stand symbolised all the aims and mysteries of a blindly impersonal cosmos.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

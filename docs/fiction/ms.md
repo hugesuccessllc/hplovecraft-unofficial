@@ -14,6 +14,9 @@ capture_date: "2026-11-21"
 # The Man of Stone
 
 *by Hazel Heald with H. P. Lovecraft*
+*First published: Wonder Stories vol. 4, no. 5 (October 1932): 440–445, 470.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ms.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ms.aspx). This copy was captured from the Internet Archive.
 
 Ben Hayden was always a stubborn chap, and once he had heard about those strange statues in the upper Adirondacks, nothing could keep him from going to see them. I had been his closest acquaintance for years, and our Damon and Pythias friendship made us inseparable at all times. So when Ben firmly decided to go—well, I had to trot along too, like a faithful collie. 
 
@@ -132,3 +135,7 @@ Silently and nervously we stumbled to the front of the house, unlocked the door,
 “It must have been a very strong dose, for almost at once I saw that brute begin to stiffen and turn a dull stony grey. In ten minutes I knew he was solid stone. I could not bear to touch him, but the tin funnel _clinked_ horribly when I pulled it out of his mouth. I wish I could have given that Kin of the Devil a more painful, lingering death, but surely this was the most appropriate he could have had. 
 
 “There is not much more to say. I am half-paralysed, and with Arthur murdered I have nothing to live for. I shall make things complete by drinking the rest of the poison after placing this book where it will be found. In a quarter of an hour I shall be a stone statue. My only wish is to be buried beside the statue that was Arthur—when it is found in that cave where the fiend left it. Poor trusting Rex ought to lie at our feet. I do not care what becomes of the stone devil tied in the chair.&nbsp;.&nbsp;.&nbsp;.”
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-21. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

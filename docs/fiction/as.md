@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # Ashes
 
 *by C. M. Eddy, Jr. with H. P. Lovecraft*
+*First published: Weird Tales vol. 3, no. 3 (March 1924): 22–24.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/as.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/as.aspx). This copy was captured from the Internet Archive.
 
 “Hello, Bruce. Haven’t seen you in a dog’s age. Come in.” 
 
@@ -196,3 +199,7 @@ Her bewildered glance traveled around the room, at last resting on Bruce, and he
 “Next I opened them to find myself here—with you, Malcolm,” her voice sank to a hoarse, nervous whisper. “Where—where is the Professor?” 
 
 Bruce silently led her into the workshop. She shivered as the coffin of glass came within her range of vision. Still silently, he crossed directly to the casket, and, taking up a handful of the soft, white ashes, let them sift slowly through his fingers!
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

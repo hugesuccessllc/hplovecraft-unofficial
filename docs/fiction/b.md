@@ -14,6 +14,9 @@ capture_date: "2026-11-12"
 # The Book
 
 *by H. P. Lovecraft*
+*First published: Leaves no. 2 (1938): 110–112.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/b.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/b.aspx). This copy was captured from the Internet Archive.
 
 My memories are very confused. There is even much doubt as to where they begin; for at times I feel appalling vistas of years stretching behind me, while at other times it seems as if the present moment were an isolated point in a grey, formless infinity. I am not even certain how I am communicating this message. While I know I am speaking, I have a vague impression that some strange and perhaps terrible mediation will be needed to bear what I say to the points where I wish to be heard. My identity, too, is bewilderingly cloudy. I seem to have suffered a great shock—perhaps from some utterly monstrous outgrowth of my cycles of unique, incredible experience. 
 
@@ -30,3 +33,7 @@ Then came the first scratching and fumbling at the dormer window that looked out
 Nor could I ever after see the world as I had known it. Mixed with the present scene was always a little of the past and a little of the future, and every once-familiar object loomed alien in the new perspective brought by my widened sight. From then on I walked in a fantastic dream of unknown and half-known shapes; and with each new gateway crossed, the less plainly could I recognise the things of the narrow sphere to which I had so long been bound. What I saw about me none else saw; and I grew doubly silent and aloof lest I be thought mad. Dogs had a fear of me, for they felt the outside shadow which never left my side. But still I read more—in hidden, forgotten books and scrolls to which my new vision led me—and pushed through fresh gateways of space and being and life-patterns toward the core of the unknown cosmos. 
 
 I remember the night I made the five concentric circles of fire on the floor, and stood in the innermost one chanting that monstrous litany the messenger from Tartary had brought. The walls melted away, and I was swept by a black wind through gulfs of fathomless grey with the needle-like pinnacles of unknown mountains miles below me. After a while there was utter blackness, and then the light of myriad stars forming strange, alien constellations. Finally I saw a green-litten plain far below me, and discerned on it the twisted towers of a city built in no fashion I had ever known or read of or dreamed of. As I floated closer to that city I saw a great square building of stone in an open space, and felt a hideous fear clutching at me. I screamed and struggled, and after a blankness was again in my attic room, sprawled flat over the five phosphorescent circles on the floor. In that night’s wandering there was no more of strangeness than in many a former night’s wandering; but there was more of terror because I knew I was closer to those outside gulfs and worlds than I had ever been before. Thereafter I was more cautious with my incantations, for I had no wish to be cut off from my body and from the earth in unknown abysses whence I could never return.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-12. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

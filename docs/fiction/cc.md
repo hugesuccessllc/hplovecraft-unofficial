@@ -14,6 +14,9 @@ capture_date: "2026-12-07"
 # The Call of Cthulhu
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 11, no. 2 (February 1928): 159–178, 287.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cc.aspx). This copy was captured from the Internet Archive.
 
 (Found Among the Papers of the Late Francis Wayland Thurston, of Boston) “Of such great powers or beings there may be conceivably a survival&nbsp;.&nbsp;.&nbsp;. a survival of a hugely remote period when&nbsp;.&nbsp;.&nbsp;. consciousness was manifested, perhaps, in shapes and forms long since withdrawn before the tide of advancing humanity&nbsp;.&nbsp;.&nbsp;. forms of which poetry and legend alone have caught a flying memory and called them gods, monsters, mythical beings of all sorts and kinds.&nbsp;.&nbsp;.&nbsp;.” —Algernon Blackwood. I. _The Horror in Clay._ The most merciful thing in the world, I think, is the inability of the human mind to correlate all its contents. We live on a placid island of ignorance in the midst of black seas of infinity, and it was not meant that we should voyage far. The sciences, each straining in its own direction, have hitherto harmed us little; but some day the piecing together of dissociated knowledge will open up such terrifying vistas of reality, and of our frightful position therein, that we shall either go mad from the revelation or flee from the deadly light into the peace and safety of a new dark age. 
 
@@ -172,3 +175,7 @@ Out of that dream came rescue—the _Vigilant,_ the vice-admiralty court, the st
 That was the document I read, and now I have placed it in the tin box beside the bas-relief and the papers of Professor Angell. With it shall go this record of mine—this test of my own sanity, wherein is pieced together that which I hope may never be pieced together again. I have looked upon all that the universe has to hold of horror, and even the skies of spring and the flowers of summer must ever afterward be poison to me. But I do not think my life will be long. As my uncle went, as poor Johansen went, so I shall go. I know too much, and the cult still lives. 
 
 Cthulhu still lives, too, I suppose, again in that chasm of stone which has shielded him since the sun was young. His accursed city is sunken once more, for the _Vigilant_ sailed over the spot after the April storm; but his ministers on earth still bellow and prance and slay around idol-capped monoliths in lonely places. He must have been trapped by the sinking whilst within his black abyss, or else the world would by now be screaming with fright and frenzy. Who knows the end? What has risen may sink, and what has sunk may rise. Loathsomeness waits and dreams in the deep, and decay spreads over the tottering cities of men. A time will come—but I must not and cannot think! Let me pray that, if I do not survive this manuscript, my executors may put caution before audacity and see that it meets no other eye.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

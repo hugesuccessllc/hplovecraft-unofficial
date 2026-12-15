@@ -14,6 +14,9 @@ capture_date: "2026-12-10"
 # The Shunned House
 
 *by H. P. Lovecraft*
+*First published: The Shunned House. Athol, MA: W. Paul Cook (The Recluse Press), 1928. 9–59.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sh.aspx). This copy was captured from the Internet Archive.
 
 I. From even the greatest of horrors irony is seldom absent. Sometimes it enters directly into the composition of the events, while sometimes it relates only to their fortuitous position among persons and places. The latter sort is splendidly exemplified by a case in the ancient city of Providence, where in the late forties Edgar Allan Poe used to sojourn often during his unsuccessful wooing of the gifted poetess, Mrs. Whitman. Poe generally stopped at the Mansion House in Benefit Street—the renamed Golden Ball Inn whose roof has sheltered Washington, Jefferson, and Lafayette—and his favourite walk led northward along the same street to Mrs. Whitman’s home and the neighbouring hillside churchyard of St. John’s, whose hidden expanse of eighteenth-century gravestones had for him a peculiar fascination. 
 
@@ -140,3 +143,7 @@ The blinding maelstrom of greenish-yellow vapour which surged tempestuously up f
 The two remaining carboys I emptied down without particular result, and after a time I felt it safe to shovel the earth back into the pit. It was twilight before I was done, but fear had gone out of the place. The dampness was less foetid, and all the strange fungi had withered to a kind of harmless greyish powder which blew ash-like along the floor. One of earth’s nethermost terrors had perished forever; and if there be a hell, it had received at last the daemon soul of an unhallowed thing. And as I patted down the last spadeful of mould, I shed the first of the many tears with which I have paid unaffected tribute to my beloved uncle’s memory. 
 
 The next spring no more pale grass and strange weeds came up in the shunned house’s terraced garden, and shortly afterward Carrington Harris rented the place. It is still spectral, but its strangeness fascinates me, and I shall find mixed with my relief a queer regret when it is torn down to make way for a tawdry shop or vulgar apartment building. The barren old trees in the yard have begun to bear small, sweet apples, and last year the birds nested in their gnarled boughs.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-10. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

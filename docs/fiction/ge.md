@@ -14,6 +14,9 @@ capture_date: "2026-10-07"
 # The Ghost-Eater
 
 *by C. M. Eddy, Jr. with H. P. Lovecraft*
+*First published: Weird Tales vol. 3, no. 4 (April 1924): 72–75.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ge.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ge.aspx). This copy was captured from the Internet Archive.
 
 I. Moon-madness? A touch of fever? I wish I could think so! But when I am alone after dark in the waste places where my wanderings take me, and hear across infinite voids the demon echoes of those screams and snarls, and that detestable crunching of bones, I shudder again at the memory of that eldritch night. 
 
@@ -124,3 +127,7 @@ Then he told the legend in his dry way, stripping it of vitality and convincingn
 “Why, son, they killed it—filled it full of lead and buried it in the house, and then burned the place down—you know all this was sixty years ago when I was a little shaver, but I remember it as if ’twas yesterday.” 
 
 I turned away with a shrug of my shoulders. It was all so quaint and silly and artificial in the full light of day. But sometimes when I am alone after dark in waste places, and hear the demon echoes of those screams and snarls, and that detestable crunching of bones, I shudder again at the memory of that eldritch night.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

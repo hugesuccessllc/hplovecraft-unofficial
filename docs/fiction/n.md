@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # Nyarlathotep
 
 *by H. P. Lovecraft*
+*First published: The United Amateur vol. 20, no. 2 (November 1920): 19–21.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/n.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/n.aspx). This copy was captured from the Internet Archive.
 
 Nyarlathotep&nbsp;.&nbsp;.&nbsp;. the crawling chaos&nbsp;.&nbsp;.&nbsp;. I am the last&nbsp;.&nbsp;.&nbsp;. I will tell the audient void.&nbsp;.&nbsp;.&nbsp;. 
 
@@ -28,3 +31,7 @@ It was in the hot autumn that I went through the night with the restless crowds 
 I believe we felt something coming down from the greenish moon, for when we began to depend on its light we drifted into curious involuntary formations and seemed to know our destinations though we dared not think of them. Once we looked at the pavement and found the blocks loose and displaced by grass, with scarce a line of rusted metal to shew where the tramways had run. And again we saw a tram-car, lone, windowless, dilapidated, and almost on its side. When we gazed around the horizon, we could not find the third tower by the river, and noticed that the silhouette of the second tower was ragged at the top. Then we split up into narrow columns, each of which seemed drawn in a different direction. One disappeared in a narrow alley to the left, leaving only the echo of a shocking moan. Another filed down a weed-choked subway entrance, howling with a laughter that was mad. My own column was sucked toward the open country, and presently felt a chill which was not of the hot autumn; for as we stalked out on the dark moor, we beheld around us the hellish moon-glitter of evil snows. Trackless, inexplicable snows, swept asunder in one direction only, where lay a gulf all the blacker for its glittering walls. The column seemed very thin indeed as it plodded dreamily into the gulf. I lingered behind, for the black rift in the green-litten snow was frightful, and I thought I had heard the reverberations of a disquieting wail as my companions vanished; but my power to linger was slight. As if beckoned by those who had gone before, I half floated between the titanic snowdrifts, quivering and afraid, into the sightless vortex of the unimaginable. 
 
 Screamingly sentient, dumbly delirious, only the gods that were can tell. A sickened, sensitive shadow writhing in hands that are not hands, and whirled blindly past ghastly midnights of rotting creation, corpses of dead worlds with sores that were cities, charnel winds that brush the pallid stars and make them flicker low. Beyond the worlds vague ghosts of monstrous things; half-seen columns of unsanctified temples that rest on nameless rocks beneath space and reach up to dizzy vacua above the spheres of light and darkness. And through this revolting graveyard of the universe the muffled, maddening beating of drums, and thin, monotonous whine of blasphemous flutes from inconceivable, unlighted chambers beyond Time; the detestable pounding and piping whereunto dance slowly, awkwardly, and absurdly the gigantic, tenebrous ultimate gods—the blind, voiceless, mindless gargoyles whose soul is Nyarlathotep.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # The Case of Charles Dexter Ward
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 35, no. 9 (May 1941): 8–40; vol. 35, no. 10 (July 1941): 84–121.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cdw.aspx). This copy was captured from the Internet Archive.
 
 _“The essential Saltes of Animals may be so prepared and preserved, that an ingenious Man may have the whole Ark of Noah in his own Studie, and raise the fine Shape of an Animal out of its Ashes at his Pleasure; and by the lyke Method from the essential Saltes of humane Dust, a Philosopher may, without any criminal Necromancy, call up the Shape of any dead Ancestour from the Dust whereinto his Bodie has been incinerated.”_ BORELLUS I. A Result and a Prologue 1. From a private hospital for the insane near Providence, Rhode Island, there recently disappeared an exceedingly singular person. He bore the name of Charles Dexter Ward, and was placed under restraint most reluctantly by the grieving father who had watched his aberration grow from a mere eccentricity to a dark mania involving both a possibility of murderous tendencies and a profound and peculiar change in the apparent contents of his mind. Doctors confess themselves quite baffled by his case, since it presented oddities of a general physiological as well as psychological character. 
 
@@ -560,3 +563,7 @@ But Willett was too quick for him. Even as the dogs in the yard outside began to
 At the very first word from Willett’s mouth the previously commenced formula of the patient stopped short. Unable to speak, the monster made wild motions with his arms until they too were arrested. When the awful name of _Yog-Sothoth_ was uttered, the hideous change began. It was not merely a _dissolution,_ but rather a _transformation_ or _recapitulation;_ and Willett shut his eyes lest he faint before the rest of the incantation could be pronounced. 
 
 But he did not faint, and that man of unholy centuries and forbidden secrets never troubled the world again. The madness out of time had subsided, and the case of Charles Dexter Ward was closed. Opening his eyes before staggering out of that room of horror, Dr. Willett saw that what he had kept in memory had not been kept amiss. There had, as he had predicted, been no need for acids. For like his accursed picture a year before, Joseph Curwen now lay scattered on the floor as a thin coating of fine bluish-grey dust.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

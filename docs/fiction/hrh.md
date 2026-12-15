@@ -14,6 +14,9 @@ capture_date: "2026-11-15"
 # The Horror at Red Hook
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 9, no. 1 (January 1927): 59–73.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hrh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hrh.aspx). This copy was captured from the Internet Archive.
 
 “There are sacraments of evil as well as of good about us, and we live and move to my belief in an unknown world, a place where there are caves and shadows and dwellers in twilight. It is possible that man may sometimes return on the track of evolution, and it is my belief that an awful lore is not yet dead.” _—Arthur Machen._ I. Not many weeks ago, on a street corner in the village of Pascoag, Rhode Island, a tall, heavily built, and wholesome-looking pedestrian furnished much speculation by a singular lapse of behaviour. He had, it appears, been descending the hill by the road from Chepachet; and encountering the compact section, had turned to his left into the main thoroughfare where several modest business blocks convey a touch of the urban. At this point, without visible provocation, he committed his astonishing lapse; staring queerly for a second at the tallest of the buildings before him, and then, with a series of terrified, hysterical shrieks, breaking into a frantic run which ended in a stumble and fall at the next crossing. Picked up and dusted off by ready hands, he was found to be conscious, organically unhurt, and evidently cured of his sudden nervous attack. He muttered some shamefaced explanations involving a strain he had undergone, and with downcast glance turned back up the Chepachet road, trudging out of sight without once looking behind him. It was a strange incident to befall so large, robust, normal-featured, and capable-looking a man, and the strangeness was not lessened by the remarks of a bystander who had recognised him as the boarder of a well-known dairyman on the outskirts of Chepachet. 
 
@@ -84,3 +87,7 @@ The dance-hall church is now mostly a dance-hall, and queer faces have appeared 
 Malone does not shudder without cause—for only the other day an officer overheard a swarthy squinting hag teaching a small child some whispered patois in the shadow of an areaway. He listened, and thought it very strange when he heard her repeat over and over again, 
 
 “O friend and companion of night, thou who rejoicest in the baying of dogs and spilt blood, who wanderest in the midst of shades among the tombs, who longest for blood and bringest terror to mortals, Gorgo, Mormo, thousand-faced moon, look favourably on our sacrifices!”
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-15. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

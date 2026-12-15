@@ -14,6 +14,9 @@ capture_date: "2026-12-07"
 # At the Mountains of Madness
 
 *by H. P. Lovecraft*
+*First published: Astounding Stories vol. 16, no. 6 (February 1936): 8–32; vol. 17, no. 1 (March 1936): 125–155; vol. 17, no. 2 (April 1936): 132–150.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mm.aspx). This copy was captured from the Internet Archive.
 
 I. I am forced into speech because men of science have refused to follow my advice without knowing why. It is altogether against my will that I tell my reasons for opposing this contemplated invasion of the antarctic—with its vast fossil-hunt and its wholesale boring and melting of the ancient ice-cap—and I am the more reluctant because my warning may be in vain. Doubt of the real facts, as I must reveal them, is inevitable; yet if I suppressed what will seem extravagant and incredible there would be nothing left. The hitherto withheld photographs, both ordinary and aërial, will count in my favour; for they are damnably vivid and graphic. Still, they will be doubted because of the great lengths to which clever fakery can be carried. The ink drawings, of course, will be jeered at as obvious impostures; notwithstanding a strangeness of technique which art experts ought to remark and puzzle over. 
 
@@ -516,3 +519,7 @@ The higher sky, as we crossed the range, was surely vaporous and disturbed enoug
 At the time his shrieks were confined to the repetition of a single mad word of all too obvious source: 
 
 _“Tekeli-li! Tekeli-li!”_
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

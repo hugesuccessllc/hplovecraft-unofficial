@@ -14,6 +14,9 @@ capture_date: "2026-08-17"
 # Two Black Bottles
 
 *by Wilfred Blanch Talman with H. P. Lovecraft*
+*First published: Weird Tales vol. 10, no. 2 (August 1927): 251–258, 287.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tbb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tbb.aspx). This copy was captured from the Internet Archive.
 
 Not all of the few remaining inhabitants of Daalbergen, that dismal little village in the Ramapo Mountains, believe that my uncle, old Dominie Vanderhoof, is really dead. Some of them believe he is suspended somewhere between heaven and hell because of the old sexton’s curse. If it had not been for that old magician, he might still be preaching in the little damp church across the moor. 
 
@@ -146,3 +149,7 @@ Dominie Vanderhoof’s grave was open and deserted when we arrived. Of course it
 After glancing at some of the books and papers strewn about the belfry room, we carried them down the stairs and burned them, as something unclean and unholy. With a spade which we found in the church basement we filled in the grave of Johannes Vanderhoof, and, as an afterthought, flung the fallen cross upon the flames. 
 
 Old wives say that now, when the moon is full, there walks about the churchyard a gigantic and bewildered figure clutching a bottle and seeking some unremembered goal.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

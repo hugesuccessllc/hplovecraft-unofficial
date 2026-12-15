@@ -14,6 +14,9 @@ capture_date: "2026-08-17"
 # Till A’ the Seas
 
 *by R. H. Barlow and H. P. Lovecraft*
+*First published: The Californian vol. 3, no. 1 (Summer 1935): 3–7.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tas.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tas.aspx). This copy was captured from the Internet Archive.
 
 I. Upon an eroded cliff-top rested the man, gazing far across the valley. Lying thus, he could see a great distance, but in all the sere expanse there was no visible motion. Nothing stirred the dusty plain, the disintegrated sand of long-dry river-beds, where once coursed the gushing streams of Earth’s youth. There was little greenery in this ultimate world, this final stage of mankind’s prolonged presence upon the planet. For unnumbered aeons the drought and sandstorms had ravaged all the lands. The trees and bushes had given way to small, twisted shrubs that persisted long through their sturdiness; but these, in turn, perished before the onslaught of coarse grasses and stringy, tough vegetation of strange evolution. 
 
@@ -104,3 +107,7 @@ And now at last the Earth was dead. The final, pitiful survivor had perished. Al
 The stars whirred on; the whole careless plan would continue for infinities unknown. This trivial end of a negligible episode mattered not to distant nebulae or to suns new-born, flourishing, and dying. The race of man, too puny and momentary to have a real function or purpose, was as if it had never existed. To such a conclusion the aeons of its farcically toilsome evolution had led. 
 
 But when the deadly sun’s first rays darted across the valley, a light found its way to the weary face of a broken figure that lay in the slime.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

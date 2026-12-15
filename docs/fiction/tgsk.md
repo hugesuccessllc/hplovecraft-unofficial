@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # Through the Gates of the Silver Key
 
 *by H. P. Lovecraft and E. Hoffmann Price*
+*First published: Weird Tales vol. 24, no. 1 (July 1934): 60–85.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tgsk.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tgsk.aspx). This copy was captured from the Internet Archive.
 
 I. In a vast room hung with strangely figured arras and carpeted with Bokhara rugs of impressive age and workmanship four men were sitting around a document-strown table. From the far corners, where odd tripods of wrought-iron were now and then replenished by an incredibly aged negro in sombre livery, came the hypnotic fumes of olibanum; while in a deep niche on one side there ticked a curious coffin-shaped clock whose dial bore baffling hieroglyphs and whose four hands did not move in consonance with any time system known on this planet. It was a singular and disturbing room, but well fitted to the business now at hand. For here, in the New Orleans home of this continent’s greatest mystic, mathematician, and orientalist, there was being settled at last the estate of a scarcely less great mystic, scholar, author, and dreamer who had vanished from the face of the earth four years before. 
 
@@ -290,3 +293,7 @@ De Marigny could no longer be restrained, but when he reached and opened the clo
 De Marigny and Phillips scarcely know what to make of the business. After all, what was proved? There was a story. There was a key which might have been forged from one of the pictures Carter had freely distributed in 1928. There were papers—all indecisive. There was a masked stranger, but who now living saw behind the mask? Amidst the strain and the olibanum fumes that act of vanishing in the clock might easily have been a dual hallucination. Hindoos know much of hypnotism. Reason proclaims the “Swami” a criminal with designs on Randolph Carter’s estate. But the autopsy said that Aspinwall had died of shock. Was it rage _alone_ which caused it? And some things in that story&nbsp;.&nbsp;.&nbsp;. 
 
 In a vast room hung with strangely figured arras and filled with olibanum fumes, Etienne-Laurent de Marigny often sits listening with vague sensations to the abnormal rhythm of that hieroglyphed, coffin-shaped clock.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

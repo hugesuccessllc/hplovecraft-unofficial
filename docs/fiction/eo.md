@@ -14,6 +14,9 @@ capture_date: "2026-10-22"
 # Ex Oblivione
 
 *by H. P. Lovecraft*
+*First published: The United Amateur vol. 20, no. 4 (March 1921): 59–60.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/eo.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/eo.aspx). This copy was captured from the Internet Archive.
 
 When the last days were upon me, and the ugly trifles of existence began to drive me to madness like the small drops of water that torturers let fall ceaselessly upon one spot of their victim’s body, I loved the irradiate refuge of sleep. In my dreams I found a little of the beauty I had vainly sought in life, and wandered through old gardens and enchanted woods. 
 
@@ -36,3 +39,7 @@ Some of the dream-sages wrote gorgeously of the wonders beyond the irrepassable 
 Last night I swallowed the drug and floated dreamily into the golden valley and the shadowy groves; and when I came this time to the antique wall, I saw that the small gate of bronze was ajar. From beyond came a glow that weirdly lit the giant twisted trees and the tops of the buried temples, and I drifted on songfully, expectant of the glories of the land from whence I should never return. 
 
 But as the gate swung wider and the sorcery of drug and dream pushed me through, I knew that all sights and glories were at an end; for in that new realm was neither land nor sea, but only the white void of unpeopled and illimitable space. So, happier than I had ever dared hoped to be, I dissolved again into that native infinity of crystal oblivion from which the daemon Life had called me for one brief and desolate hour.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-22. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

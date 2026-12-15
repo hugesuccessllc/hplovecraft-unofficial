@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Very Old Folk
 
 *by H. P. Lovecraft*
+*First published: Scienti-Snaps vol. 3, no. 3 (Summer 1940): 4–8.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/vof.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/vof.aspx). This copy was captured from the Internet Archive.
 
 Thursday [November 3, 1927] Dear Melmoth:– 
 
@@ -44,3 +47,7 @@ The slanting sun was now very low, and the whole hushed town seemed draped in an
 And then I waked. It was the most vivid dream in years, drawing upon wells of the subconscious long untouched and forgotten. Of the fate of that cohort no record exists, but the town at least was saved—for encyclopædias tell of the survival of Pompelo to this day, under the modern Spanish name of Pompelona.&nbsp;.&nbsp;.&nbsp;. Yrs for Gothick Supremacy– 
 
 C · IVLIVS · VERVS · MAXIMINVS.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

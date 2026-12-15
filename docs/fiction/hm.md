@@ -14,6 +14,9 @@ capture_date: "2026-09-18"
 # The Horror in the Museum
 
 *by H. P. Lovecraft for Hazel Heald*
+*First published: Weird Tales vol. 22, no. 1 (July 1933): 49–68.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hm.aspx). This copy was captured from the Internet Archive.
 
 I. It was languid curiosity which first brought Stephen Jones to Rogers’ Museum. Someone had told him about the queer underground place in Southwark Street across the river, where waxen things so much more horrible than the worst effigies at Madame Tussaud’s were shewn, and he had strolled in one April day to see how disappointing he would find it. Oddly, he was not disappointed. There was something different and distinctive here, after all. Of course, the usual gory commonplaces were present—Landru, Dr. Crippen, Madame Demers, Rizzio, Lady Jane Grey, endless maimed victims of war and revolution, and monsters like Gilles de Rais and Marquis de Sade—but there were other things which had made him breathe faster and stay till the ringing of the closing bell. The man who had fashioned this collection could be no ordinary mountebank. There was imagination—even a kind of diseased genius—in some of this stuff. 
 
@@ -278,3 +281,7 @@ The wax of the mangled face had been handled with boundless dexterity. Those pun
 Jones, releasing his desperate clutch on the railing, sank in a total faint. 
 
 Orabona continued to smile.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-09-18. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

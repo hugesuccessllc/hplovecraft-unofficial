@@ -14,6 +14,9 @@ capture_date: "2026-11-15"
 # The Hound
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 3, no. 2 (February 1924): 50–52, 78.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/h.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/h.aspx). This copy was captured from the Internet Archive.
 
 I. In my tortured ears there sounds unceasingly a nightmare whirring and flapping, and a faint, distant baying as of some gigantic hound. It is not dream—it is not, I fear, even madness—for too much has already happened to give me these merciful doubts. St. John is a mangled corpse; I alone know why, and such is my knowledge that I am about to blow out my brains for fear I shall be mangled in the same way. Down unlit and illimitable corridors of eldritch phantasy sweeps the black, shapeless Nemesis that drives me to self-annihilation. 
 
@@ -56,3 +59,7 @@ I know not why I went thither unless to pray, or gibber out insane pleas and apo
 For crouched within that centuried coffin, embraced by a close-packed nightmare retinue of huge, sinewy, sleeping bats, was the bony thing my friend and I had robbed; not clean and placid as we had seen it then, but covered with caked blood and shreds of alien flesh and hair, and leering sentiently at me with phosphorescent sockets and sharp ensanguined fangs yawning twistedly in mockery of my inevitable doom. And when it gave from those grinning jaws a deep, sardonic bay as of some gigantic hound, and I saw that it held in its gory, filthy claw the lost and fateful amulet of green jade, I merely screamed and ran away idiotically, my screams soon dissolving into peals of hysterical laughter. 
 
 Madness rides the star-wind&nbsp;.&nbsp;.&nbsp;. claws and teeth sharpened on centuries of corpses&nbsp;.&nbsp;.&nbsp;. dripping death astride a Bacchanale of bats from night-black ruins of buried temples of Belial.&nbsp;.&nbsp;.&nbsp;. Now, as the baying of that dead, fleshless monstrosity grows louder and louder, and the stealthy whirring and flapping of those accursed web-wings circles closer and closer, I shall seek with my revolver the oblivion which is my only refuge from the unnamed and unnamable.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-15. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

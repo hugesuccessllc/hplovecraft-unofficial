@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Secret Cave
 
 *by H. P. Lovecraft*
+*First published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 46–47.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sc.aspx). This copy was captured from the Internet Archive.
 
 “Now be good children” Said Mrs. Lee “While I am away & dont get into mischief”. Mr. & Mrs. Lee were going off for the day & To leave The Two children John 10 yrs old & Alice 2 yrs old “Yes” replied John 
 
@@ -30,3 +33,7 @@ As Soon as The Elder Lees were away the younger Lees went down cellar & began to
 \* 
 
 The funeral of alice occupied so much time that John quite forgot about the box—but when they _did_ open it they found it to be a _solid gold_ chunk worth about $10,000 enough to pay for any thing but the death of his sister. End
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

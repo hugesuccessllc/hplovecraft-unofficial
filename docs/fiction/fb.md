@@ -14,6 +14,9 @@ capture_date: "2026-11-13"
 # From Beyond
 
 *by H. P. Lovecraft*
+*First published: The Fantasy Fan vol. 1, no. 10 (June 1934): [147]–151, 160.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/fb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/fb.aspx). This copy was captured from the Internet Archive.
 
 Horrible beyond conception was the change which had taken place in my best friend, Crawford Tillinghast. I had not seen him since that day, two months and a half before, when he had told me toward what goal his physical and metaphysical researches were leading; when he had answered my awed and almost frightened remonstrances by driving me from his laboratory and his house in a burst of fanatical rage. I had known that he now remained mostly shut in the attic laboratory with that accursed electrical machine, eating little and excluding even the servants, but I had not thought that a brief period of ten weeks could so alter and disfigure any human creature. It is not pleasant to see a stout man suddenly grown thin, and it is even worse when the baggy skin becomes yellowed or greyed, the eyes sunken, circled, and uncannily glowing, the forehead veined and corrugated, and the hands tremulous and twitching. And if added to this there be a repellent unkemptness; a wild disorder of dress, a bushiness of dark hair white at the roots, and an unchecked growth of pure white beard on a face once clean-shaven, the cumulative effect is quite shocking. But such was the aspect of Crawford Tillinghast on the night his half-coherent message brought me to his door after my weeks of exile; such the spectre that trembled as it admitted me, candle in hand, and glanced furtively over its shoulder as if fearful of unseen things in the ancient, lonely house set back from Benevolent Street. 
 
@@ -48,3 +51,7 @@ Suddenly I myself became possessed of a kind of augmented sight. Over and above 
 What remains to be told is very brief, and may be familiar to you from the newspaper accounts. The police heard a shot in the old Tillinghast house and found us there—Tillinghast dead and me unconscious. They arrested me because the revolver was in my hand, but released me in three hours, after they found it was apoplexy which had finished Tillinghast and saw that my shot had been directed at the noxious machine which now lay hopelessly shattered on the laboratory floor. I did not tell very much of what I had seen, for I feared the coroner would be sceptical; but from the evasive outline I did give, the doctor told me that I had undoubtedly been hypnotised by the vindictive and homicidal madman. 
 
 I wish I could believe that doctor. It would help my shaky nerves if I could dismiss what I now have to think of the air and the sky about and above me. I never feel alone or comfortable, and a hideous sense of pursuit sometimes comes chillingly on me when I am weary. What prevents me from believing the doctor is this one simple fact—that the police never found the bodies of those servants whom they say Crawford Tillinghast murdered.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-13. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

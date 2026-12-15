@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Tree on the Hill
 
 *by Duane W. Rimel and H. P. Lovecraft*
+*First published: Polaris vol. 1, no. 4 (September 1940): 4–11.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/th.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/th.aspx). This copy was captured from the Internet Archive.
 
 I. Southeast of Hampden, near the tortuous Salmon River gorge, is a range of steep, rocky hills which have defied all efforts of sturdy homesteaders. The canyons are too deep and the slopes too precipitous to encourage anything save seasonal livestock grazing. The last time I visited Hampden the region—known as Hell’s Acres—was part of the Blue Mountain Forest Reserve. There are no roads linking this inaccessible locality with the outside world, and the hillfolk will tell you that it is indeed a spot transplanted from his Satanic Majesty’s front yard. There is a local superstition that the area is haunted—but by what or by whom no one seems to know. Natives will not venture within its mysterious depths, for they believe the stories handed down to them by the Nez Perce Indians, who have shunned the region for untold generations, because, according to them, it is a playground of certain giant devils from the Outside. These suggestive tales made me very curious. 
 
@@ -134,3 +137,7 @@ I shall never describe fully what I saw. After a time I regained my senses, thru
 Only a few basic elements of the landscape were in the thing. For the most part a cloudy, exotic-looking vapor dominated the view. Every object that might have been familiar was seen to be part of something vague and unknown and altogether un-terrestrial—something infinitely vaster than any human eye could grasp, and infinitely alien, monstrous, and hideous as guessed from the fragment within range. 
 
 Where I had, in the landscape itself, seen the twisted, half-sentient tree, there was here visible only a gnarled, terrible hand or talon with fingers or feelers shockingly distended and evidently groping toward something on the ground or in the spectator’s direction. And squarely below the writhing, bloated digits I thought I saw an outline in the grass where a man had lain. But the sketch was hasty, and I could not be sure.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

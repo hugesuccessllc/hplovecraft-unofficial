@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Trap
 
 *by H. P. Lovecraft with Henry S. Whitehead*
+*First published: Strange Tales of Mystery and Terror vol. 2, no. 1 (March 1932): 73–88.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/trap.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/trap.aspx). This copy was captured from the Internet Archive.
 
 It was on a certain Thursday morning in December that the whole thing began with that unaccountable motion I thought I saw in my antique Copenhagen mirror. Something, it seemed to me, stirred—something reflected in the glass, though I was alone in my quarters. I paused and looked intently, then, deciding that the effect must be a pure illusion, resumed the interrupted brushing of my hair. 
 
@@ -212,3 +215,7 @@ He had gone into the glass right-handed and with all organs in their normal posi
 I had not merely _opened_ Holm’s trap; I had _destroyed_ it; and at the particular stage of destruction marked by Robert’s escape some of the reversing properties had perished. It is significant that in escaping Robert had felt no pain comparable to that experienced in entering. Had the destruction been still more sudden, I shiver to think of the monstrosities of color the boy would always have been forced to bear. I may add that after discovering Robert’s reversal I examined the rumpled and discarded clothing he had worn in the glass, and found, as I had expected, a complete reversal of pockets, buttons, and all other corresponding details. 
 
 At this moment Loki’s Glass, just as it fell on my Bokhara rug from the now patched and harmless mirror, weighs down a sheaf of papers on my writing-table here in St. Thomas, venerable capital of the Danish West Indies—now the American Virgin Islands. Various collectors of old Sandwich glass have mistaken it for an odd bit of that early American product—but I privately realize that my paper-weight is an antique of far subtler and more paleogean craftsmanship. Still, I do not disillusion such enthusiasts.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

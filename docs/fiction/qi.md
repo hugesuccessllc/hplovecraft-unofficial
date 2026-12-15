@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Quest of Iranon
 
 *by H. P. Lovecraft*
+*First published: Galleon vol. 1, no. 5 (July–August 1935): 12–20.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/qi.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/qi.aspx). This copy was captured from the Internet Archive.
 
 Into the granite city of Teloth wandered the youth, vine-crowned, his yellow hair glistening with myrrh and his purple robe torn with briers of the mountain Sidrak that lies across the antique bridge of stone. The men of Teloth are dark and stern, and dwell in square houses, and with frowns they asked the stranger whence he had come and what were his name and fortune. So the youth answered: 
 
@@ -62,3 +65,7 @@ So came he one night to the squalid cot of an antique shepherd, bent and dirty, 
 “O stranger, I have indeed heard the name of Aira, and the other names thou hast spoken, but they come to me from afar down the waste of long years. I heard them in my youth from the lips of a playmate, a beggar’s boy given to strange dreams, who would weave long tales about the moon and the flowers and the west wind. We used to laugh at him, for we knew him from his birth though he thought himself a King’s son. He was comely, even as thou, but full of folly and strangeness; and he ran away when small to find those who would listen gladly to his songs and dreams. How often hath he sung to me of lands that never were, and things that never can be! Of Aira did he speak much; of Aira and the river Nithra, and the falls of the tiny Kra. There would he ever say he once dwelt as a Prince, though here we knew him from his birth. Nor was there ever a marble city of Aira, nor those who could delight in strange songs, save in the dreams of mine old playmate Iranon who is gone.” 
 
 And in the twilight, as the stars came out one by one and the moon cast on the marsh a radiance like that which a child sees quivering on the floor as he is rocked to sleep at evening, there walked into the lethal quicksands a very old man in tattered purple, crowned with withered vine-leaves and gazing ahead as if upon the golden domes of a fair city where dreams are understood. That night something of youth and beauty died in the elder world.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

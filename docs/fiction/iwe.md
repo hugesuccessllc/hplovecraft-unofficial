@@ -14,6 +14,9 @@ capture_date: "2026-11-01"
 # In the Walls of Eryx
 
 *by H. P. Lovecraft with Kenneth Sterling*
+*First published: Weird Tales vol. 34, no. 4 (October 1939): 50–68.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/iwe.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/iwe.aspx). This copy was captured from the Internet Archive.
 
 Before I try to rest I will set down these notes in preparation for the report I must make. What I have found is so singular, and so contrary to all past experience and expectations, that it deserves a very careful description. 
 
@@ -234,3 +237,7 @@ Our plane being damaged, we sent a wireless and called out Anderson with Repair 
 In the afternoon we studied the invisible building or trap with great care, exploring it with the aid of long guiding cords, and preparing a complete chart for our archives. We were much impressed by the design, and shall keep specimens of the substance for chemical analysis. All such knowledge will be useful when we take over the various cities of the natives. Our type C diamond drills were able to bite into the unseen material, and wreckers are now planting dynamite preparatory to a thorough blasting. Nothing will be left when we are done. The edifice forms a distinct menace to aërial and other possible traffic. 
 
 In considering the plan of the labyrinth one is impressed not only with the irony of Dwight’s fate, but with that of Stanfield’s as well. When trying to reach the second body from the skeleton, we could find no access on the right, but Markheim found a doorway from the first inner space some fifteen feet past Dwight and four or five past Stanfield. Beyond this was a long hall which we did not explore till later, but on the right-hand side of that hall was another doorway leading directly to the body. Stanfield could have reached the outside entrance by walking 22 or 23 feet if he had found the opening which lay directly _behind_ him—an opening which he overlooked in his exhaustion and despair.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # The Diary of Alonzo Typer
 
 *by H. P. Lovecraft for William Lumley*
+*First published: Weird Tales vol. 31, no. 2 (February 1938): 152–166.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/dat.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/dat.aspx). This copy was captured from the Internet Archive.
 
 EDITOR’S NOTE: Alonzo Hasbrouck Typer of Kingston, N.Y., was last seen and recognised on April 17, 1908, around noon, at the Hotel Richmond in Batavia. He was the only survivor of an ancient Ulster County family, and was fifty-three years old at the time of his disappearance. 
 
@@ -172,3 +175,7 @@ My courage and curiosity wane. I know the horror that lies beyond that iron door
 [_Writing here grows indistinct_] 
 
 Too late—cannot help self—black paws materialise—am dragged away toward the cellar.&nbsp;.&nbsp;.&nbsp;.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

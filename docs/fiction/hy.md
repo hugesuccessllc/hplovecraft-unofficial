@@ -14,6 +14,9 @@ capture_date: "2026-10-02"
 # Hypnos
 
 *by H. P. Lovecraft*
+*First published: The National Amateur vol. 45, no. 5 (May 1923): 1–3.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hy.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hy.aspx). This copy was captured from the Internet Archive.
 
 To S. L. “Apropos of sleep, that sinister adventure of all our nights, we may say that men go to bed daily with an audacity that would be incomprehensible if we did not know that it is the result of ignorance of the danger.” —Baudelaire. May the merciful gods, if indeed there be such, guard those hours when no power of the will, or drug that the cunning of man devises, can keep me from the chasm of sleep. Death is merciful, for there is no return therefrom, but with him who has come back out of the nethermost chambers of night, haggard and knowing, peace rests nevermore. Fool that I was to plunge with such unsanctioned phrensy into mysteries no man was meant to penetrate; fool or god that _he_ was—my only friend, who led me and went before me, and who in the end passed into terrors which may yet be mine. 
 
@@ -42,3 +45,7 @@ And as I looked, I beheld the head rise, the black, liquid, and deep-sunken eyes
 Just what happened is unknown, for not only was my own mind unseated by the strange and hideous thing, but others were tainted with a forgetfulness which can mean nothing if not madness. They have said, I know not for what reason, that I never had a friend, but that art, philosophy, and insanity had filled all my tragic life. The lodgers and police on that night soothed me, and the doctor administered something to quiet me, nor did anyone see what a nightmare event had taken place. My stricken friend moved them to no pity, but what they found on the couch in the studio made them give me a praise which sickened me, and now a fame which I spurn in despair as I sit for hours, bald, grey-bearded, shrivelled, palsied, drug-crazed, and broken, adoring and praying to the object they found. 
 
 For they deny that I sold the last of my statuary, and point with ecstasy at the thing which the shining shaft of light left cold, petrified, and unvocal. It is all that remains of my friend; the friend who led me on to madness and wreckage; a godlike head of such marble as only old Hellas could yield, young with the youth that is outside time, and with beauteous bearded face, curved, smiling lips, Olympian brow, and dense locks waving and poppy-crowned. They say that that haunting memory-face is modelled from my own, as it was at twenty-five, but upon the marble base is carven a single name in the letters of Attica—_’ΥΠΝΟΣ._
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-02. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

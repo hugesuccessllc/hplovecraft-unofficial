@@ -14,6 +14,9 @@ capture_date: "2026-08-25"
 # The Hoard of the Wizard-Beast
 
 *by R. H. Barlow and H. P. Lovecraft*
+*First published: “The Hoard of the Wizard-Beast” and One Other. West Warwick, RI: Necronomicon Press, October 1994. 9–13.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hwb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hwb.aspx). This copy was captured from the Internet Archive.
 
 There had happened in the teeming and many-towered city of Zeth one of those incidents which are prone to take place in all capitals of all worlds. Nor, simply because Zeth lies on a planet of strange beasts and stranger vegetation, did this incident differ greatly from what might have occurred in London or Paris or any of the great governing towns we know. Through the cleverly concealed dishonesty of an aged but shrewd official, the treasury was exhausted. No shining _phrulder,_ as of old, lay stacked about the strong-room; and over empty coffers the sardonic spider wove webs of mocking design. When, at last, the _giphath_ Yalden entered that obscure vault and discovered the thefts, there were left only some phlegmatic rats which peered sharply at him as at an alien intruder. 
 
@@ -50,3 +53,7 @@ The hoard now glistened close at hand, and Yalden thought of how he would return
 But now he perceived that the miraculous passage through the flaming floor was closing again, leaving him marooned on the dais with the glittering treasure he had sought. And when it had fully closed, and his eyes had circled round vainly for some way of escape, he was hardly reassured by the shapeless jelly-like shadow which loomed colossal and stinking in the great archway behind the dais. He was not permitted to faint, but was forced to observe that this shadow was infinitely more hideous than anything hinted in any popular legend, and that its seven iridescent eyes were regarding him with placid amusement. 
 
 Then Anathas the wizard-beast rolled fully out of the archway, mighty in necromantic horror, and jested with the small frightened conqueror before allowing that horde of slavering and peculiarly hungry green salamanders to complete their slow, anticipatory ascent of the dais.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-25. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

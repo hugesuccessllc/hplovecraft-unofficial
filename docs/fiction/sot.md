@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # The Shadow out of Time
 
 *by H. P. Lovecraft*
+*First published: Astounding Stories vol. 17, no. 4 (June 1936): 110–154.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sot.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sot.aspx). This copy was captured from the Internet Archive.
 
 I. After twenty-two years of nightmare and terror, saved only by a desperate conviction of the mythical source of certain impressions, I am unwilling to vouch for the truth of that which I think I found in Western Australia on the night of July 17–18, 1935. There is reason to hope that my experience was wholly or partly an hallucination—for which, indeed, abundant causes existed. And yet, its realism was so hideous that I sometimes find hope impossible. If the thing did happen, then man must be prepared to accept notions of the cosmos, and of his own place in the seething vortex of time, whose merest mention is paralysing. He must, too, be placed on guard against a specific lurking peril which, though it will never engulf the whole race, may impose monstrous and unguessable horrors upon certain venturesome members of it. It is for this latter reason that I urge, with all the force of my being, a final abandonment of all attempts at unearthing those fragments of unknown, primordial masonry which my expedition set out to investigate. 
 
@@ -394,3 +397,7 @@ Had I, in full hideous fact, been drawn back to a pre-human world of a hundred a
 I do not know. If that abyss and what it held were real, there is no hope. Then, all too truly, there lies upon this world of man a mocking and incredible shadow out of time. But mercifully, there is no proof that these things are other than fresh phases of my myth-born dreams. I did not bring back the metal case that would have been a proof, and so far those subterrene corridors have not been found. If the laws of the universe are kind, they will never be found. But I must tell my son what I saw or thought I saw, and let him use his judgment as a psychologist in gauging the reality of my experience, and communicating this account to others. 
 
 I have said that the awful truth behind my tortured years of dreaming hinges absolutely upon the actuality of what I thought I saw in those Cyclopean buried ruins. It has been hard for me literally to set down the crucial revelation, though no reader can have failed to guess it. Of course it lay in that book within the metal case—the case which I pried out of its forgotten lair amidst the undisturbed dust of a million centuries. No eye had seen, no hand had touched that book since the advent of man to this planet. And yet, when I flashed my torch upon it in that frightful megalithic abyss, I saw that the queerly pigmented letters on the brittle, aeon-browned cellulose pages were not indeed any nameless hieroglyphs of earth’s youth. They were, instead, the letters of our familiar alphabet, spelling out the words of the English language in my own handwriting.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

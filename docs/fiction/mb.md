@@ -14,6 +14,9 @@ capture_date: "2026-08-17"
 # The Moon-Bog
 
 *by H. P. Lovecraft*
+*First published: Weird Tales vol. 7, no. 6 (June 1926): 805–810.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mb.aspx). This copy was captured from the Internet Archive.
 
 Somewhere, to what remote and fearsome region I know not, Denys Barry has gone. I was with him the last night he lived among men, and heard his screams when the thing came to him; but all the peasants and police in County Meath could never find him, or the others, though they searched long and far. And now I shudder when I hear the frogs piping in swamps, or see the moon in lonely places. 
 
@@ -54,3 +57,7 @@ At some time during this shocking period the cold wind and the screaming must ha
 As I fled from that accursed castle along the bog’s edge I heard a new sound; common, yet unlike any I had heard before at Kilderry. The stagnant waters, lately quite devoid of animal life, now teemed with a horde of slimy enormous frogs which piped shrilly and incessantly in tones strangely out of keeping with their size. They glistened bloated and green in the moonbeams, and seemed to gaze up at the fount of light. I followed the gaze of one very fat and ugly frog, and saw the second of the things which drove my senses away. 
 
 Stretching directly from the strange olden ruin on the far islet to the waning moon, my eyes seemed to trace a beam of faint quivering radiance having no reflection in the waters of the bog. And upward along that pallid path my fevered fancy pictured a thin shadow slowly writhing; a vague contorted shadow struggling as if drawn by unseen daemons. Crazed as I was, I saw in that awful shadow a monstrous resemblance—a nauseous, unbelievable caricature—a blasphemous effigy of him who had been Denys Barry.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

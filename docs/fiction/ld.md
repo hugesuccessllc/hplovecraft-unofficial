@@ -14,6 +14,9 @@ capture_date: "2026-12-07"
 # The Loved Dead
 
 *by C. M. Eddy, Jr. and H. P. Lovecraft*
+*First published: Weird Tales vol. 4, no. 2 (May-June-July 1924): 54–57.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ld.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ld.aspx). This copy was captured from the Internet Archive.
 
 It is midnight. Before dawn they will find me and take me to a black cell where I shall languish interminably, while insatiable desires gnaw at my vitals and wither up my heart, till at last I become one with the dead that I love. 
 
@@ -90,3 +93,7 @@ They shall not take me! A way of escape is open! A coward’s choice, perhaps, b
 The razor! It has nestled forgotten in my pocket since my flight from Bayboro. Its blood-stained blade gleams oddly in the waning light of the thin-edged moon. One slashing stroke across my left wrist and deliverance is assured.&nbsp;.&nbsp;.&nbsp;. 
 
 Warm, fresh blood spatters grotesque patterns on dingy, decrepit slabs&nbsp;.&nbsp;.&nbsp;. phantasmal hordes swarm over the rotting graves&nbsp;.&nbsp;.&nbsp;. spectral fingers beckon me&nbsp;.&nbsp;.&nbsp;. ethereal fragments of unwritten melodies rise in celestial crescendo&nbsp;.&nbsp;.&nbsp;. distant stars dance drunkenly in demoniac accompaniment&nbsp;.&nbsp;.&nbsp;. a thousand tiny hammers beat hideous dissonances on anvils inside my chaotic brain&nbsp;.&nbsp;.&nbsp;. gray ghosts of slaughtered spirits parade in mocking silence before me&nbsp;.&nbsp;.&nbsp;. scorching tongues of invisible flame sear the brand of Hell upon my sickened soul&nbsp;.&nbsp;.&nbsp;. I can—write—no—more.&nbsp;.&nbsp;.&nbsp;.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

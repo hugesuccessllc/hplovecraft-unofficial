@@ -48,6 +48,9 @@ current output. Phase 5 is next.
   HTML with no Wayback toolbar or rewritten links.
 - Breadth-first crawl, limited to one scope per run: `fiction`, `poetry` (both run by
   default), or `rest` (later).
+- `info` scope: one information page per fiction or poetry text (`/writings/fiction/x.aspx`,
+  `/writings/poetry/pNNN.aspx`). These hold each work's Publication History, and are seeded
+  from the manifests with no link-following.
 - Where the December 6 snapshot has no copy of a page, Wayback serves the nearest capture.
   Each file's capture date is recorded in `archive/captures.tsv`.
 - Politeness: one request per second, with retries for transient failures.
@@ -63,6 +66,20 @@ current output. Phase 5 is next.
   the title, author, source URL, capture timestamp, and capture date.
 - Writes `docs/fiction/<slug>.md`, `docs/poetry/<slug>.md`, `docs/index.md`, and
   `docs/img/` for the images the works reference.
+- First publication: the first entry in each work's Publication History list, read from its
+  `info` page and shown as "Venue, Month Year" under the byline. Anything the parser cannot
+  read is reported as a warning.
+- Each work's top has a source block linking to the original hplovecraft.com text and its
+  publication-details page.
+
+## Attribution
+
+Every work credits its source at the top and bottom:
+- **Top:** links to the original on hplovecraft.com, which is offline, and to its
+  publication details. The link is there in case the site returns.
+- **Bottom:** the text was captured from the Wayback Machine (Internet Archive), with the
+  capture date. The original site was collected and published by Donovan K. Loucks, whose
+  decades of archival work made the copy possible. The credit thanks him.
 
 ### Phase 3: Verify (`tools/check.rb`)
 - Every work has a title and a non-empty body.

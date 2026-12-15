@@ -14,6 +14,9 @@ capture_date: "2026-07-31"
 # Collapsing Cosmoses
 
 *by R. H. Barlow and H. P. Lovecraft*
+*First published: Leaves no. 2 (1938): 100–101.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/clc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/clc.aspx). This copy was captured from the Internet Archive.
 
 [Note: Barlow’s contributions are in brackets.] Dam Bor glued each of his six eyes to the lenses of the cosmoscope. His nasal tentacles were orange with fear, and his antennae buzzed hoarsely as he dictated his report to the operator behind him. “It has come!” he cried. “That blur in the ether can be nothing less than a fleet from outside the space-time continuum we know. Nothing like this has ever appeared before. It must be an enemy. Give the alarm to the Inter-Cosmic Chamber of Commerce. There’s no time to lose—at this rate they’ll be upon us in less than six centuries. Hak Ni must have a chance to get the fleet in action at once.” 
 
@@ -38,3 +41,7 @@ Oll Stof interrupted him.] “You have anticipated my thoughts and orders. Go fo
 Then from the direction of the enemy there came a terrifying sound, which I soon recognised as a hail and a challenge. An answering thrill crept through me as I met with uplifted antennae this threat of battle with a monstrous intrusion upon our fair system from unknown outside abysses.] 
 
 At the sound, [which was something like that of a rusty sewing-machine, only more horrible,] Hak Ni too raised his snout in defiance, radiating a masterful order to the captains of the fleet. Instantly the huge space-ships swung into battle formation, with only a hundred or two of them many light-years out of line.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

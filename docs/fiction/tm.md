@@ -12,6 +12,10 @@ capture_date: "2026-08-30"
 
 # H.P. Lovecraft’s "The Thing in the Moonlight
 
+*First published: Bizarre vol. 4, no. 1 (January 1941): 5, 20.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tm.aspx). This copy was captured from the Internet Archive.
+
 “The Thing in the Moonlight” is based on a letter that Lovecraft wrote to Donald Wandrei on 24 November 1927. The story surrounding Lovecraft’s description of his dream was written by J. Chapman Miske and published in the January 1941 issue of _Bizarre._ Letter to Donald Wandrei 
 
 “The Thing in the Moonlight” My dreams occasionally approach’d the phantastical in character, tho’ falling somewhat short of coherence. One scene is especially stamp’d upon my recollection—that of a dank, fœtid, reed-choak’d marsh under a grey autumn sky, with a rugged cliff of lichen-crusted stone rising to the north. Impell’d by some obscure quest, I ascended a rift or cleft in this beetling precipice, noting as I did so the black mouths of many fearsome burrows extending from both walls into the depths of the stony plateau. 
@@ -43,3 +47,7 @@ It has been the same each day. Night takes me always to that place of horror. I 
 God! when will I awaken? 
 
 That is what Morgan wrote. I would go to 66 College Street in Providence, but I fear for what I might find there.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-30. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-12-01"
 # The Lurking Fear
 
 *by H. P. Lovecraft*
+*First published: Home Brew vol. 2, no. 6 (January, 1923): 4–10; vol. 3, no. 1 (February, 1923): 18–23; vol. 3, no. 2 (March, 1923): 31–37, 44; vol. 3, no. 3 (April, 1923): 35–42.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lf.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/lf.aspx). This copy was captured from the Internet Archive.
 
 I. The Shadow on the Chimney There was thunder in the air on the night I went to the deserted mansion atop Tempest Mountain to find the lurking fear. I was not alone, for foolhardiness was not then mixed with that love of the grotesque and the terrible which has made my career a series of quests for strange horrors in literature and in life. With me were two faithful and muscular men for whom I had sent when the time came; men long associated with me in my ghastly explorations because of their peculiar fitness. 
 
@@ -140,3 +143,7 @@ Shrieking, slithering, torrential shadows of red viscous madness chasing one ano
 I had recovered enough in a week to send to Albany for a gang of men to blow up the Martense mansion and the entire top of Tempest Mountain with dynamite, stop up all the discoverable mound-burrows, and destroy certain overnourished trees whose very existence seemed an insult to sanity. I could sleep a little after they had done this, but true rest will never come as long as I remember that nameless secret of the lurking fear. The thing will haunt me, for who can say the extermination is complete, and that analogous phenomena do not exist all over the world? Who can, with my knowledge, think of the earth’s unknown caverns without a nightmare dread of future possibilities? I cannot see a well or a subway entrance without shuddering&nbsp;.&nbsp;.&nbsp;. why cannot the doctors give me something to make me sleep, or truly calm my brain when it thunders? 
 
 What I saw in the glow of my flashlight after I shot the unspeakable straggling object was so simple that almost a minute elapsed before I understood and went delirious. The object was nauseous; a filthy whitish gorilla thing with sharp yellow fangs and matted fur. It was the ultimate product of mammalian degeneration; the frightful outcome of isolated spawning, multiplication, and cannibal nutrition above and below the ground; the embodiment of all the snarling chaos and grinning fear that lurk behind life. It had looked at me as it died, and its eyes had the same odd quality that marked those other eyes which had stared at me underground and excited cloudy recollections. One eye was blue, the other brown. They were the dissimilar Martense eyes of the old legends, and I knew in one inundating cataclysm of voiceless horror what had become of that vanished family; the terrible and thunder-crazed house of Martense.
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.

@@ -14,6 +14,9 @@ capture_date: "2026-12-03"
 # Cool Air
 
 *by H. P. Lovecraft*
+*First published: Tales of Magic and Mystery vol. 1, no. 4 (March 1928): 29–34.*
+
+> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ca.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ca.aspx). This copy was captured from the Internet Archive.
 
 You ask me to explain why I am afraid of a draught of cool air; why I shiver more than others upon entering a cold room, and seem nauseated and repelled when the chill of evening creeps through the heat of a mild autumn day. There are those who say I respond to cold as others do to a bad odour, and I am the last to deny the impression. What I will do is to relate the most horrible circumstance I ever encountered, and leave it to you to judge whether or not this forms a suitable explanation of my peculiarity. 
 
@@ -66,3 +69,7 @@ A kind of dark, slimy trail led from the open bathroom door to the hall door, an
 What was, or had been, on the couch I cannot and dare not say here. But this is what I shiveringly puzzled out on the stickily smeared paper before I drew a match and burned it to a crisp; what I puzzled out in terror as the landlady and two mechanics rushed frantically from that hellish place to babble their incoherent stories at the nearest police station. The nauseous words seemed well-nigh incredible in that yellow sunlight, with the clatter of cars and motor trucks ascending clamorously from crowded Fourteenth Street, yet I confess that I believed them then. Whether I believe them now I honestly do not know. There are things about which it is better not to speculate, and all that I can say is that I hate the smell of ammonia, and grow faint at a draught of unusually cool air. 
 
 “The end,” ran that noisome scrawl, “is here. No more ice—the man looked and ran away. Warmer every minute, and the tissues can’t last. I fancy you know—what I said about the will and the nerves and the preserved body after the organs ceased to work. It was good theory, but couldn’t keep up indefinitely. There was a gradual deterioration I had not foreseen. Dr. Torres knew, but the shock killed him. He couldn’t stand what he had to do—he had to get me in a strange, dark place when he minded my letter and nursed me back. And the organs never would work again. It had to be done my way—artificial preservation—_for you see I died that time eighteen years ago.”_
+
+---
+
+This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-03. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
