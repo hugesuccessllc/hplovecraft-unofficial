@@ -14,7 +14,7 @@ An unofficial restoration of the writings section of hplovecraft.com, rebuilt fr
 
 The snapshot requested was December 6, 2026. Where that capture has no copy of a page, the nearest available capture is used. Each work shows the date of its capture.
 
-Currently included: fiction and poetry texts. Other sections are not yet included.
+Currently included: fiction and poetry. Not yet included: amatjour, autobiog, derleth, drawings, favorites, letters, litcrit, manuscripts, philo, quotes, readings, science, sources, texts, travel.
 
 ## About this restoration
 

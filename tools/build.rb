@@ -45,6 +45,13 @@ SECTIONS = {
 }.freeze
 
 PARA = ""       # paragraph break marker, replaced after conversion
+# Writings sections not yet built. Move each one into SECTIONS once its
+# pages are crawled, converted, and checked. Keep the list in site order.
+DEFERRED_SECTIONS = %w[
+  amatjour autobiog derleth drawings favorites letters litcrit manuscripts
+  philo quotes readings science sources texts travel
+].freeze
+
 SPACER = "PixelClear" # spacer GIF used for paragraph indents in prose pages
 # Tags that survive into the Markdown. Anything else is unwrapped to its contents.
 KEEP_TAGS = %w[b i em strong br img].freeze
@@ -281,6 +288,16 @@ def write_work(work)
   File.write(File.join(dir, "#{work[:slug]}.md"), lines.join("\n"))
 end
 
+# The status sentence on the index: which sections are included, and which are deferred.
+def status_line
+  names = SECTIONS.values.map(&:downcase)
+  included = names.size > 1 ? "#{names[0..-2].join(", ")} and #{names.last}" : names.first
+  text = "Currently included: #{included}."
+  return text if DEFERRED_SECTIONS.empty?
+
+  "#{text} Not yet included: #{DEFERRED_SECTIONS.join(", ")}."
+end
+
 def write_index(works_by_scope)
   # Front matter makes GitHub Pages' Jekyll render this file to HTML.
   lines = ["---", 'title: "H. P. Lovecraft: Writings"', "---", ""]
@@ -299,7 +316,7 @@ def write_index(works_by_scope)
   lines << "The snapshot requested was December 6, 2026. Where that capture has no copy of a page, " \
            "the nearest available capture is used. Each work shows the date of its capture."
   lines << ""
-  lines << "Currently included: fiction and poetry texts. Other sections are not yet included."
+  lines << status_line
   lines << ""
   lines << "## About this restoration"
   lines << ""
