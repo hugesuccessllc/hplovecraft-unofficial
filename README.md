@@ -2,8 +2,6 @@
 
 An unofficial, text-first restoration of the writings section of [HPLovecraft.com](https://www.hplovecraft.com/writings/), rebuilt from Internet Archive (Wayback Machine) captures. The original site went offline after a compromise, so this project recovers its texts and republishes them as a static GitHub Pages site.
 
-Only the fiction and poetry sections are included in this first publish. The other writings sections are being crawled and will follow.
-
 ## Read the texts
 
 The restored site is published at **https://hugesuccess.org/hplovecraft-unofficial/**.
