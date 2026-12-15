@@ -7,6 +7,7 @@ capture: "20261115093958"
 capture_date: "2026-11-15"
 ---
 
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%99%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="{{ '/assets/css/archive.css' | relative_url }}">
 <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
 <button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
