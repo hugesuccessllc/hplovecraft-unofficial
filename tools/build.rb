@@ -318,9 +318,10 @@ def write_index(works_by_scope)
     lines << "## #{heading}"
     lines << ""
     works.each do |w|
-      line = "- [#{w[:title]}](#{scope}/#{w[:slug]}.html), captured #{capture_date(w[:stamp])}"
-      line += "; first published: #{w[:first_citation]}" if w[:first_citation]
-      line += " [original](#{w[:url]})"
+      # The citation sits in the title's tooltip, so the list stays short.
+      link_title = w[:first_citation] ? " \"#{"First published: #{w[:first_citation]}".gsub('"', "&quot;")}\"" : ""
+      line = "- [#{w[:title]}](#{scope}/#{w[:slug]}.html#{link_title}), captured #{capture_date(w[:stamp])}"
+      line += " <sup>[original](#{w[:url]})</sup>"
       lines << line
     end
     lines << ""
