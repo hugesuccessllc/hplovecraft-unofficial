@@ -1,0 +1,62 @@
+/* Dark mode and the theme toggle for the archive pages.
+   Loaded after the theme's own stylesheet, so these rules win at equal specificity.
+   Light mode is left to the theme. */
+
+/* Dark palette. Applied by the toggle (data-theme="dark"), or by the system setting
+   when the reader has not chosen (no data-theme attribute). */
+html[data-theme="dark"] body {
+  background-color: #161616;
+  color: #d8d8d8;
+}
+
+html[data-theme="dark"] a {
+  color: #b9a7f0;
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4 {
+  color: #ececec;
+}
+
+html[data-theme="dark"] blockquote {
+  color: #b8b8b8;
+  border-color: #444;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) body {
+    background-color: #161616;
+    color: #d8d8d8;
+  }
+
+  html:not([data-theme="light"]) a {
+    color: #b9a7f0;
+  }
+
+  html:not([data-theme="light"]) h1,
+  html:not([data-theme="light"]) h2,
+  html:not([data-theme="light"]) h3,
+  html:not([data-theme="light"]) h4 {
+    color: #ececec;
+  }
+
+  html:not([data-theme="light"]) blockquote {
+    color: #b8b8b8;
+    border-color: #444;
+  }
+}
+
+/* The toggle button. */
+.theme-toggle {
+  margin: 0.5em 0 1em;
+  padding: 0.3em 0.8em;
+  font: inherit;
+  font-size: 0.9em;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  cursor: pointer;
+}

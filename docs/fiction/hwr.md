@@ -7,6 +7,7 @@ capture: "20261203084522"
 capture_date: "2026-12-03"
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/archive.css' | relative_url }}">
 <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
 <button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
 

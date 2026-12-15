@@ -30,8 +30,10 @@ CAPTURES_PATH = File.join(ARCHIVE_DIR, "captures.tsv")
 SNAPSHOT = "20261206083101"
 
 # Light/dark toggle, placed at the top of every generated page. The script is
-# docs/assets/js/theme.js and the styles are in docs/assets/css/style.scss.
+# docs/assets/js/theme.js and the styles are in docs/assets/css/archive.css.
+# Both are loaded from the page, so the theme's own stylesheet is left alone.
 THEME_SNIPPET = [
+  %q(<link rel="stylesheet" href="{{ '/assets/css/archive.css' | relative_url }}">),
   %q(<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>),
   %q(<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>)
 ].join("\n")

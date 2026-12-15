@@ -2,6 +2,7 @@
 title: "H. P. Lovecraft: Writings"
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/archive.css' | relative_url }}">
 <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
 <button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
 
