@@ -13,7 +13,7 @@ An unofficial restoration of the writings section of hplovecraft.com, rebuilt fr
 
 The snapshot requested was December 6, 2026. Where that capture has no copy of a page, the nearest available capture is used. Each work shows the date of its capture.
 
-Currently included: fiction, poetry, essays, letters and drawings. Not yet included: derleth, favorites, manuscripts, quotes, readings, sources. Listed by title only, with no texts available: amatjour, science, travel.
+Currently included: fiction, poetry, essays, letters, drawings, derleth, favorites, manuscripts, quotations and readings. Listed by title only, with no texts available: amatjour, science, travel. The sources section is deferred. It is mostly catalogue records of books and editions, and it is not yet fully captured.
 
 ## About this restoration
 
@@ -200,3 +200,23 @@ The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial](h
 ## Drawings
 
 - [Lovecraft’s Drawings](drawings/drawings.html), captured 2026-12-06 <sup>[original](https://www.hplovecraft.com/writings/drawings.aspx)</sup>
+
+## Derleth
+
+- [August Derleth’s "Posthumous Collaborations"](derleth/derleth.html), captured 2026-12-06 <sup>[original](https://www.hplovecraft.com/writings/derleth.aspx)</sup>
+
+## Favorites
+
+- [Visitors’ Favorite Stories](favorites/favorites.html), captured 2026-12-06 <sup>[original](https://www.hplovecraft.com/writings/favorites.aspx)</sup>
+
+## Manuscripts
+
+- [Request for Manuscripts](manuscripts/manuscripts.html), captured 2026-12-06 <sup>[original](https://www.hplovecraft.com/writings/manuscripts.aspx)</sup>
+
+## Quotations
+
+- [Lovecraft Quotations](quotes/quotes.html), captured 2026-12-06 <sup>[original](https://www.hplovecraft.com/writings/quotes.aspx)</sup>
+
+## Readings
+
+- [Lovecraft Readings](readings/readings.html), captured 2026-12-06 <sup>[original](https://www.hplovecraft.com/writings/readings.aspx)</sup>

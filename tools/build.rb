@@ -53,7 +53,12 @@ SECTIONS = {
   "poetry" => "Poetry",
   "essays" => "Essays",
   "letters" => "Letters",
-  "drawings" => "Drawings"
+  "drawings" => "Drawings",
+  "derleth" => "Derleth",
+  "favorites" => "Favorites",
+  "manuscripts" => "Manuscripts",
+  "quotes" => "Quotations",
+  "readings" => "Readings"
 }.freeze
 
 # scope => the crawl manifest that lists its works (archive/manifest-<name>.txt)
@@ -62,11 +67,16 @@ SCOPE_SOURCES = {
   "poetry" => { manifest: "poetry" },
   "essays" => { manifest: "essays" },
   "letters" => { manifest: "letters" },
-  "drawings" => { manifest: "drawings" }
+  "drawings" => { manifest: "pages", path: "/writings/drawings.aspx" },
+  "derleth" => { manifest: "pages", path: "/writings/derleth.aspx" },
+  "favorites" => { manifest: "pages", path: "/writings/favorites.aspx" },
+  "manuscripts" => { manifest: "pages", path: "/writings/manuscripts.aspx" },
+  "quotes" => { manifest: "pages", path: "/writings/quotes.aspx" },
+  "readings" => { manifest: "pages", path: "/writings/readings.aspx" }
 }.freeze
 
-# Scopes whose single page has no Publication History of its own.
-NO_PUBLICATION_SCOPES = %w[drawings].freeze
+# Single-page sections. They have no Publication History of their own, and they keep their links.
+PAGE_SCOPES = %w[drawings derleth favorites manuscripts quotes readings].freeze
 
 # Manifests holding publication-details pages. Essay data pages are among them, and
 # their links are how the build finds each essay's publication history.
@@ -76,13 +86,15 @@ PARA = ""       # paragraph break marker, replaced after conversion
 # Writings sections not yet built, which can still be collected from the archive.
 # Move each one into SECTIONS once its pages are crawled, converted, and checked.
 # Keep the list in site order.
-DEFERRED_SECTIONS = %w[
-  derleth favorites manuscripts quotes readings sources
-].freeze
+DEFERRED_SECTIONS = %w[].freeze
 
 # Sections that exist in the archive only as lists of titles and dates, with no
 # text of their own to collect.
 TITLES_ONLY_SECTIONS = %w[amatjour science travel].freeze
+
+# Shown on the index. The sources section is deferred, and the note says why.
+SOURCES_NOTE = "The sources section is deferred. It is mostly catalogue records of books and " \
+               "editions, and it is not yet fully captured."
 
 SPACER = "PixelClear" # spacer GIF used for paragraph indents in prose pages
 # Tags that survive into the Markdown. Anything else is unwrapped to its contents.
@@ -228,8 +240,12 @@ end
 
 # The URLs listed for one scope, from its manifest, filtered by path prefix when the scope has one.
 def work_urls(scope)
-  manifest = File.join(ARCHIVE_DIR, "manifest-#{SCOPE_SOURCES.fetch(scope)[:manifest]}.txt")
-  File.readlines(manifest, chomp: true).select { |u| u.end_with?(".aspx") }
+  spec = SCOPE_SOURCES.fetch(scope)
+  manifest = File.join(ARCHIVE_DIR, "manifest-#{spec[:manifest]}.txt")
+  urls = File.readlines(manifest, chomp: true).select { |u| u.end_with?(".aspx") }
+  return urls unless spec[:path]
+
+  urls.select { |u| URI(u).path == spec[:path] }
 end
 
 # Lower-case stem => raw file, so a URL can be matched to its capture whatever its case.
@@ -267,7 +283,7 @@ end
 # Essays and letters use the page that links to them. Fiction and poetry sit beside the
 # text: /writings/texts/fiction/x.aspx -> /writings/fiction/x.aspx.
 def publication_source(scope, url)
-  return [nil, nil] if NO_PUBLICATION_SCOPES.include?(scope)
+  return [nil, nil] if PAGE_SCOPES.include?(scope)
 
   if %w[essays letters].include?(scope)
     link = PUBLICATION_LINKS[URI(url).path.downcase]
@@ -281,16 +297,24 @@ end
 # Links to works that this build writes point to their generated pages. Other links on
 # hplovecraft.com point to the original site, and anything else is left as it is.
 # Pages sit in docs/<section>/, so a link to another section is "../<section>/<slug>.html".
-def rewrite_links(markdown)
-  markdown.gsub(/\]\(([^)\s]+)\)/) do
-    target = Regexp.last_match(1)
+def rewrite_links(markdown, page_url)
+  markdown.gsub(/\[([^\]]*)\]\(([^)\s]+)\)/) do
+    text = Regexp.last_match(1)
+    target = Regexp.last_match(2)
+    # Resolve relative links such as fiction/t.aspx against the page they came from.
+    unless target.start_with?("#", "http://", "https://", "mailto:")
+      target = URI.join(page_url, target).path rescue target
+    end
     match = %r{\A(?:https?://www\.hplovecraft\.com)?/writings/(?:texts/)?(fiction|poetry|essays|letters)/([^/\s]+?)\.aspx\z}i.match(target)
     if match && File.exist?(File.join(DOCS_DIR, match[1].downcase, "#{match[2].downcase}.md"))
-      "](../#{match[1].downcase}/#{match[2].downcase}.html)"
+      "[#{text}](../#{match[1].downcase}/#{match[2].downcase}.html)"
+    elsif target.start_with?("/writings/")
+      "[#{text}](https://www.hplovecraft.com#{target})"
     elsif target.start_with?("/")
-      "](https://www.hplovecraft.com#{target})"
+      # Other pages on hplovecraft.com are not collected here, so keep the words and drop the link.
+      text
     else
-      "](#{target})"
+      "[#{text}](#{target})"
     end
   end
 end
@@ -312,12 +336,12 @@ def convert_work(scope, url, captures, warnings)
   end
 
   mode = scope == "poetry" ? :verse : :prose
-  # The drawings page is mostly its captioned links, so keep them. Other pages drop link markup.
-  prepare!(node, url, mode, warnings, keep_links: scope == "drawings")
+  # The single pages are mostly their captioned links, so keep them. Other pages drop link markup.
+  prepare!(node, url, mode, warnings, keep_links: PAGE_SCOPES.include?(scope))
   body = tidy(ReverseMarkdown.convert(node.inner_html, unknown_tags: :bypass, github_flavored: true), mode)
   warnings << "short body (#{body.length} chars): #{url}" if body.length < 200
 
-  body = rewrite_links(body)
+  body = rewrite_links(body, url)
 
   stamp = captures.fetch(url, SNAPSHOT)
   # writings__texts__fiction__ds -> ds; writings__drawings -> drawings
@@ -399,9 +423,8 @@ def status_line
   included = names.size > 1 ? "#{names[0..-2].join(", ")} and #{names.last}" : names.first
   text = "Currently included: #{included}."
   text += " Not yet included: #{DEFERRED_SECTIONS.join(", ")}." unless DEFERRED_SECTIONS.empty?
-  return text if TITLES_ONLY_SECTIONS.empty?
-
-  "#{text} Listed by title only, with no texts available: #{TITLES_ONLY_SECTIONS.join(", ")}."
+  text += " Listed by title only, with no texts available: #{TITLES_ONLY_SECTIONS.join(", ")}." unless TITLES_ONLY_SECTIONS.empty?
+  "#{text} #{SOURCES_NOTE}"
 end
 
 def write_index(works_by_scope)

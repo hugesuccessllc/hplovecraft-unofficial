@@ -20,9 +20,21 @@ require "uri"
 ROOT = File.expand_path("..", __dir__)
 DOCS_DIR = File.join(ROOT, "docs")
 ARCHIVE_DIR = File.join(ROOT, "archive")
-SECTIONS = %w[fiction poetry essays letters drawings].freeze
-# Which crawl manifest lists each section's works, matching SCOPE_SOURCES in tools/build.rb.
-SECTION_MANIFESTS = { "fiction" => "fiction", "poetry" => "poetry", "essays" => "essays", "letters" => "letters", "drawings" => "drawings" }.freeze
+SECTIONS = %w[fiction poetry essays letters drawings derleth favorites manuscripts quotes readings].freeze
+# Which crawl manifest lists each section's works, and the path of a single-page section.
+# Matches SCOPE_SOURCES in tools/build.rb.
+SECTION_SOURCES = {
+  "fiction" => { manifest: "fiction" },
+  "poetry" => { manifest: "poetry" },
+  "essays" => { manifest: "essays" },
+  "letters" => { manifest: "letters" },
+  "drawings" => { manifest: "pages", path: "/writings/drawings.aspx" },
+  "derleth" => { manifest: "pages", path: "/writings/derleth.aspx" },
+  "favorites" => { manifest: "pages", path: "/writings/favorites.aspx" },
+  "manuscripts" => { manifest: "pages", path: "/writings/manuscripts.aspx" },
+  "quotes" => { manifest: "pages", path: "/writings/quotes.aspx" },
+  "readings" => { manifest: "pages", path: "/writings/readings.aspx" }
+}.freeze
 LINK_PATTERN = /\[[^\]]*\]\(([^)\s]+)\)/
 
 # Fragment of the excluded poem's title. The full title is kept out of the repo on purpose.
@@ -101,8 +113,11 @@ end
 
 # ---- Counts against manifests ----
 SECTIONS.each do |section|
-  manifest = File.join(ARCHIVE_DIR, "manifest-#{SECTION_MANIFESTS.fetch(section)}.txt")
-  expected = File.readlines(manifest, chomp: true).count { |u| u.end_with?(".aspx") }
+  spec = SECTION_SOURCES.fetch(section)
+  urls = File.readlines(File.join(ARCHIVE_DIR, "manifest-#{spec[:manifest]}.txt"), chomp: true)
+             .select { |u| u.end_with?(".aspx") }
+  urls = urls.select { |u| URI(u).path == spec[:path] } if spec[:path]
+  expected = urls.size
   built = Dir.glob(File.join(DOCS_DIR, section, "*.md")).size
   if built == expected
     passes += 1

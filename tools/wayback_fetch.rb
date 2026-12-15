@@ -50,6 +50,11 @@ TEXTS_INDEX_PATH = "/writings/texts/"
 INFO_FICTION_PATH = "/writings/fiction/"
 INFO_POETRY_PATH = "/writings/poetry/"
 SOURCES_PATH = "/writings/sources/"
+# The single pages collected by the pages scope.
+SINGLE_PAGES = %w[
+  /writings/drawings.aspx /writings/derleth.aspx /writings/favorites.aspx
+  /writings/manuscripts.aspx /writings/quotes.aspx /writings/readings.aspx
+].freeze
 ESSAYS_PATH = "/writings/texts/essays/"
 LETTERS_PATH = "/writings/texts/letters/"
 # Data pages that hold the publication history of each essay, and link to it. They sit in
@@ -93,10 +98,10 @@ SCOPES = {
     },
     include: ->(_path) { false }
   },
-  # The single drawings page. No links are followed: its captions link to outside collections
-  # and to fiction pages that are already in their own scopes.
-  "drawings" => {
-    seeds: -> { ["https://#{SITE_HOST}/writings/drawings.aspx"] },
+  # Single pages, each a section of its own. No links are followed: their links go to outside
+  # collections and to pages that already have their own scopes.
+  "pages" => {
+    seeds: -> { SINGLE_PAGES.map { |path| "https://#{SITE_HOST}#{path}" } },
     include: ->(_path) { false }
   },
   # Book and edition catalogue pages. Its own scope, deferred until the other sections are done.
