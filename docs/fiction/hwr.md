@@ -14,7 +14,7 @@ capture_date: "2026-12-03"
 
 # Herbert West—Reanimator
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Home Brew vol. 1, no. 1 (February 1922): 19–25 (as “Grewsome Tales: I—From the Dark”); vol. 1, no. 2 (March 1922): 45–50 (as “Grewsome Tales: II. The Plague Demon”); vol. 1, no. 3 (April 1922): 21–26 (as “Grewsome Tales: III—Six Shots by Moonlight”); vol. 1, no. 4 (May 1922): 53–58 (as “Grewsome Tales: IV—The Scream of the Dead”); vol. 1, no. 5 (June 1922): 45–50 (as “The Horror from the Shadows”); vol. 1, no. 6 (July 1922): 57–62 (as “The Tomb-Legions”).*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hwr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hwr.aspx). This copy was captured from the Internet Archive.

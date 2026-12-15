@@ -14,7 +14,7 @@ capture_date: "2026-11-12"
 
 # Deaf, Dumb, and Blind
 
-*by C. M. Eddy, Jr. and H. P. Lovecraft*
+*by C. M. Eddy, Jr. and H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 5, no. 4 (April 1925): 25–30, 177–179.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ddb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ddb.aspx). This copy was captured from the Internet Archive.

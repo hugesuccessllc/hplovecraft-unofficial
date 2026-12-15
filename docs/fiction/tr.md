@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Tree
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Tryout vol. 7, no. 7 (October 1921): [3–10].*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tr.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-10-31"
 
 # The Cats of Ulthar
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Tryout vol. 6, no. 11 (November 1920): [3–9].*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cu.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cu.aspx). This copy was captured from the Internet Archive.

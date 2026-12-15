@@ -14,7 +14,7 @@ capture_date: "2026-10-05"
 
 # The White Ship
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The United Amateur vol. 19, no. 2 (November 1919): 30–33.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ws.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ws.aspx). This copy was captured from the Internet Archive.

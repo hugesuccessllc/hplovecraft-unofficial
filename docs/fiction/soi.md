@@ -14,7 +14,7 @@ capture_date: "2026-12-05"
 
 # The Shadow over Innsmouth
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Shadow over Innsmouth. Everett, PA: Visionary Publishing Co., 1936. 13–72, 74–125, 127–42, 144–58.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/soi.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/soi.aspx). This copy was captured from the Internet Archive.

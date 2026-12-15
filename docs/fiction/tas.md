@@ -14,7 +14,7 @@ capture_date: "2026-08-17"
 
 # Till A’ the Seas
 
-*by R. H. Barlow and H. P. Lovecraft*
+*by R. H. Barlow and H. P. Lovecraft*<br>
 *First published: The Californian vol. 3, no. 1 (Summer 1935): 3–7.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tas.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tas.aspx). This copy was captured from the Internet Archive.

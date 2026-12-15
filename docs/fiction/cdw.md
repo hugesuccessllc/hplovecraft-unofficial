@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # The Case of Charles Dexter Ward
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 35, no. 9 (May 1941): 8–40; vol. 35, no. 10 (July 1941): 84–121.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cdw.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cdw.aspx). This copy was captured from the Internet Archive.

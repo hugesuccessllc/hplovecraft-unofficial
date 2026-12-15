@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Tree on the Hill
 
-*by Duane W. Rimel and H. P. Lovecraft*
+*by Duane W. Rimel and H. P. Lovecraft*<br>
 *First published: Polaris vol. 1, no. 4 (September 1940): 4–11.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/th.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/th.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-11-01"
 
 # In the Walls of Eryx
 
-*by H. P. Lovecraft with Kenneth Sterling*
+*by H. P. Lovecraft with Kenneth Sterling*<br>
 *First published: Weird Tales vol. 34, no. 4 (October 1939): 50–68.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/iwe.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/iwe.aspx). This copy was captured from the Internet Archive.

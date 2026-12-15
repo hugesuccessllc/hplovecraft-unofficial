@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # Under the Pyramids
 
-*by H. P. Lovecraft for Harry Houdini*
+*by H. P. Lovecraft for Harry Houdini*<br>
 *First published: Weird Tales vol. 4, no. 2 (May-June-July 1924): 3–12 (as “Imprisoned with the Pharaohs”).*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/up.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/up.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-08-08"
 
 # Poetry and the Gods
 
-*by H. P. Lovecraft and Anna Helen Crofts*
+*by H. P. Lovecraft and Anna Helen Crofts*<br>
 *First published: The United Amateur vol. 20, no. 1 (September 1920): 1–4.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/pg.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/pg.aspx). This copy was captured from the Internet Archive.

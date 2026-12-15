@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # The Outsider
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 7, no. 4 (April 1926): 449–453.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/o.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/o.aspx). This copy was captured from the Internet Archive.

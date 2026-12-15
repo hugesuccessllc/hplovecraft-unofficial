@@ -14,7 +14,7 @@ capture_date: "2026-11-25"
 
 # The Festival
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 5, no. 1 (January 1925): 169–174.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/f.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/f.aspx). This copy was captured from the Internet Archive.

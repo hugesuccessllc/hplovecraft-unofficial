@@ -14,7 +14,7 @@ capture_date: "2026-08-17"
 
 # Sweet Ermengarde
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Beyond the Wall of Sleep. Sauk City, WI: Arkham House, 1943. 349–353.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/se.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/se.aspx). This copy was captured from the Internet Archive.

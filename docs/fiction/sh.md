@@ -14,7 +14,7 @@ capture_date: "2026-12-10"
 
 # The Shunned House
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Shunned House. Athol, MA: W. Paul Cook (The Recluse Press), 1928. 9–59.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sh.aspx). This copy was captured from the Internet Archive.

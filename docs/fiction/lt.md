@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # The Last Test
 
-*by H. P. Lovecraft with Adolphe de Castro*
+*by H. P. Lovecraft with Adolphe de Castro*<br>
 *First published: Weird Tales vol. 12, no. 5 (November 1928): 625–656.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lt.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/lt.aspx). This copy was captured from the Internet Archive.

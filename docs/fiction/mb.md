@@ -14,7 +14,7 @@ capture_date: "2026-08-17"
 
 # The Moon-Bog
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 7, no. 6 (June 1926): 805–810.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mb.aspx). This copy was captured from the Internet Archive.

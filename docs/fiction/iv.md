@@ -14,7 +14,7 @@ capture_date: "2026-10-31"
 
 # In the Vault
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Tryout vol. 10, no. 6 (November 1925): [3–17].*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/iv.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/iv.aspx). This copy was captured from the Internet Archive.

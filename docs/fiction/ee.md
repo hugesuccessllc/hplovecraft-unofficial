@@ -14,7 +14,7 @@ capture_date: "2026-11-25"
 
 # The Electric Executioner
 
-*by H. P. Lovecraft with Adolphe de Castro*
+*by H. P. Lovecraft with Adolphe de Castro*<br>
 *First published: Weird Tales vol. 16, no. 2 (August 1930): 223–236.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ee.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ee.aspx). This copy was captured from the Internet Archive.

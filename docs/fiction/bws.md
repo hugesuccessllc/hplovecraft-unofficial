@@ -14,7 +14,7 @@ capture_date: "2026-11-12"
 
 # Beyond the Wall of Sleep
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Pine Cones vol. 1, no. 6 (October 1919): 2–10.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/bws.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/bws.aspx). This copy was captured from the Internet Archive.

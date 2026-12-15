@@ -14,7 +14,7 @@ capture_date: "2026-11-25"
 
 # The Curse of Yig
 
-*by H. P. Lovecraft for Zealia Bishop*
+*by H. P. Lovecraft for Zealia Bishop*<br>
 *First published: Weird Tales vol. 14, no. 5 (November 1929): 625–636.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cy.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cy.aspx). This copy was captured from the Internet Archive.

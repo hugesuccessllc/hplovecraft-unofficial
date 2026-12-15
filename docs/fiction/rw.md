@@ -14,7 +14,7 @@ capture_date: "2026-11-16"
 
 # The Rats in the Walls
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 3, no. 3 (March 1924): 25–31.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/rw.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/rw.aspx). This copy was captured from the Internet Archive.

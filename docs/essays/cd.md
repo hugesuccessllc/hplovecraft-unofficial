@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # Cats and Dogs
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Leaves, 1 (Summer 1937), 25–34.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/cd.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/autobiog/cd.aspx). This copy was captured from the Internet Archive.

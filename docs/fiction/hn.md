@@ -14,7 +14,7 @@ capture_date: "2026-11-25"
 
 # History of the Necronomicon
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: A History of the Necronomicon. Oakman, AL: Wilson H. Shepherd (The Rebel Press), November 1937. 2–4.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hn.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hn.aspx). This copy was captured from the Internet Archive.

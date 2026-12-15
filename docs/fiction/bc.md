@@ -14,7 +14,7 @@ capture_date: "2026-11-19"
 
 # The Beast in the Cave
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Vagrant no. 7 (June 1918): 113–120.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/bc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/bc.aspx). This copy was captured from the Internet Archive.

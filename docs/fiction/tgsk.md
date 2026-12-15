@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # Through the Gates of the Silver Key
 
-*by H. P. Lovecraft and E. Hoffmann Price*
+*by H. P. Lovecraft and E. Hoffmann Price*<br>
 *First published: Weird Tales vol. 24, no. 1 (July 1934): 60–85.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tgsk.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tgsk.aspx). This copy was captured from the Internet Archive.

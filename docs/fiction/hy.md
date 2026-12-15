@@ -14,7 +14,7 @@ capture_date: "2026-10-02"
 
 # Hypnos
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The National Amateur vol. 45, no. 5 (May 1923): 1–3.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hy.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hy.aspx). This copy was captured from the Internet Archive.

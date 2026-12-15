@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Secret Cave
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 46–47.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sc.aspx). This copy was captured from the Internet Archive.

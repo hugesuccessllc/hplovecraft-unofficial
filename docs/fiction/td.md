@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # The Thing on the Doorstep
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 29, no. 1 (January 1937): 52–70.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/td.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/td.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # At the Root
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The United Amateur, 17, No. 6 (July 1918), 111–12.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/atr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/philo/atr.aspx). This copy was captured from the Internet Archive.

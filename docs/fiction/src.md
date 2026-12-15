@@ -14,7 +14,7 @@ capture_date: "2026-10-31"
 
 # The Statement of Randolph Carter
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Vagrant no. 13 (May 1920): 41–48.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/src.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/src.aspx). This copy was captured from the Internet Archive.

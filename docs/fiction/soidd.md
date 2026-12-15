@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # Discarded Draft of "The Shadow over Innsmouth"
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Acolyte vol. 2, no. 2 (Spring 1944): 3–7.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/soidd.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/soidd.aspx). This copy was captured from the Internet Archive.

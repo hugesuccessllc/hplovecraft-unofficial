@@ -14,7 +14,7 @@ capture_date: "2026-08-25"
 
 # The Hoard of the Wizard-Beast
 
-*by R. H. Barlow and H. P. Lovecraft*
+*by R. H. Barlow and H. P. Lovecraft*<br>
 *First published: “The Hoard of the Wizard-Beast” and One Other. West Warwick, RI: Necronomicon Press, October 1994. 9–13.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hwb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hwb.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-11-15"
 
 # The Unnamable
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 6, no. 1 (July 1925): 78–82.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/u.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/u.aspx). This copy was captured from the Internet Archive.

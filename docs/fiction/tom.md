@@ -14,7 +14,7 @@ capture_date: "2026-09-18"
 
 # The Terrible Old Man
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Tryout vol. 7, no. 4 (July 1921): [12–16].*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tom.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tom.aspx). This copy was captured from the Internet Archive.

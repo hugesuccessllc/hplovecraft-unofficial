@@ -14,7 +14,7 @@ capture_date: "2026-11-08"
 
 # Pickman’s Model
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 10, no. 4 (October 1927): 505–514.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/pm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/pm.aspx). This copy was captured from the Internet Archive.

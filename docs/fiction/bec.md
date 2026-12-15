@@ -14,7 +14,7 @@ capture_date: "2026-08-17"
 
 # The Battle that Ended the Century
 
-*by R. H. Barlow with H. P. Lovecraft*
+*by R. H. Barlow with H. P. Lovecraft*<br>
 *First published: The Battle That Ended the Century. De Land, FL: R. H. Barlow, [1934]. [1–2].*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/bec.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/bec.aspx). This copy was captured from the Internet Archive.

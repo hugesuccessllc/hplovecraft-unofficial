@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Alchemist
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The United Amateur vol. 16, no. 4 (November 1916): 53–57.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/a.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/a.aspx). This copy was captured from the Internet Archive.

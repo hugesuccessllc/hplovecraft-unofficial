@@ -14,7 +14,7 @@ capture_date: "2026-11-19"
 
 # The Picture in the House
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The National Amateur vol. 41, no. 6 (July 1919 [sic]): 246–249.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ph.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ph.aspx). This copy was captured from the Internet Archive.

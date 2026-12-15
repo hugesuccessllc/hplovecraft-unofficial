@@ -14,7 +14,7 @@ capture_date: "2026-08-17"
 
 # Two Black Bottles
 
-*by Wilfred Blanch Talman with H. P. Lovecraft*
+*by Wilfred Blanch Talman with H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 10, no. 2 (August 1927): 251–258, 287.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tbb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tbb.aspx). This copy was captured from the Internet Archive.

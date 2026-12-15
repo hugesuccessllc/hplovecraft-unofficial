@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # The Call of Cthulhu
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 11, no. 2 (February 1928): 159–178, 287.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cc.aspx). This copy was captured from the Internet Archive.

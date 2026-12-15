@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # Winged Death
 
-*by H. P. Lovecraft with Hazel Heald*
+*by H. P. Lovecraft with Hazel Heald*<br>
 *First published: Weird Tales vol. 23, no. 3 (March 1934): 299–315.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/wd.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/wd.aspx). This copy was captured from the Internet Archive.

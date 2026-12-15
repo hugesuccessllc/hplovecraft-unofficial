@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # The Dream-Quest of Unknown Kadath
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Beyond the Wall of Sleep. Sauk City, WI: Arkham House, 1943. 76–134.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/dq.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/dq.aspx). This copy was captured from the Internet Archive.

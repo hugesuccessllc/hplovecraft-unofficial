@@ -14,7 +14,7 @@ capture_date: "2026-10-12"
 
 # Medusa’s Coil
 
-*by H. P. Lovecraft for Zealia Bishop*
+*by H. P. Lovecraft for Zealia Bishop*<br>
 *First published: Weird Tales vol. 33, no. 1 (January 1938 [1939]): 26–53.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mc.aspx). This copy was captured from the Internet Archive.

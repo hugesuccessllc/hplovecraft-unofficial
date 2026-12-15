@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Transition of Juan Romero
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Marginalia. Sauk City, WI: Arkham House, 1944. [276]–284.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tjr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/tjr.aspx). This copy was captured from the Internet Archive.

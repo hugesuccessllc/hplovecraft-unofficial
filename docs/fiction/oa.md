@@ -14,7 +14,7 @@ capture_date: "2026-11-22"
 
 # Out of the Aeons
 
-*by H. P. Lovecraft for Hazel Heald*
+*by H. P. Lovecraft for Hazel Heald*<br>
 *First published: Weird Tales vol. 25, no. 4 (April 1935): 478–496 (as “Out of the Eons”).*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/oa.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/oa.aspx). This copy was captured from the Internet Archive.

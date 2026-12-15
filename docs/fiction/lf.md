@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # The Lurking Fear
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Home Brew vol. 2, no. 6 (January, 1923): 4–10; vol. 3, no. 1 (February, 1923): 18–23; vol. 3, no. 2 (March, 1923): 31–37, 44; vol. 3, no. 3 (April, 1923): 35–42.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lf.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/lf.aspx). This copy was captured from the Internet Archive.

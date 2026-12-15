@@ -14,7 +14,7 @@ capture_date: "2026-08-17"
 
 # The Mystery of the Grave-Yard
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 48–52.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mg.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mg.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Street
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Wolverine no. 8 (December 1920): 2–12.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/s.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/s.aspx). This copy was captured from the Internet Archive.

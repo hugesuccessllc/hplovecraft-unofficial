@@ -14,7 +14,7 @@ capture_date: "2026-11-15"
 
 # The Horror at Red Hook
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 9, no. 1 (January 1927): 59–73.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hrh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hrh.aspx). This copy was captured from the Internet Archive.

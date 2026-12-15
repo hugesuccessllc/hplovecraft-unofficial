@@ -14,7 +14,7 @@ capture_date: "2026-12-03"
 
 # Cool Air
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Tales of Magic and Mystery vol. 1, no. 4 (March 1928): 29–34.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ca.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ca.aspx). This copy was captured from the Internet Archive.

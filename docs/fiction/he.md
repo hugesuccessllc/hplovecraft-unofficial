@@ -14,7 +14,7 @@ capture_date: "2026-12-09"
 
 # He
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 8, no. 3 (September 1926): 373–380.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/he.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/he.aspx). This copy was captured from the Internet Archive.

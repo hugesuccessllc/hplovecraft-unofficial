@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # The Tomb
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Vagrant no. 14 (March 1922): 50–64.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/t.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/t.aspx). This copy was captured from the Internet Archive.

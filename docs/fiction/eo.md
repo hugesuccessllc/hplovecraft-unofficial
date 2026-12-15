@@ -14,7 +14,7 @@ capture_date: "2026-10-22"
 
 # Ex Oblivione
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The United Amateur vol. 20, no. 4 (March 1921): 59–60.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/eo.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/eo.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-08-08"
 
 # The Despised Pastoral
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Conservative, 4, No. 1 (July 1918), 2.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/dp.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/litcrit/dp.aspx). This copy was captured from the Internet Archive.

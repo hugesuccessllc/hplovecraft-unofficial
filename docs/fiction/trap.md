@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Trap
 
-*by H. P. Lovecraft with Henry S. Whitehead*
+*by H. P. Lovecraft with Henry S. Whitehead*<br>
 *First published: Strange Tales of Mystery and Terror vol. 2, no. 1 (March 1932): 73–88.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/trap.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/trap.aspx). This copy was captured from the Internet Archive.

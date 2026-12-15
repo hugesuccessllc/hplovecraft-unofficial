@@ -14,7 +14,7 @@ capture_date: "2026-08-08"
 
 # What the Moon Brings
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The National Amateur vol. 45, no. 5 (May 1923): 9.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/wmb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/wmb.aspx). This copy was captured from the Internet Archive.

@@ -406,8 +406,11 @@ def write_work(work)
   lines << ""
   lines << "# #{work[:title]}"
   lines << ""
-  lines << "*by #{work[:author]}*" if work[:author]
-  lines << "*First published: #{work[:first_citation]}*" if work[:first_citation]
+  # The byline and the first-publication line share a paragraph, so they need an explicit break.
+  meta = []
+  meta << "*by #{work[:author]}*" if work[:author]
+  meta << "*First published: #{work[:first_citation]}*" if work[:first_citation]
+  lines << meta.join("<br>\n") unless meta.empty?
   lines << ""
   details = work[:info_url] ? " [Publication details](#{work[:info_url]})." : ""
   lines << "> **Original source:** [hplovecraft.com](#{work[:url]}), the author's own site, now offline.#{details} " \

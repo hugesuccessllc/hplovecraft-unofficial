@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Quest of Iranon
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Galleon vol. 1, no. 5 (July–August 1935): 12–20.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/qi.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/qi.aspx). This copy was captured from the Internet Archive.

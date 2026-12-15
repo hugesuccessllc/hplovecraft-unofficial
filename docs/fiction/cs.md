@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # The Colour out of Space
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Amazing Stories vol. 2, no. 6 (September 1927): 557–567.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cs.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cs.aspx). This copy was captured from the Internet Archive.

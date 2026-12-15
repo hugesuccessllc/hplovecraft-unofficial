@@ -14,7 +14,7 @@ capture_date: "2026-11-16"
 
 # The Dreams in the Witch House
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 22, no. 1 (July 1933): 86–111.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/dwh.aspx). This copy was captured from the Internet Archive.

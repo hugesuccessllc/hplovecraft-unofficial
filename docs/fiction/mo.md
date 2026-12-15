@@ -14,7 +14,7 @@ capture_date: "2026-11-15"
 
 # The Mound
 
-*by H. P. Lovecraft for Zealia Bishop*
+*by H. P. Lovecraft for Zealia Bishop*<br>
 *First published: Weird Tales vol. 35, no. 6 (November 1940): 98–120.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mo.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mo.aspx). This copy was captured from the Internet Archive.

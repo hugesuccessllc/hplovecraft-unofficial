@@ -14,7 +14,7 @@ capture_date: "2026-09-18"
 
 # The Horror in the Museum
 
-*by H. P. Lovecraft for Hazel Heald*
+*by H. P. Lovecraft for Hazel Heald*<br>
 *First published: Weird Tales vol. 22, no. 1 (July 1933): 49–68.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hm.aspx). This copy was captured from the Internet Archive.

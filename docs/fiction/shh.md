@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # The Strange High House in the Mist
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 18, no. 3 (October 1931): 394–400.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/shh.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/shh.aspx). This copy was captured from the Internet Archive.

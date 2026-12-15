@@ -14,7 +14,7 @@ capture_date: "2026-08-17"
 
 # Literary Composition
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The United Amateur, 19, No. 3 (January 1920), 56–60.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/lc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/litcrit/lc.aspx). This copy was captured from the Internet Archive.

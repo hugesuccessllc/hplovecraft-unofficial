@@ -14,7 +14,7 @@ capture_date: "2026-12-06"
 
 # The Silver Key
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 13, no. 1 (January 1929): 41–49, 144.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sk.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sk.aspx). This copy was captured from the Internet Archive.

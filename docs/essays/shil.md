@@ -14,7 +14,7 @@ capture_date: "2026-12-05"
 
 # Supernatural Horror in Literature
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Recluse, No. 1 (1927), 23–59.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/shil.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/litcrit/shil.aspx). This copy was captured from the Internet Archive.

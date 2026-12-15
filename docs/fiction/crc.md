@@ -14,7 +14,7 @@ capture_date: "2026-09-19"
 
 # The Crawling Chaos
 
-*by H. P. Lovecraft with Winifred V. Jackson*
+*by H. P. Lovecraft with Winifred V. Jackson*<br>
 *First published: The United Co-operative vol. 1, no. 3 (April 1921): 1–6.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/crc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/crc.aspx). This copy was captured from the Internet Archive.

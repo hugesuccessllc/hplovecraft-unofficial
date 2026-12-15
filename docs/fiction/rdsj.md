@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # A Reminiscence of Dr. Samuel Johnson
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The United Amateur vol. 17, no. 2 (November 1917): 21–24.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/rdsj.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/rdsj.aspx). This copy was captured from the Internet Archive.

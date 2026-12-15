@@ -14,7 +14,7 @@ capture_date: "2026-10-13"
 
 # The Little Glass Bottle
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Shuttered Room and Other Pieces. Sauk City, WI: Arkham House, 1959. 45–46.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/lgb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/lgb.aspx). This copy was captured from the Internet Archive.

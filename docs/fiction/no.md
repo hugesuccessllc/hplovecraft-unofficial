@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Night Ocean
 
-*by R. H. Barlow with H. P. Lovecraft*
+*by R. H. Barlow with H. P. Lovecraft*<br>
 *First published: The Californian vol. 4, no. 3 (Winter 1936): [41]–56.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/no.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/no.aspx). This copy was captured from the Internet Archive.

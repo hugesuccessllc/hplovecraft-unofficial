@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Horror in the Burying-Ground
 
-*by H. P. Lovecraft for Hazel Heald*
+*by H. P. Lovecraft for Hazel Heald*<br>
 *First published: Weird Tales vol. 29, no. 5 (May 1937): 596–606.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hb.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # The Evil Clergyman
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 33, no. 4 (April 1939): 135–137 (as “The Wicked Clergyman”).*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ec.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ec.aspx). This copy was captured from the Internet Archive.

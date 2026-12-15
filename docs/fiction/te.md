@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # The Temple
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 6, no. 3 (September 1925): 329–336, 429–431.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/te.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/te.aspx). This copy was captured from the Internet Archive.

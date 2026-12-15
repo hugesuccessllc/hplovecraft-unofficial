@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # Polaris
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Philosopher vol. 1, no. 1 (December 1920): 3–5.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/p.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/p.aspx). This copy was captured from the Internet Archive.

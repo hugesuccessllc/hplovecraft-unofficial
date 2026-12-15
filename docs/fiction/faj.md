@@ -14,7 +14,7 @@ capture_date: "2026-10-22"
 
 # Facts concerning the Late Arthur Jermyn and His Family
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Wolverine no. 9 (March 1921): 3–11; no. 10 (June 1921): 6–11.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/faj.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/faj.aspx). This copy was captured from the Internet Archive.

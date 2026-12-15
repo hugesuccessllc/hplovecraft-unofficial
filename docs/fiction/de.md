@@ -14,7 +14,7 @@ capture_date: "2026-08-03"
 
 # The Descendant
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Leaves no. 2 (1938): 107–110.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/de.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/de.aspx). This copy was captured from the Internet Archive.

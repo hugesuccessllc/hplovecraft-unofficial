@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # Notes on Writing Weird Fiction
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Amateur Correspondent, 2, No. 1 (May–June 1937), 7–10.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/nwwf.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/litcrit/nwwf.aspx). This copy was captured from the Internet Archive.

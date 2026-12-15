@@ -14,7 +14,7 @@ capture_date: "2026-12-06"
 
 # The Disinterment
 
-*by Duane W. Rimel and H. P. Lovecraft*
+*by Duane W. Rimel and H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 29, no. 1 (January 1937): 95–102.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/di.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/di.aspx). This copy was captured from the Internet Archive.

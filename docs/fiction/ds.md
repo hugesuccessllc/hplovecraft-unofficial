@@ -14,7 +14,7 @@ capture_date: "2026-12-02"
 
 # The Doom That Came to Sarnath
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Scot no. 44 (June 1920): 90–98.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ds.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ds.aspx). This copy was captured from the Internet Archive.

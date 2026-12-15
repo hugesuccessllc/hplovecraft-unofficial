@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # Metrical Regularity
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Conservative, 1, No. 2 (July 1915), 2–4.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/mr.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/litcrit/mr.aspx). This copy was captured from the Internet Archive.

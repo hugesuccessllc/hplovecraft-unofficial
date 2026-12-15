@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Challenge from Beyond
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Fantasy Magazine vol. 5, no. 4 (September 1935): 221–229.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/cb.aspx). This copy was captured from the Internet Archive.

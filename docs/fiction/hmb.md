@@ -14,7 +14,7 @@ capture_date: "2026-08-17"
 
 # The Horror at Martin’s Beach
 
-*by H. P. Lovecraft and Sonia H. Greene*
+*by H. P. Lovecraft and Sonia H. Greene*<br>
 *First published: Weird Tales vol. 2, no. 4 (November 1923): 75–76, 83 (as “The Invisible Monster”).*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hmb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hmb.aspx). This copy was captured from the Internet Archive.

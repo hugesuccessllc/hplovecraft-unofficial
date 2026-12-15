@@ -14,7 +14,7 @@ capture_date: "2026-12-07"
 
 # At the Mountains of Madness
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Astounding Stories vol. 16, no. 6 (February 1936): 8–32; vol. 17, no. 1 (March 1936): 125–155; vol. 17, no. 2 (April 1936): 132–150.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/mm.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # Collapsing Cosmoses
 
-*by R. H. Barlow and H. P. Lovecraft*
+*by R. H. Barlow and H. P. Lovecraft*<br>
 *First published: Leaves no. 2 (1938): 100–101.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/clc.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/clc.aspx). This copy was captured from the Internet Archive.

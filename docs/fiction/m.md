@@ -14,7 +14,7 @@ capture_date: "2026-08-08"
 
 # Memory
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The United Co-operative vol. 1, no. 2 (June 1919): 8.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/m.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/m.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-12-10"
 
 # The Haunter of the Dark
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 28, no. 5 (December 1936): 538–553.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hd.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/hd.aspx). This copy was captured from the Internet Archive.

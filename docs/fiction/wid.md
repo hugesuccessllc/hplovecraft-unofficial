@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # The Whisperer in Darkness
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 18, no. 1 (August 1931): 32–72.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/wid.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/wid.aspx). This copy was captured from the Internet Archive.

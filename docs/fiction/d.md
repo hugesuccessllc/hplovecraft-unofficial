@@ -14,7 +14,7 @@ capture_date: "2026-11-23"
 
 # Dagon
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Vagrant no. 11 (November 1919): 23–29.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/d.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/d.aspx). This copy was captured from the Internet Archive.

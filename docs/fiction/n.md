@@ -14,7 +14,7 @@ capture_date: "2026-12-01"
 
 # Nyarlathotep
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The United Amateur vol. 20, no. 2 (November 1920): 19–21.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/n.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/n.aspx). This copy was captured from the Internet Archive.

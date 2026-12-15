@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # Ashes
 
-*by C. M. Eddy, Jr. with H. P. Lovecraft*
+*by C. M. Eddy, Jr. with H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 3, no. 3 (March 1924): 22–24.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/as.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/as.aspx). This copy was captured from the Internet Archive.

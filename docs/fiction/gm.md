@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Green Meadow
 
-*by H. P. Lovecraft and Winifred V. Jackson*
+*by H. P. Lovecraft and Winifred V. Jackson*<br>
 *First published: The Vagrant no. 15 (Spring 1927): 188–195.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/gm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/gm.aspx). This copy was captured from the Internet Archive.

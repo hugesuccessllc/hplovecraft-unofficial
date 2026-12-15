@@ -14,7 +14,7 @@ capture_date: "2026-11-13"
 
 # From Beyond
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Fantasy Fan vol. 1, no. 10 (June 1934): [147]–151, 160.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/fb.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/fb.aspx). This copy was captured from the Internet Archive.

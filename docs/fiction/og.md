@@ -14,7 +14,7 @@ capture_date: "2026-12-06"
 
 # The Other Gods
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Fantasy Fan vol. 1, no. 3 (November 1933): [35]–38.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/og.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/og.aspx). This copy was captured from the Internet Archive.

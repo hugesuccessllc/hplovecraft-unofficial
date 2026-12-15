@@ -14,7 +14,7 @@ capture_date: "2026-11-21"
 
 # The Man of Stone
 
-*by Hazel Heald with H. P. Lovecraft*
+*by Hazel Heald with H. P. Lovecraft*<br>
 *First published: Wonder Stories vol. 4, no. 5 (October 1932): 440–445, 470.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ms.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ms.aspx). This copy was captured from the Internet Archive.

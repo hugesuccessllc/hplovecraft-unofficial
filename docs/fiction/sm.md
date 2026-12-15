@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Slaying of the Monster
 
-*by R. H. Barlow and H. P. Lovecraft*
+*by R. H. Barlow and H. P. Lovecraft*<br>
 *First published: “The Hoard of the Wizard-Beast” and One Other. West Warwick, RI: Necronomicon Press, October 1994. 14.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/sm.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/sm.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-12-06"
 
 # The Allowable Rhyme
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Conservative, 1, No. 3 (October 1915), 3–6.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/ar.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/litcrit/ar.aspx). This copy was captured from the Internet Archive.

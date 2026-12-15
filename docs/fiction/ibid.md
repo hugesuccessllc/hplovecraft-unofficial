@@ -14,7 +14,7 @@ capture_date: "2026-10-08"
 
 # Ibid
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: O-Wash-Ta-Nong vol. 3, no. 1 (January 1938): 11–13.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ibid.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/ibid.aspx). This copy was captured from the Internet Archive.

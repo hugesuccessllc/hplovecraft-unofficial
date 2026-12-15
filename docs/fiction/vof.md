@@ -14,7 +14,7 @@ capture_date: "2026-07-31"
 
 # The Very Old Folk
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: Scienti-Snaps vol. 3, no. 3 (Summer 1940): 4–8.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/vof.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/vof.aspx). This copy was captured from the Internet Archive.

@@ -14,7 +14,7 @@ capture_date: "2026-12-06"
 
 # Celephais
 
-*by H. P. Lovecraft*
+*by H. P. Lovecraft*<br>
 *First published: The Rainbow vol. 2, no. 2 (May 1922): 10–12.*
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/c.aspx), the author's own site, now offline. [Publication details](https://www.hplovecraft.com/writings/fiction/c.aspx). This copy was captured from the Internet Archive.
