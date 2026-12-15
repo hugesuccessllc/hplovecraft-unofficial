@@ -73,11 +73,19 @@ end
 # '"The Doom That Came to Sarnath" by H. P. Lovecraft' -> [title, author]
 def split_title(raw)
   text = raw.to_s.gsub(/\s+/, " ").strip
-  if (m = text.match(/\A(.*?)\s+by\s+(.+)\z/))
-    [m[1].delete_prefix('"').delete_suffix('"'), m[2]]
-  else
-    [text.delete_prefix('"').delete_suffix('"'), nil]
-  end
+  title, author = if (m = text.match(/\A(.*?)\s+by\s+(.+)\z/))
+                    [m[1], m[2]]
+                  else
+                    [text, nil]
+                  end
+
+  # Drop an attribution prefix such as H.P. Lovecraft's, so only the work's title remains.
+  title = title.sub(/\AH\.\s?P\.\s+Lovecraft[’']s\s+/, "")
+  # Strip quotation marks only when they wrap the whole title, so inner quotes survive.
+  title = title.sub(/\A"(.*)"\z/, '\1')
+  # Use curly apostrophes throughout titles, to match the rest of the site.
+  title = title.tr("'", "’")
+  [title, author]
 end
 
 # The main text sits in the largest table cell. Layout cells hold navigation.

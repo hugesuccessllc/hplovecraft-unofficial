@@ -1,5 +1,5 @@
 ---
-title: "H.P. Lovecraft’s \"The Thing in the Moonlight"
+title: "The Thing in the Moonlight"
 section: "Fiction"
 source: "https://www.hplovecraft.com/writings/texts/fiction/tm.aspx"
 capture: "20260830002317"
@@ -10,7 +10,7 @@ capture_date: "2026-08-30"
 <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
 <button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
 
-# H.P. Lovecraft’s "The Thing in the Moonlight
+# The Thing in the Moonlight
 
 *First published: Bizarre vol. 4, no. 1 (January 1941): 5, 20.*
 

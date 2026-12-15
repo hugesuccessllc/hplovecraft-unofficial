@@ -1,5 +1,5 @@
 ---
-title: "Discarded Draft of \"The Shadow over Innsmouth"
+title: "Discarded Draft of \"The Shadow over Innsmouth\""
 author: "H. P. Lovecraft"
 section: "Fiction"
 source: "https://www.hplovecraft.com/writings/texts/fiction/soidd.aspx"
@@ -11,7 +11,7 @@ capture_date: "2026-07-31"
 <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
 <button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
 
-# Discarded Draft of "The Shadow over Innsmouth
+# Discarded Draft of "The Shadow over Innsmouth"
 
 *by H. P. Lovecraft*
 *First published: The Acolyte vol. 2, no. 2 (Spring 1944): 3–7.*
