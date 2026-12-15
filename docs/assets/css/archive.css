@@ -48,6 +48,12 @@ html[data-theme="dark"] blockquote {
   }
 }
 
+/* The theme's own footer ("This site is open source. Improve this page."), which links to
+   the generated markdown. Hidden here, since the generator's own footer line covers it. */
+.footer {
+  display: none;
+}
+
 /* The toggle button. */
 .theme-toggle {
   margin: 0.5em 0 1em;
