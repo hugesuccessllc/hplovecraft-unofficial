@@ -121,4 +121,6 @@ Vast and lonely is the ocean, and even as all things came from it, so shall they
 
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
 
-This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).
+---
+
+<p class="site-note">This site is open source. <a href="https://github.com/hugesuccessllc/hplovecraft-unofficial">Improve this page</a>.</p>

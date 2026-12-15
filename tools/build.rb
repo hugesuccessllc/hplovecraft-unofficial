@@ -420,7 +420,9 @@ def write_work(work)
            "by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him."
   lines << ""
   # Improvements go to the generator, not to this file, which is rebuilt from it.
-  lines << "This site is open source. [Improve this page](#{GENERATOR_URL})."
+  lines << "---"
+  lines << ""
+  lines << %(<p class="site-note">This site is open source. <a href="#{GENERATOR_URL}">Improve this page</a>.</p>)
   lines << ""
 
   File.write(File.join(dir, "#{work[:slug]}.md"), lines.join("\n"))

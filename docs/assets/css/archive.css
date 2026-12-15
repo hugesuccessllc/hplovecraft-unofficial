@@ -54,6 +54,11 @@ html[data-theme="dark"] blockquote {
   display: none;
 }
 
+/* The open-source line at the foot of each work, set right-aligned. */
+.site-note {
+  text-align: right;
+}
+
 /* The toggle button. */
 .theme-toggle {
   margin: 0.5em 0 1em;
