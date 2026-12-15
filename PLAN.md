@@ -77,8 +77,7 @@ The operator reviews `docs/`, then runs the git steps. Suggested sequence, to be
 ```
 git add .gitignore docs tools archive/manifest-*.txt archive/manifest-notes-*.txt archive/fetch-log-*.tsv archive/captures.tsv PLAN.md Gemfile Gemfile.lock
 git commit -m "Restore fiction and poetry from Wayback snapshot"
-git remote add origin <github-url>
-git push -u origin main
+gh repo create hugesuccessllc/hplovecraft-unofficial --public --source=. --remote=origin --push
 ```
 
 Then in GitHub: Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/docs`.
