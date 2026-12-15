@@ -12,6 +12,8 @@ An unofficial restoration of the writings section of hplovecraft.com, rebuilt fr
 
 The snapshot requested was December 6, 2026. Where that capture has no copy of a page, the nearest available capture is used. Each work shows the date of its capture.
 
+The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial](https://github.com/hugesuccessllc/hplovecraft-unofficial). Pull requests are welcome if you notice errors in the text, titles, or citations.
+
 Currently included: fiction and poetry texts. Other sections are not yet included.
 
 ## About this restoration

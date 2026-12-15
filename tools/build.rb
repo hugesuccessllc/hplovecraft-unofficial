@@ -288,6 +288,10 @@ def write_index(works_by_scope)
   lines << ""
   lines << "# H. P. Lovecraft: Writings"
   lines << ""
+  lines << "The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial]" \
+           "(https://github.com/hugesuccessllc/hplovecraft-unofficial). Pull requests are welcome " \
+           "if you notice errors in the text, titles, or citations."
+  lines << ""
   lines << "An unofficial restoration of the writings section of hplovecraft.com, rebuilt from " \
            "Internet Archive (Wayback Machine) captures. The original site was compromised, so this " \
            "copy is text-first and styled minimally."
