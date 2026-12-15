@@ -27,6 +27,6 @@ The tools use Ruby 3.3 with the gems declared in the `Gemfile` (`nokogiri` and `
 
 ## License
 
-The code in this repository is licensed under the BSD 2-Clause License. See [LICENSE](LICENSE).
+The code in this repository is licensed under the BSD 2-Clause License. See [LICENSE](LICENSE). It was almost entirely vibe-coded so it's  all probably stolen anyway, but hey, that's capitalism! Future license miners are going to have such a good time with all this AI nonsense here in 2026.
 
 The texts are largely in the public domain. Some rights may still be held by other parties, and a few of those parties may be extradimensional entities whose claims cannot be resolved by any earthly court. Please check before reusing the text outside this site.
