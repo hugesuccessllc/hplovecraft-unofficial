@@ -323,7 +323,7 @@ def write_index(works_by_scope)
   lines << ""
   lines << "HPLovecraft-Unofficial is a temporary, emergency rescue operation begun on December 14, 2026, " \
            "performed by [Huge Success, LLC](https://hugesuccess.org), the makers of " \
-           "[Podsothoth](https://podsothoth.club): A Lovecraft Book Club. We're all deeply indebted to " \
+           "[Podsothoth: A Lovecraft Book Club](https://podsothoth.club). We're all deeply indebted to " \
            "Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com for " \
            "many decades."
   lines << ""
