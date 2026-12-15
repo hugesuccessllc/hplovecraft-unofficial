@@ -14,7 +14,7 @@ The announcement and discussion are on Reddit: https://www.reddit.com/r/Lovecraf
 
 ## Contributing
 
-Pull requests are welcome, especially for errors in the text, titles, or citations. Issues that merely point out wrongness is much less welcome. Be the fix you want to see in the world.
+Pull requests are welcome, especially for errors in the text, titles, or citations. Issues that merely point out wrongness are much less welcome. Be the fix you want to see in the world.
 
 The pages in `docs/` are generated, so edit the generator rather than the output. The generator is `tools/build.rb`, and `tools/check.rb` verifies the result. Rebuild and check with:
 
