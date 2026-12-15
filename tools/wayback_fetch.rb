@@ -42,6 +42,9 @@ RETRIES = 3
 FICTION_PATH = "/writings/texts/fiction/"
 POETRY_PATH = "/writings/texts/poetry/"
 TEXTS_INDEX_PATH = "/writings/texts/"
+# Information pages for fiction and poetry, fetched by the info scope.
+INFO_FICTION_PATH = "/writings/fiction/"
+INFO_POETRY_PATH = "/writings/poetry/"
 
 # Each scope: where to start, and which paths to crawl.
 SCOPES = {
@@ -65,11 +68,13 @@ SCOPES = {
     },
     include: ->(_path) { false }
   },
+  # Everything else under /writings/. Fiction and poetry texts belong to their own scopes,
+  # and their information pages belong to the info scope, so none of those are re-fetched here.
   "rest" => {
     start: "https://#{SITE_HOST}/writings/",
     include: lambda { |path|
       path.start_with?("/writings/") &&
-        !path.start_with?(FICTION_PATH, POETRY_PATH) &&
+        !path.start_with?(FICTION_PATH, POETRY_PATH, INFO_FICTION_PATH, INFO_POETRY_PATH) &&
         path != TEXTS_INDEX_PATH
     }
   }
