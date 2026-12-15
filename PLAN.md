@@ -25,6 +25,14 @@ Styling is secondary; the text is the point.
    Some material on the site may not be (later essays, other authors, commentary, photos).
    Phase 5 flags anything that is not clearly his before it ships.
 
+## Excluded from publication
+
+- **"On the Creation of N-word [1912]"**, listed on the poetry index, excluded at the
+  operator's decision. The entry has no link, so the crawler never fetches it. The build
+  step must leave it out of `docs/`, and the check step must confirm that no `docs/` file
+  contains the poem's title. The raw index page holds the original title, and
+  `archive/raw/` is gitignored, so it is never committed.
+
 ## Phases
 
 ### Phase 1: Discovery
