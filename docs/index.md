@@ -13,11 +13,11 @@ An unofficial restoration of the writings section of hplovecraft.com, rebuilt fr
 
 The snapshot requested was December 6, 2026. Where that capture has no copy of a page, the nearest available capture is used. Each work shows the date of its capture.
 
-Currently included: fiction and poetry. Not yet included: amatjour, autobiog, derleth, drawings, favorites, letters, litcrit, manuscripts, philo, quotes, readings, science, sources, texts, travel.
+Currently included: fiction, poetry, essays and letters. Not yet included: amatjour, derleth, drawings, favorites, manuscripts, quotes, readings, science, sources, travel.
 
 ## About this restoration
 
-HPLovecraft-Unofficial is a temporary, emergency rescue operation begun on December 14, 2026, performed by [Huge Success, LLC](https://hugesuccess.org), the makers of [Podsothoth](https://podsothoth.club): A Lovecraft Book Club. We're all deeply indebted to Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com for many decades.
+HPLovecraft-Unofficial is a temporary, emergency rescue operation begun on December 14, 2026, performed by [Huge Success, LLC](https://hugesuccess.org), the makers of [Podsothoth: A Lovecraft Book Club](https://podsothoth.club). We're all deeply indebted to Donovan Loucks, the Shadow Over Usenet, and everyone else who maintained HPLovecraft.com for many decades.
 
 The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial](https://github.com/hugesuccessllc/hplovecraft-unofficial). Pull requests are welcome if you notice errors in the text, titles, or citations.
 
@@ -180,3 +180,19 @@ The source for this site is on GitHub: [hugesuccessllc/hplovecraft-unofficial](h
 - [To Edward John Moreton Drax Plunkett, Eighteenth Baron Dunsany](poetry/p187.html "First published: The Tryout, 5, No. 11 (November 1919), 11–12."), captured 2026-07-31 <sup>[original](https://www.hplovecraft.com/writings/texts/poetry/p187.aspx)</sup>
 - [Unda; or, The Bride of the Sea](poetry/p052.html "First published: The Providence Amateur, 1, No. 2 (February 1916), 14–16."), captured 2026-07-31 <sup>[original](https://www.hplovecraft.com/writings/texts/poetry/p052.aspx)</sup>
 - [Waste Paper - A Poem of Profound Insignificance](poetry/p228.html "First published: A Winter Wish. By H. P. Lovecraft, Edited by Tom Collins. Chapel Hill, NC: Whispers Press, 1977, 138–41."), captured 2026-12-08 <sup>[original](https://www.hplovecraft.com/writings/texts/poetry/p228.aspx)</sup>
+
+## Essays
+
+- [At the Root](essays/atr.html "First published: The United Amateur, 17, No. 6 (July 1918), 111–12."), captured 2026-07-31 <sup>[original](https://www.hplovecraft.com/writings/texts/essays/atr.aspx)</sup>
+- [Cats and Dogs](essays/cd.html "First published: Leaves, 1 (Summer 1937), 25–34."), captured 2026-12-01 <sup>[original](https://www.hplovecraft.com/writings/texts/essays/cd.aspx)</sup>
+- [Literary Composition](essays/lc.html "First published: The United Amateur, 19, No. 3 (January 1920), 56–60."), captured 2026-08-17 <sup>[original](https://www.hplovecraft.com/writings/texts/essays/lc.aspx)</sup>
+- [Metrical Regularity](essays/mr.html "First published: The Conservative, 1, No. 2 (July 1915), 2–4."), captured 2026-07-31 <sup>[original](https://www.hplovecraft.com/writings/texts/essays/mr.aspx)</sup>
+- [Notes on Writing Weird Fiction](essays/nwwf.html "First published: Amateur Correspondent, 2, No. 1 (May–June 1937), 7–10."), captured 2026-12-07 <sup>[original](https://www.hplovecraft.com/writings/texts/essays/nwwf.aspx)</sup>
+- [Supernatural Horror in Literature](essays/shil.html "First published: The Recluse, No. 1 (1927), 23–59."), captured 2026-12-05 <sup>[original](https://www.hplovecraft.com/writings/texts/essays/shil.aspx)</sup>
+- [The Allowable Rhyme](essays/ar.html "First published: The Conservative, 1, No. 3 (October 1915), 3–6."), captured 2026-12-06 <sup>[original](https://www.hplovecraft.com/writings/texts/essays/ar.aspx)</sup>
+- [The Despised Pastoral](essays/dp.html "First published: The Conservative, 4, No. 1 (July 1918), 2."), captured 2026-08-08 <sup>[original](https://www.hplovecraft.com/writings/texts/essays/dp.aspx)</sup>
+
+## Letters
+
+- [Letter to Clark Ashton Smith, 27 November 1927](letters/1927-11-27-cas.html "First published: Selected Letters II: 1925–1929. By H. P. Lovecraft, Edited by August Derleth and Donald Wandrei. Sauk City, WI: Arkham House Publishers, Inc.; 1968; 201–202 (abridged)."), captured 2026-07-31 <sup>[original](https://www.hplovecraft.com/writings/texts/letters/1927-11-27-cas.aspx)</sup>
+- [Letter to the Gallomo (Alfred Galpin, Samuel Loveman, and Maurice W. Moe), 11 December 1919](letters/1919-12-11-glm.html "First published: Selected Letters I: 1911–1924. By H. P. Lovecraft, Edited by August Derleth and Donald Wandrei. Sauk City, WI: Arkham House Publishers, Inc.; 1965; 94–97 (abridged)."), captured 2026-07-31 <sup>[original](https://www.hplovecraft.com/writings/texts/letters/1919-12-11-glm.aspx)</sup>

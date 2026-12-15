@@ -2,13 +2,18 @@
 
 # Build docs/, the GitHub Pages source, from the raw Wayback captures.
 #
-# Reads archive/manifest-<scope>.txt for the fiction and poetry scopes, extracts
-# each work's text from archive/raw/, converts it to Markdown with
-# reverse_markdown, and writes:
+# Reads the manifests for each section, extracts each work's text from archive/raw/,
+# converts it to Markdown with reverse_markdown, and writes:
 #   docs/index.md             contents, with the scope and capture-date notes
 #   docs/fiction/<slug>.md    one file per fiction work
 #   docs/poetry/<slug>.md     one file per poetry page
+#   docs/essays/<slug>.md     one file per essay (texts/essays)
+#   docs/letters/<slug>.md    one file per letter (texts/letters)
 #   docs/img/<name>           images the works reference
+#
+# Essays and letters are found in the rest manifest. An essay's publication details
+# are on a separate data page in another section (for example litcrit/lc.aspx), which
+# links to the essay. The build finds that page by its links, not by its section.
 #
 # Run from the repo root:
 #   bundle exec ruby tools/build.rb
@@ -45,15 +50,27 @@ THEME_SNIPPET = [
 # scope => section heading on the index page
 SECTIONS = {
   "fiction" => "Fiction",
-  "poetry" => "Poetry"
+  "poetry" => "Poetry",
+  "essays" => "Essays",
+  "letters" => "Letters"
+}.freeze
+
+# scope => where its work URLs come from. Essays and letters are in the rest manifest,
+# filtered by path. Letters have an upper-case duplicate of each URL, so those scopes
+# keep one URL per path, preferring the one whose capture is on disk.
+SCOPE_SOURCES = {
+  "fiction" => { manifest: "fiction" },
+  "poetry" => { manifest: "poetry" },
+  "essays" => { manifest: "rest", prefix: "/writings/texts/essays/", dedupe: true },
+  "letters" => { manifest: "rest", prefix: "/writings/texts/letters/", dedupe: true }
 }.freeze
 
 PARA = ""       # paragraph break marker, replaced after conversion
 # Writings sections not yet built. Move each one into SECTIONS once its
 # pages are crawled, converted, and checked. Keep the list in site order.
 DEFERRED_SECTIONS = %w[
-  amatjour autobiog derleth drawings favorites letters litcrit manuscripts
-  philo quotes readings science sources texts travel
+  amatjour derleth drawings favorites manuscripts
+  quotes readings science sources travel
 ].freeze
 
 SPACER = "PixelClear" # spacer GIF used for paragraph indents in prose pages
@@ -198,6 +215,67 @@ def first_publication(info_html)
   { short: short, full: text }
 end
 
+# The URLs listed for one scope, from its manifest, filtered by path prefix when the scope has one.
+def work_urls(scope)
+  spec = SCOPE_SOURCES.fetch(scope)
+  urls = File.readlines(File.join(ARCHIVE_DIR, "manifest-#{spec[:manifest]}.txt"), chomp: true)
+             .select { |u| u.end_with?(".aspx") }
+  urls = urls.select { |u| URI(u).path.start_with?(spec[:prefix]) } if spec[:prefix]
+  return urls unless spec[:dedupe]
+
+  # One URL per path. Prefer the one whose capture is on disk, then the lower-case one.
+  urls.group_by { |u| URI(u).path.downcase }.map do |_path, group|
+    group.max_by do |u|
+      on_disk = File.exist?(File.join(RAW_DIR, "#{stem_for(u)}.html")) ? 1 : 0
+      [on_disk, URI(u).path == URI(u).path.downcase ? 1 : 0]
+    end
+  end.sort
+end
+
+# Lower-case stem => raw file, so a URL can be matched to its capture whatever its case.
+def raw_stems
+  Dir.glob(File.join(RAW_DIR, "*.html")).to_h { |file| [File.basename(file, ".html").downcase, file] }
+end
+
+# Essay and letter texts => the page that links to them and holds their Publication History.
+# Returns { "/writings/texts/essays/lc.aspx" => { url:, file: } }, keyed by lower-case path.
+def publication_links(page_urls)
+  base_for = page_urls.to_h { |u| [stem_for(u).downcase, u] }
+  links = {}
+  Dir.glob(File.join(RAW_DIR, "writings__*.html")).each do |file|
+    stem = File.basename(file, ".html")
+    next if stem.start_with?("writings__texts__")
+
+    base = base_for[stem.downcase]
+    next unless base
+
+    doc = Nokogiri::HTML(File.read(file, encoding: "UTF-8"))
+    doc.css("a[href]").each do |a|
+      target = URI.join(base, a["href"].to_s.strip) rescue nil
+      next unless target
+
+      key = target.path.to_s.downcase
+      next unless key.start_with?("/writings/texts/essays/", "/writings/texts/letters/")
+
+      links[key] ||= { url: base, file: file }
+    end
+  end
+  links
+end
+
+# The page that holds a work's publication details: its url and raw file, or nil.
+# Essays and letters use the page that links to them. Fiction and poetry sit beside the
+# text: /writings/texts/fiction/x.aspx -> /writings/fiction/x.aspx.
+def publication_source(scope, url)
+  if %w[essays letters].include?(scope)
+    link = PUBLICATION_LINKS[URI(url).path.downcase]
+    return [link[:url], link[:file]] if link
+  end
+
+  info_url = url.sub("/writings/texts/", "/writings/")
+  [info_url, RAW_STEMS[stem_for(info_url).downcase]]
+end
+
 def convert_work(scope, url, captures, warnings)
   stem = stem_for(url)
   raw_file = File.join(RAW_DIR, "#{stem}.html")
@@ -222,12 +300,10 @@ def convert_work(scope, url, captures, warnings)
   stamp = captures.fetch(url, SNAPSHOT)
   slug = stem.sub("writings__texts__#{scope}__", "")
 
-  # The information page sits beside the text: /writings/texts/fiction/x.aspx -> /writings/fiction/x.aspx
-  info_url = url.sub("/writings/texts/", "/writings/")
-  info_file = File.join(RAW_DIR, "#{stem_for(info_url)}.html")
+  info_url, info_file = publication_source(scope, url)
   first_published = nil
   first_citation = nil
-  if File.exist?(info_file)
+  if info_file && File.exist?(info_file)
     publication = first_publication(File.read(info_file, encoding: "UTF-8"))
     if publication
       first_published = publication[:short]
@@ -357,10 +433,13 @@ FileUtils.rm_rf(DOCS_IMG_DIR)
 SECTIONS.each_key { |scope| FileUtils.rm_rf(File.join(DOCS_DIR, scope)) }
 FileUtils.mkdir_p(DOCS_DIR)
 
+RAW_STEMS = raw_stems
+rest_urls = File.readlines(File.join(ARCHIVE_DIR, "manifest-rest.txt"), chomp: true).select { |u| u.end_with?(".aspx") }
+PUBLICATION_LINKS = publication_links(rest_urls)
+
 works_by_scope = {}
 SECTIONS.each_key do |scope|
-  manifest = File.join(ARCHIVE_DIR, "manifest-#{scope}.txt")
-  urls = File.readlines(manifest, chomp: true).select { |u| u.end_with?(".aspx") }
+  urls = work_urls(scope)
   works_by_scope[scope] = []
   urls.each do |url|
     work = convert_work(scope, url, captures, warnings)

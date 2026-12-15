@@ -7,7 +7,7 @@
 #   - every internal link and image resolves to a file in docs/
 #   - no links point back to web.archive.org or hplovecraft.com
 #   - no leftover archive paths (archive/, raw) appear in the output
-#   - the work counts match the fiction and poetry manifests
+#   - the work counts match the manifests for each section (fiction, poetry, essays, letters)
 #   - the excluded poem's title does not appear anywhere in docs/
 #
 # Exits 1 if any check fails.
@@ -20,7 +20,14 @@ require "uri"
 ROOT = File.expand_path("..", __dir__)
 DOCS_DIR = File.join(ROOT, "docs")
 ARCHIVE_DIR = File.join(ROOT, "archive")
-SECTIONS = %w[fiction poetry].freeze
+SECTIONS = %w[fiction poetry essays letters].freeze
+# Where each section's URLs come from, matching SCOPE_SOURCES in tools/build.rb.
+SECTION_SOURCES = {
+  "fiction" => { manifest: "fiction" },
+  "poetry" => { manifest: "poetry" },
+  "essays" => { manifest: "rest", prefix: "/writings/texts/essays/", dedupe: true },
+  "letters" => { manifest: "rest", prefix: "/writings/texts/letters/", dedupe: true }
+}.freeze
 LINK_PATTERN = /\[[^\]]*\]\(([^)\s]+)\)/
 
 # Fragment of the excluded poem's title. The full title is kept out of the repo on purpose.
@@ -99,8 +106,11 @@ end
 
 # ---- Counts against manifests ----
 SECTIONS.each do |section|
-  manifest = File.join(ARCHIVE_DIR, "manifest-#{section}.txt")
-  expected = File.readlines(manifest, chomp: true).count { |u| u.end_with?(".aspx") }
+  spec = SECTION_SOURCES.fetch(section)
+  urls = File.readlines(File.join(ARCHIVE_DIR, "manifest-#{spec[:manifest]}.txt"), chomp: true)
+             .select { |u| u.end_with?(".aspx") }
+  urls = urls.select { |u| URI(u).path.start_with?(spec[:prefix]) } if spec[:prefix]
+  expected = spec[:dedupe] ? urls.map { |u| URI(u).path.downcase }.uniq.size : urls.size
   built = Dir.glob(File.join(DOCS_DIR, section, "*.md")).size
   if built == expected
     passes += 1
