@@ -7,6 +7,9 @@ capture: "20261108094140"
 capture_date: "2026-11-08"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Pickman’s Model
 
 *by H. P. Lovecraft*

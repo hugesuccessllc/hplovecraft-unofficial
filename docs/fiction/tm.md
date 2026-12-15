@@ -6,6 +6,9 @@ capture: "20260830002317"
 capture_date: "2026-08-30"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # H.P. Lovecraft’s "The Thing in the Moonlight
 
 “The Thing in the Moonlight” is based on a letter that Lovecraft wrote to Donald Wandrei on 24 November 1927. The story surrounding Lovecraft’s description of his dream was written by J. Chapman Miske and published in the January 1941 issue of _Bizarre._ Letter to Donald Wandrei 

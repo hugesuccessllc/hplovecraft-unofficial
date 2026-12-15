@@ -7,6 +7,9 @@ capture: "20260731010922"
 capture_date: "2026-07-31"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Winged Death
 
 *by H. P. Lovecraft with Hazel Heald*

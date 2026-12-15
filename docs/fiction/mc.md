@@ -7,6 +7,9 @@ capture: "20261012122812"
 capture_date: "2026-10-12"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Medusa’s Coil
 
 *by H. P. Lovecraft for Zealia Bishop*

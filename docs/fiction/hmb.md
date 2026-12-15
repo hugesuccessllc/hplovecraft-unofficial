@@ -7,6 +7,9 @@ capture: "20260817045527"
 capture_date: "2026-08-17"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Horror at Martin’s Beach
 
 *by H. P. Lovecraft and Sonia H. Greene*

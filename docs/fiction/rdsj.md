@@ -7,6 +7,9 @@ capture: "20261207085304"
 capture_date: "2026-12-07"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # A Reminiscence of Dr. Samuel Johnson
 
 *by H. P. Lovecraft*

@@ -7,6 +7,9 @@ capture: "20260817045959"
 capture_date: "2026-08-17"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Two Black Bottles
 
 *by Wilfred Blanch Talman with H. P. Lovecraft*

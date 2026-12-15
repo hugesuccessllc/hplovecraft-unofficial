@@ -7,6 +7,9 @@ capture: "20260919095800"
 capture_date: "2026-09-19"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Crawling Chaos
 
 *by H. P. Lovecraft with Winifred V. Jackson*

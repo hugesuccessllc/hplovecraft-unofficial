@@ -7,6 +7,9 @@ capture: "20261007120823"
 capture_date: "2026-10-07"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Ghost-Eater
 
 *by C. M. Eddy, Jr. with H. P. Lovecraft*

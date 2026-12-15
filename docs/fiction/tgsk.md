@@ -7,6 +7,9 @@ capture: "20261201151832"
 capture_date: "2026-12-01"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Through the Gates of the Silver Key
 
 *by H. P. Lovecraft and E. Hoffmann Price*

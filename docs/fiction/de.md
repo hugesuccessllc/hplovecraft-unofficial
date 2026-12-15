@@ -7,6 +7,9 @@ capture: "20260803073334"
 capture_date: "2026-08-03"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Descendant
 
 *by H. P. Lovecraft*

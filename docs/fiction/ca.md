@@ -7,6 +7,9 @@ capture: "20261203224201"
 capture_date: "2026-12-03"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Cool Air
 
 *by H. P. Lovecraft*

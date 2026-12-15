@@ -7,6 +7,9 @@ capture: "20261112223314"
 capture_date: "2026-11-12"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Azathoth
 
 *by H. P. Lovecraft*

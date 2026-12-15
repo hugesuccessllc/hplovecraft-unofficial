@@ -7,6 +7,9 @@ capture: "20261115093957"
 capture_date: "2026-11-15"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Horror at Red Hook
 
 *by H. P. Lovecraft*

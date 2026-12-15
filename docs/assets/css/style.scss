@@ -1,0 +1,61 @@
+---
+---
+
+@import "minima";
+
+// Dark palette, applied in two ways:
+//  - html[data-theme="dark"], set by the on-page toggle, always wins
+//  - the system dark setting, unless the reader has chosen light explicitly
+@mixin dark-theme {
+  body {
+    background-color: #161616;
+    color: #d8d8d8;
+  }
+
+  .site-header,
+  .site-footer {
+    background-color: #161616;
+    border-color: #333;
+  }
+
+  .site-title,
+  .site-nav .page-link,
+  .site-footer {
+    color: #d8d8d8;
+  }
+
+  a {
+    color: #b9a7f0;
+  }
+
+  h1, h2, h3, h4 {
+    color: #ececec;
+  }
+
+  blockquote {
+    color: #b8b8b8;
+    border-color: #444;
+  }
+}
+
+html[data-theme="dark"] {
+  @include dark-theme;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+    @include dark-theme;
+  }
+}
+
+.theme-toggle {
+  margin: 0.5em 0 1em;
+  padding: 0.3em 0.8em;
+  font: inherit;
+  font-size: 0.9em;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  cursor: pointer;
+}

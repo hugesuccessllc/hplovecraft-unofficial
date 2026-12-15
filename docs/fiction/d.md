@@ -7,6 +7,9 @@ capture: "20261123102604"
 capture_date: "2026-11-23"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Dagon
 
 *by H. P. Lovecraft*

@@ -7,6 +7,9 @@ capture: "20261005171351"
 capture_date: "2026-10-05"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The White Ship
 
 *by H. P. Lovecraft*

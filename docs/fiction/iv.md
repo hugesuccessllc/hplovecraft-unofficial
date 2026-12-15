@@ -7,6 +7,9 @@ capture: "20261031141539"
 capture_date: "2026-10-31"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # In the Vault
 
 *by H. P. Lovecraft*

@@ -7,6 +7,9 @@ capture: "20260731011542"
 capture_date: "2026-07-31"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Trap
 
 *by H. P. Lovecraft with Henry S. Whitehead*

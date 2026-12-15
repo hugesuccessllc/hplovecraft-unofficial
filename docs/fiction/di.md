@@ -7,6 +7,9 @@ capture: "20261206231712"
 capture_date: "2026-12-06"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Disinterment
 
 *by Duane W. Rimel and H. P. Lovecraft*

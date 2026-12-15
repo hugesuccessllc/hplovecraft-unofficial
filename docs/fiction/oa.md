@@ -7,6 +7,9 @@ capture: "20261122025503"
 capture_date: "2026-11-22"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Out of the Aeons
 
 *by H. P. Lovecraft for Hazel Heald*

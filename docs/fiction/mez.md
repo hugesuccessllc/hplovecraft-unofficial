@@ -7,6 +7,9 @@ capture: "20261207125017"
 capture_date: "2026-12-07"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Music of Erich Zann
 
 *by H. P. Lovecraft*

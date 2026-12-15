@@ -7,6 +7,9 @@ capture: "20261121213520"
 capture_date: "2026-11-21"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Man of Stone
 
 *by Hazel Heald with H. P. Lovecraft*

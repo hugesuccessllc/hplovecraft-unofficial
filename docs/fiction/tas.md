@@ -7,6 +7,9 @@ capture: "20260817051338"
 capture_date: "2026-08-17"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Till A’ the Seas
 
 *by R. H. Barlow and H. P. Lovecraft*

@@ -7,6 +7,9 @@ capture: "20261031131930"
 capture_date: "2026-10-31"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Statement of Randolph Carter
 
 *by H. P. Lovecraft*

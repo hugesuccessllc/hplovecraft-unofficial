@@ -29,6 +29,13 @@ CAPTURES_PATH = File.join(ARCHIVE_DIR, "captures.tsv")
 
 SNAPSHOT = "20261206083101"
 
+# Light/dark toggle, placed at the top of every generated page. The script is
+# docs/assets/js/theme.js and the styles are in docs/assets/css/style.scss.
+THEME_SNIPPET = [
+  %q(<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>),
+  %q(<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>)
+].join("\n")
+
 # scope => section heading on the index page
 SECTIONS = {
   "fiction" => "Fiction",
@@ -191,6 +198,8 @@ def write_work(work)
   front.each { |key, value| lines << "#{key}: #{JSON.generate(value)}" }
   lines << "---"
   lines << ""
+  lines << THEME_SNIPPET
+  lines << ""
   lines << "# #{work[:title]}"
   lines << ""
   lines << "*by #{work[:author]}*" if work[:author]
@@ -204,6 +213,8 @@ end
 def write_index(works_by_scope)
   # Front matter makes GitHub Pages' Jekyll render this file to HTML.
   lines = ["---", 'title: "H. P. Lovecraft: Writings"', "---", ""]
+  lines << THEME_SNIPPET
+  lines << ""
   lines << "# H. P. Lovecraft: Writings"
   lines << ""
   lines << "An unofficial restoration of the writings section of hplovecraft.com, rebuilt from " \

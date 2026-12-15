@@ -7,6 +7,9 @@ capture: "20261116152704"
 capture_date: "2026-11-16"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Rats in the Walls
 
 *by H. P. Lovecraft*

@@ -7,6 +7,9 @@ capture: "20261201185026"
 capture_date: "2026-12-01"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Dunwich Horror
 
 *by H. P. Lovecraft*

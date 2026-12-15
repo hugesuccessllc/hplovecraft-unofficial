@@ -7,6 +7,9 @@ capture: "20260817043631"
 capture_date: "2026-08-17"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Battle that Ended the Century
 
 *by R. H. Barlow with H. P. Lovecraft*

@@ -7,6 +7,9 @@ capture: "20261101102511"
 capture_date: "2026-11-01"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # In the Walls of Eryx
 
 *by H. P. Lovecraft with Kenneth Sterling*

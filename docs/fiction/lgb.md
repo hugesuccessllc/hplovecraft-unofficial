@@ -7,6 +7,9 @@ capture: "20261013020959"
 capture_date: "2026-10-13"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Little Glass Bottle
 
 *by H. P. Lovecraft*

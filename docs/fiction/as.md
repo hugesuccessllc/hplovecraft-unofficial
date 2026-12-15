@@ -7,6 +7,9 @@ capture: "20260731045529"
 capture_date: "2026-07-31"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Ashes
 
 *by C. M. Eddy, Jr. with H. P. Lovecraft*

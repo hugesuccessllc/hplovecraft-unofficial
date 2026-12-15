@@ -7,6 +7,9 @@ capture: "20260918124914"
 capture_date: "2026-09-18"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Horror in the Museum
 
 *by H. P. Lovecraft for Hazel Heald*

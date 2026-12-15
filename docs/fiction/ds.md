@@ -7,6 +7,9 @@ capture: "20261202225534"
 capture_date: "2026-12-02"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Doom That Came to Sarnath
 
 *by H. P. Lovecraft*

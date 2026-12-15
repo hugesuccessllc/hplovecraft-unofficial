@@ -7,6 +7,9 @@ capture: "20260731044654"
 capture_date: "2026-07-31"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Collapsing Cosmoses
 
 *by R. H. Barlow and H. P. Lovecraft*

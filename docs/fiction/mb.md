@@ -7,6 +7,9 @@ capture: "20260817045604"
 capture_date: "2026-08-17"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Moon-Bog
 
 *by H. P. Lovecraft*

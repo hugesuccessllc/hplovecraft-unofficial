@@ -7,6 +7,9 @@ capture: "20261002113309"
 capture_date: "2026-10-02"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # Hypnos
 
 *by H. P. Lovecraft*

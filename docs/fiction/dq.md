@@ -7,6 +7,9 @@ capture: "20261201151832"
 capture_date: "2026-12-01"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Dream-Quest of Unknown Kadath
 
 *by H. P. Lovecraft*

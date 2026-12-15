@@ -7,6 +7,9 @@ capture: "20261116174310"
 capture_date: "2026-11-16"
 ---
 
+<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>
+
 # The Dreams in the Witch House
 
 *by H. P. Lovecraft*
