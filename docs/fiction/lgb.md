@@ -29,6 +29,6 @@ Captain Jones turned the sheet over & the other side was a chart ![](../img/writ
 
 “Well it does” said Capt Jones “go on” However I will defray your expenses to & from the place you found your bottle I think it will be $25.0.00 so that amount you will find in an Iron box I know where you found the bottle because I put this bottle here & the iron box & then found a good place to put the second bottle hoping the enclosed money will defray your expenses some I close—Anonymus” “I’d like to kick his head off” said Capt Jones “Here diver go & get the $25.0.00 in a minute the diver came up bearing an iron box inside it was found $25.0.00 It defrayed their expenses but I hardly think that they will ever go to a mysterious place as directed by a mysterious bottle.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-13. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

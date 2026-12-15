@@ -25,6 +25,6 @@ Of the name and abode of this man but little is written, for they were of the wa
 
 There came to that room wild streams of violet midnight glittering with dust of gold; vortices of dust and fire, swirling out of the ultimate spaces and heavy with perfumes from beyond the worlds. Opiate oceans poured there, litten by suns that the eye may never behold and having in their whirlpools strange dolphins and sea-nymphs of unrememberable deeps. Noiseless infinity eddied around the dreamer and wafted him away without even touching the body that leaned stiffly from the lonely window; and for days not counted in men’s calendars the tides of far spheres bare him gently to join the dreams for which he longed; the dreams that men have lost. And in the course of many cycles they tenderly left him sleeping on a green sunrise shore; a green shore fragrant with lotus-blossoms and starred by red camalotes.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-12. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

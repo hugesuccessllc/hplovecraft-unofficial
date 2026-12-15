@@ -35,6 +35,6 @@ Nor could I ever after see the world as I had known it. Mixed with the present s
 
 I remember the night I made the five concentric circles of fire on the floor, and stood in the innermost one chanting that monstrous litany the messenger from Tartary had brought. The walls melted away, and I was swept by a black wind through gulfs of fathomless grey with the needle-like pinnacles of unknown mountains miles below me. After a while there was utter blackness, and then the light of myriad stars forming strange, alien constellations. Finally I saw a green-litten plain far below me, and discerned on it the twisted towers of a city built in no fashion I had ever known or read of or dreamed of. As I floated closer to that city I saw a great square building of stone in an open space, and felt a hideous fear clutching at me. I screamed and struggled, and after a blankness was again in my attic room, sprawled flat over the five phosphorescent circles on the floor. In that night’s wandering there was no more of strangeness than in many a former night’s wandering; but there was more of terror because I knew I was closer to those outside gulfs and worlds than I had ever been before. Thereafter I was more cautious with my incantations, for I had no wish to be cut off from my body and from the earth in unknown abysses whence I could never return.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-12. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

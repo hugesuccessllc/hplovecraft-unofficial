@@ -75,6 +75,6 @@ On the following day I was brought to this room with the barred windows, but I h
 
 But Hiram, loyal to the last, has held faith in me, and has done that which impels me to make public at least a part of my story. A week ago he burst open the lock which chains the door of the tomb perpetually ajar, and descended with a lantern into the murky depths. On a slab in an alcove he found an old but empty coffin whose tarnished plate bears the single word _“Jervas”._ In that coffin and in that vault they have promised me I shall be buried.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

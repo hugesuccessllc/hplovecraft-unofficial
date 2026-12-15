@@ -67,6 +67,6 @@ One other thing is curious. Shortly after waking on that morning after the storm
 
 My opinion of my whole experience varies from time to time. In broad daylight, and at most seasons I am apt to think the greater part of it a mere dream; but sometimes in the autumn, about two in the morning when winds and animals howl dismally, there comes from inconceivable depths below a damnable suggestion of rhythmical throbbing&nbsp;.&nbsp;.&nbsp;. and I feel that the transition of Juan Romero was a terrible one indeed.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

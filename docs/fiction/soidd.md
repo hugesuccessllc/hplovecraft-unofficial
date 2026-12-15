@@ -65,6 +65,6 @@ Shaking off the hands of the firemen who sought to detain him, the ancient rose 
 
 When we had brought a quart of whiskey in the rear of a dismal variety store, I led Uncle Zadok along South Street to the utterly abandoned section of the waterfront, and still farther southward to a point where even the fishermen on the distant breakwater could not see us, where I knew we could talk undisturbed. For some reason or other he seemed to dislike this arrangement—casting nervous glances out to sea in the direction of Devil Reef—but the lure of the whiskey was too strong for him to resist. After we had found a seat on the edge of a rotting wharf I gave him a pull at the bottle and waited for it to take effect. Naturally I graduated the doses very carefully, for I did not wish the old man’s loquacity to turn into a stupor. As he grew more mellow, I began to venture some remarks and inquiries about Innsmouth, and was really startled by the terrible and sincere portentousness of his lowered voice. He did not seem as crazy as his wild tales would indicate, and I found myself shuddering even when I could not believe his fantastic inventions. I hardly wondered at the naive credulity of superstitious Father Iwanicki.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

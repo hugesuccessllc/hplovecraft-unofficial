@@ -55,6 +55,6 @@ But now he perceived that the miraculous passage through the flaming floor was c
 
 Then Anathas the wizard-beast rolled fully out of the archway, mighty in necromantic horror, and jested with the small frightened conqueror before allowing that horde of slavering and peculiarly hungry green salamanders to complete their slow, anticipatory ascent of the dais.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-25. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

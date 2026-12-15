@@ -22,6 +22,6 @@ These sixteen stories, listed as by “H.P. Lovecraft and August Derleth,” wer
 
 In some instances Derleth incorporated actual prose passages by Lovecraft into his stories. _The Lurker at the Threshold_ (a 50,000-word novel) contains about 1,200 words by Lovecraft, most of it taken from a fragment entitled “Of Evill Sorceries Done in New England” (see B-i-42), the balance from a fragment now titled “The Rose Window” (see B-ii-322). “The Survivor” was based on a comparatively lengthy plot sketch plus random notes for the story jotted down by Lovecraft in 1934. A descriptive passage of “The Lamp of Alhazred” was based on a portion of a letter by Lovecraft to Derleth, 18 November 1936. These extracts or paraphrases, however, have not been deemed significant enough to merit inclusion in this bibliography. The 16 stories to which Joshi refers are listed below: “The Ancestor” “The Dark Brotherhood” “The Fisherman of Falcon Point” “The Gable Window” “The Horror from the Middle Span” “Innsmouth Clay” “The Lamp of Alhazred” _The Lurker at the Threshold_ “The Peabody Heritage” “The Shadow in the Attic” “The Shadow out of Space” “The Shuttered Room” “The Survivor” “The Watchers out of Time” “Wentworth’s Day” “Witches’ Hollow” Again, these works are entirely the work of August Derleth and cannot be considered among the works of H.P. Lovecraft.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

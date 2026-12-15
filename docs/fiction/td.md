@@ -209,6 +209,6 @@ The butler, tougher-fibred than I, did not faint at what met him in the hall in 
 
 What they finally found inside Edward’s oddly assorted clothes was mostly liquescent horror. There were bones, too—and a crushed-in skull. Some dental work positively identified the skull as Asenath’s.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

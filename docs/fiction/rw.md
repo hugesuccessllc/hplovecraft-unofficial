@@ -127,6 +127,6 @@ My searchlight expired, but still I ran. I heard voices, and yowls, and echoes, 
 
 That is what they say I said when they found me in the blackness after three hours; found me crouching in the blackness over the plump, half-eaten body of Capt. Norrys, with my own cat leaping and tearing at my throat. Now they have blown up Exham Priory, taken my Nigger-Man away from me, and shut me into this barred room at Hanwell with fearful whispers about my heredity and experiences. Thornton is in the next room, but they prevent me from talking to him. They are trying, too, to suppress most of the facts concerning the priory. When I speak of poor Norrys they accuse me of a hideous thing, but they must know that I did not do it. They must know it was the rats; the slithering, scurrying rats whose scampering will never let me sleep; the daemon rats that race behind the padding in this room and beckon me down to greater horrors than I have ever known; the rats they can never hear; the rats, the rats in the walls.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-16. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

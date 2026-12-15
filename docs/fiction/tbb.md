@@ -151,6 +151,6 @@ After glancing at some of the books and papers strewn about the belfry room, we 
 
 Old wives say that now, when the moon is full, there walks about the churchyard a gigantic and bewildered figure clutching a bottle and seeking some unremembered goal.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

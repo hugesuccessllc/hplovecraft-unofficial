@@ -177,6 +177,6 @@ My courage and curiosity wane. I know the horror that lies beyond that iron door
 
 Too late—cannot help self—black paws materialise—am dragged away toward the cellar.&nbsp;.&nbsp;.&nbsp;.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

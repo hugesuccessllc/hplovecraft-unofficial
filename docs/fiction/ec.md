@@ -59,6 +59,6 @@ It was the silent first-comer who had burned his books.
 
 For all the rest of my life, in outward form, I was to be that man!
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

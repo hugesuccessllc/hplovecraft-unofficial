@@ -171,6 +171,6 @@ But his exclamation was still louder when he made the first deep incision, for o
 
 At 3:30 p.m. the brain-case was opened—and ten minutes later our stunned group took an oath of secrecy which only such guarded documents as this manuscript will ever modify. Even the two reporters were glad to confirm the silence. _For the opening had revealed a pulsing, living brain._
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-22. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

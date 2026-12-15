@@ -355,6 +355,6 @@ Well, I saw the same thing that poor Heaton saw—and I saw it after reading the
 
 On its white and only slightly hairy chest some letters had been gashed or branded—I had not stopped to investigate, but had merely noted that they were in an awkward and fumbling Spanish; an awkward Spanish implying a kind of ironic use of the language by an alien inscriber familiar neither with the idiom nor the Roman letters used to record it. The inscription had read “_Secuestrado a la voluntad de Xinaián en el cuerpo decapitado de Tlayúb”—“Seized by the will of K’n-yan in the headless body of T’la-yub.”_
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-15. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

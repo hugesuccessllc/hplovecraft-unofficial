@@ -145,6 +145,6 @@ I had recovered enough in a week to send to Albany for a gang of men to blow up 
 
 What I saw in the glow of my flashlight after I shot the unspeakable straggling object was so simple that almost a minute elapsed before I understood and went delirious. The object was nauseous; a filthy whitish gorilla thing with sharp yellow fangs and matted fur. It was the ultimate product of mammalian degeneration; the frightful outcome of isolated spawning, multiplication, and cannibal nutrition above and below the ground; the embodiment of all the snarling chaos and grinning fear that lurk behind life. It had looked at me as it died, and its eyes had the same odd quality that marked those other eyes which had stared at me underground and excited cloudy recollections. One eye was blue, the other brown. They were the dissimilar Martense eyes of the old legends, and I knew in one inundating cataclysm of voiceless horror what had become of that vanished family; the terrible and thunder-crazed house of Martense.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

@@ -93,6 +93,6 @@ I know now why Andrews was so secretive in his actions; so damnably gloating in 
 
 Now I can but wish for that which once was mine; that which every man blessed of God ought to have at death; that which I saw in that awful moment in the ancient burial ground when I raised the lid on the coffin—my own shrunken, decayed, and headless body.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

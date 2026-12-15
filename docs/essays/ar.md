@@ -45,6 +45,6 @@ But a return to historical considerations shews us only too clearly the logical 
 
 But exceptions should and must be made in the case of a few who have somehow absorbed the atmosphere of other days, and who long in their hearts for the stately sound of the old classic cadences. Well may their predilection for imperfect rhyming be discouraged to a limited extent, but to chain them wholly to modern rules would be barbarous. Every individual mind demands a certain freedom of expression, and the man who cannot express himself satisfactorily without the stimulation derived from the spirited mode of two centuries ago should certainly be permitted to follow without undue restraint a practice at once so harmless, so free from essential error, and so sanctioned by precedent, as that of employing in his poetical compositions the smooth and inoffensive allowable rhyme.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

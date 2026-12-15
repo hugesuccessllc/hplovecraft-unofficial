@@ -523,6 +523,6 @@ Stars swelled to dawns, and dawns burst into fountains of gold, carmine, and pur
 
 So to the organ chords of morning’s myriad whistles, and dawn’s blaze thrown dazzling through purple panes by the great gold dome of the State House on the hill, Randolph Carter leaped shoutingly awake within his Boston room. Birds sang in hidden gardens and the perfume of trellised vines came wistful from arbours his grandfather had reared. Beauty and light glowed from classic mantel and carven cornice and walls grotesquely figured, while a sleek black cat rose yawning from hearthside sleep that his master’s start and shriek had disturbed. And vast infinities away, past the Gate of Deeper Slumber and the enchanted wood and the garden lands and the Cerenerian Sea and the twilight reaches of Inganok, the crawling chaos Nyarlathotep strode brooding into the onyx castle atop unknown Kadath in the cold waste, and taunted insolently the mild gods of earth whom he had snatched abruptly from their scented revels in the marvellous sunset city.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

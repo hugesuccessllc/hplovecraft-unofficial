@@ -139,6 +139,6 @@ Only a few basic elements of the landscape were in the thing. For the most part 
 
 Where I had, in the landscape itself, seen the twisted, half-sentient tree, there was here visible only a gnarled, terrible hand or talon with fingers or feelers shockingly distended and evidently groping toward something on the ground or in the spectator’s direction. And squarely below the writhing, bloated digits I thought I saw an outline in the grass where a man had lain. But the sketch was hasty, and I could not be sure.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

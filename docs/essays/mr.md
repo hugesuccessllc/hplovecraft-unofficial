@@ -37,6 +37,6 @@ The ill effect of metrical laxity on the younger generation of poets is enormous
 
 When proper consideration shall be taken of the perfect naturalness of polished metre, a wholesome reaction against the present chaos must inevitably occur; so that the few remaining disciples of conservatism and good taste may justly entertain one last, lingering hope of hearing from modern lyres the stately heroics of Pope, the majestic blank verse of Thomson, the terse octosyllabics of Swift, the sonorous quatrains of Gray, and the lively anapaests of Sheridan and Moore.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

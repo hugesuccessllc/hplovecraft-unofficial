@@ -61,6 +61,6 @@ Now it is told in the mouldy Pnakotic Manuscripts that Sansu found naught but wo
 
 Barzai the Wise they never found, nor could the holy priest Atal ever be persuaded to pray for his soul’s repose. Moreover, to this day the people of Ulthar and Nir and Hatheg fear eclipses, and pray by night when pale vapours hide the mountain-top and the moon. And above the mists on Hatheg-Kla earth’s gods sometimes dance reminiscently; for they know they are safe, and love to come from unknown Kadath in ships of cloud and play in the olden way, as they did when earth was new and men not given to the climbing of inaccessible places.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

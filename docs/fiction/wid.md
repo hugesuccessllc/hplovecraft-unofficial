@@ -437,6 +437,6 @@ The three things were damnably clever constructions of their kind, and were furn
 
 For the things in the chair, perfect to the last, subtle detail of microscopic resemblance—or identity—were the face and hands of Henry Wentworth Akeley.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

@@ -67,6 +67,6 @@ So came he one night to the squalid cot of an antique shepherd, bent and dirty, 
 
 And in the twilight, as the stars came out one by one and the moon cast on the marsh a radiance like that which a child sees quivering on the floor as he is rocked to sleep at evening, there walked into the lethal quicksands a very old man in tattered purple, crowned with withered vine-leaves and gazing ahead as if upon the golden domes of a fair city where dreams are understood. That night something of youth and beauty died in the elder world.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

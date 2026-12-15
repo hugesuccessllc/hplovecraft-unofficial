@@ -129,6 +129,6 @@ Then he told the legend in his dry way, stripping it of vitality and convincingn
 
 I turned away with a shrug of my shoulders. It was all so quaint and silly and artificial in the full light of day. But sometimes when I am alone after dark in waste places, and hear the demon echoes of those screams and snarls, and that detestable crunching of bones, I shudder again at the memory of that eldritch night.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

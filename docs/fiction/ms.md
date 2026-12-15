@@ -137,6 +137,6 @@ Silently and nervously we stumbled to the front of the house, unlocked the door,
 
 “There is not much more to say. I am half-paralysed, and with Arthur murdered I have nothing to live for. I shall make things complete by drinking the rest of the poison after placing this book where it will be found. In a quarter of an hour I shall be a stone statue. My only wish is to be buried beside the statue that was Arthur—when it is found in that cave where the fiend left it. Poor trusting Rex ought to lie at our feet. I do not care what becomes of the stone devil tied in the chair.&nbsp;.&nbsp;.&nbsp;.”
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-21. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

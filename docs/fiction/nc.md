@@ -83,6 +83,6 @@ I have said that the fury of the rushing blast was infernal—cacodaemoniacal—
 
 And as the wind died away I was plunged into the ghoul-peopled blackness of earth’s bowels; for behind the last of the creatures the great brazen door clanged shut with a deafening peal of metallic music whose reverberations swelled out to the distant world to hail the rising sun as Memnon hails it from the banks of the Nile.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

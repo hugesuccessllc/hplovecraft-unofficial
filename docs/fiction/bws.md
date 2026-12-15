@@ -59,6 +59,6 @@ The climax? What plain tale of science can boast of such a rhetorical effect? I 
 
 “On February 22, 1901, a marvellous new star was discovered by Dr. Anderson, of Edinburgh, _not very far from Algol._ No star had been visible at that point before. Within twenty-four hours the stranger had become so bright that it outshone Capella. In a week or two it had visibly faded, and in the course of a few months it was hardly discernible with the naked eye.”
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-12. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

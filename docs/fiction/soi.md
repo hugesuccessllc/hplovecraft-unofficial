@@ -505,6 +505,6 @@ So far I have not shot myself as my uncle Douglas did. I bought an automatic and
 
 I shall plan my cousin’s escape from that Canton madhouse, and together we shall go to marvel-shadowed Innsmouth. We shall swim out to that brooding reef in the sea and dive down through black abysses to Cyclopean and many-columned Y’ha-nthlei, and in that lair of the Deep Ones we shall dwell amidst wonder and glory for ever.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-05. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

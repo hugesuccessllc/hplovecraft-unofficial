@@ -26,6 +26,6 @@ Most of Lovecraft’s manuscripts are housed at Brown University’s John Hay Li
 
 Thank you for any help you can provide!
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

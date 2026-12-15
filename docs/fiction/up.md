@@ -163,6 +163,6 @@ The Great Sphinx! God!—that _idle question_ I asked myself on that sun-blest m
 
 But I survived, and I know it was only a dream.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

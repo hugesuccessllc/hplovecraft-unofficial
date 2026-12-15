@@ -51,6 +51,6 @@ Beauty, sufficiency, ease, and good manners—what more can civilisation require
 
 And one idol lit up by that flash, seen fair and lovely on a dream-throne of silk and gold under a chryselephantine dome, is a shape of deathless grace not always given its due among groping mortals—the haughty, the unconquered, the mysterious, the luxurious, the Babylonian, the impersonal, the eternal companion of superiority and art—the type of perfect beauty and the brother of poetry—the bland, grave, competent, and patrician cat.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

@@ -501,6 +501,6 @@ The Daltons have led, on the whole, a very happy life; for their cloud of terror
 
 MacNeil, though, seemed to realise. He was a simple man, and he said a prayer as the last of Alfred Clarendon’s strange books crumbled to ashes. Nor would anyone who had peered understandingly within those books wish a word of that prayer unsaid.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

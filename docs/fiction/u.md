@@ -75,6 +75,6 @@ And I was too dazed to exult when he whispered back a thing I had half expected�
 
 _“No—it wasn’t that way at all._ It was everywhere—a gelatin—a slime—yet it had shapes, a thousand shapes of horror beyond all memory. There were eyes—and a blemish. It was the pit—the maelstrom—the ultimate abomination. Carter, _it was the unnamable!”_
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-15. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

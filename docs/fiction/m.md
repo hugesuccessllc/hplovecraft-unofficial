@@ -29,6 +29,6 @@ The Genie that haunts the moonbeams spake to the Daemon of the Valley, saying, â
 
 So the Genie flew back to the thin horned moon, and the Daemon looked intently at a little ape in a tree that grew in a crumbling courtyard.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-08. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

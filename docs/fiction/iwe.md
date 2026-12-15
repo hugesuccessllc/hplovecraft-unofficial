@@ -239,6 +239,6 @@ In the afternoon we studied the invisible building or trap with great care, expl
 
 In considering the plan of the labyrinth one is impressed not only with the irony of Dwight’s fate, but with that of Stanfield’s as well. When trying to reach the second body from the skeleton, we could find no access on the right, but Markheim found a doorway from the first inner space some fifteen feet past Dwight and four or five past Stanfield. Beyond this was a long hall which we did not explore till later, but on the right-hand side of that hall was another doorway leading directly to the body. Stanfield could have reached the outside entrance by walking 22 or 23 feet if he had found the opening which lay directly _behind_ him—an opening which he overlooked in his exhaustion and despair.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

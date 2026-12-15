@@ -92,6 +92,9 @@ DEFERRED_SECTIONS = %w[].freeze
 # text of their own to collect.
 TITLES_ONLY_SECTIONS = %w[amatjour science travel].freeze
 
+# Where readers are sent to suggest changes: the generator, since docs/ is rebuilt from it.
+GENERATOR_URL = "https://github.com/hugesuccessllc/hplovecraft-unofficial"
+
 # Shown on the index. The sources section is deferred, and the note says why.
 SOURCES_NOTE = "The sources section is deferred. It is mostly catalogue records of books and " \
                "editions, and it is not yet fully captured."
@@ -407,11 +410,12 @@ def write_work(work)
   lines << ""
   lines << work[:body]
   lines << ""
-  lines << "---"
-  lines << ""
   lines << "This text was captured from the Wayback Machine (Internet Archive), capture dated " \
            "#{capture_date(work[:stamp])}. The original site, hplovecraft.com, was collected and published " \
            "by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him."
+  lines << ""
+  # Improvements go to the generator, not to this file, which is rebuilt from it.
+  lines << "This site is open source. [Improve this page](#{GENERATOR_URL})."
   lines << ""
 
   File.write(File.join(dir, "#{work[:slug]}.md"), lines.join("\n"))

@@ -65,6 +65,6 @@ When Dr. Davis left Birch that night he had taken a lantern and gone to the old 
 
 “I’ll never get the picture out of my head as long as I live. You kicked hard, for Asaph’s coffin was on the floor. His head was broken in, and everything was tumbled about. I’ve seen sights before, but there was one thing too much here. An eye for an eye! Great heavens, Birch, but you got what you deserved. The skull turned my stomach, but the other was worse—_those ankles cut neatly off to fit Matt Fenner’s cast-aside coffin!”_
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

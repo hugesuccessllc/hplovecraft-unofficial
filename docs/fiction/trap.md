@@ -217,6 +217,6 @@ I had not merely _opened_ Holm’s trap; I had _destroyed_ it; and at the partic
 
 At this moment Loki’s Glass, just as it fell on my Bokhara rug from the now patched and harmless mirror, weighs down a sheaf of papers on my writing-table here in St. Thomas, venerable capital of the Danish West Indies—now the American Virgin Islands. Various collectors of old Sandwich glass have mistaken it for an odd bit of that early American product—but I privately realize that my paper-weight is an antique of far subtler and more paleogean craftsmanship. Still, I do not disillusion such enthusiasts.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

@@ -39,6 +39,6 @@ There was subsequently much talk among the burgesses of Ulthar. Zath, the corone
 
 And in the end the burgesses passed that remarkable law which is told of by traders in Hatheg and discussed by travellers in Nir; namely, that in Ulthar no man may kill a cat.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

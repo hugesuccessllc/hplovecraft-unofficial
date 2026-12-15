@@ -399,6 +399,6 @@ I do not know. If that abyss and what it held were real, there is no hope. Then,
 
 I have said that the awful truth behind my tortured years of dreaming hinges absolutely upon the actuality of what I thought I saw in those Cyclopean buried ruins. It has been hard for me literally to set down the crucial revelation, though no reader can have failed to guess it. Of course it lay in that book within the metal case—the case which I pried out of its forgotten lair amidst the undisturbed dust of a million centuries. No eye had seen, no hand had touched that book since the advent of man to this planet. And yet, when I flashed my torch upon it in that frightful megalithic abyss, I saw that the queerly pigmented letters on the brittle, aeon-browned cellulose pages were not indeed any nameless hieroglyphs of earth’s youth. They were, instead, the letters of our familiar alphabet, spelling out the words of the English language in my own handwriting.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

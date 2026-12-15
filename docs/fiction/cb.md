@@ -177,6 +177,6 @@ On earth the trapper gazed with unutterable horror into the blackened and hairy 
 
 Thus spoke the round red god of Yekub in a far-off segment of the space-time continuum to George Campbell as the latter, with all human desire purged away, sat on a throne and ruled an empire of worms more wisely kindly, and benevolently than any man of earth had ever ruled an empire of men.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

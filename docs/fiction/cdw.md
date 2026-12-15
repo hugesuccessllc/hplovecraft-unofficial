@@ -565,6 +565,6 @@ At the very first word from Willett’s mouth the previously commenced formula o
 
 But he did not faint, and that man of unholy centuries and forbidden secrets never troubled the world again. The madness out of time had subsided, and the case of Charles Dexter Ward was closed. Opening his eyes before staggering out of that room of horror, Dr. Willett saw that what he had kept in memory had not been kept amiss. There had, as he had predicted, been no need for acids. For like his accursed picture a year before, Joseph Curwen now lay scattered on the floor as a thin coating of fine bluish-grey dust.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

@@ -53,6 +53,6 @@ The boxed object was delivered at Jermyn House on the afternoon of August 3, 191
 
 The reason why Arthur Jermyn’s charred fragments were not collected and buried lies in what was found afterward, principally the thing in the box. The stuffed goddess was a nauseous sight, withered and eaten away, but it was clearly a mummified white ape of some unknown species, less hairy than any recorded variety, and infinitely nearer mankind—quite shockingly so. Detailed description would be rather unpleasant, but two salient particulars must be told, for they fit in revoltingly with certain notes of Sir Wade Jermyn’s African expeditions and with the Congolese legends of the white god and the ape-princess. The two particulars in question are these: the arms on the golden locket about the creature’s neck were the Jermyn arms, and the jocose suggestion of M. Verhaeren about a certain resemblance as connected with the shrivelled face applied with vivid, ghastly, and unnatural horror to none other than the sensitive Arthur Jermyn, great-great-great-grandson of Sir Wade Jermyn and an unknown wife. Members of the Royal Anthropological Institute burned the thing and threw the locket into a well, and some of them do not admit that Arthur Jermyn ever existed.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-22. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

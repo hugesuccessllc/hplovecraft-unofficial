@@ -401,6 +401,6 @@ Nor was it right that the neighbours should know that other horror which my stra
 
 It would be too hideous if they knew that the one-time heiress of Riverside—the accursed gorgon or lamia whose hateful crinkly coil of serpent-hair must even now be brooding and twining vampirically around an artist’s skeleton in a lime-packed grave beneath a charred foundation—was faintly, subtly, yet to the eyes of genius unmistakably the scion of Zimbabwe’s most primal grovellers. No wonder she owned a link with that old witch-woman Sophonisba—for, though in deceitfully slight proportion, Marceline was a negress.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-12. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

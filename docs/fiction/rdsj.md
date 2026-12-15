@@ -39,6 +39,6 @@ Mr. _Boswell,_ a little teazing Fellow whom I had known for some Time previously
 
 It wou’d afford me Gratification to tell more of my Experiences with Dr. _Johnson_ and his circle of Wits; but I am an old Man, and easily fatigued. I seem to ramble along without much Logick or Continuity when I endeavour to recall the Past; and fear I light upon but few Incidents which others have not before discuss’d. Shou’d my present Recollections meet with Favour, I might later set down some further Anecdotes of old Times of which I am the only Survivor. I recall many things of _Sam Johnson_ and his Club, having kept up my Membership in the Latter long after the Doctor’s Death, at which I sincerely mourn’d. I remember how _John Burgoyne,_ Esq., the General, whose Dramatick and Poetical Works were printed after his Death, was blackballed by three Votes; probably because of his unfortunate Defeat in the _American_ War, at _Saratoga._ Poor _John!_ His Son fared better, I think, and was made a Baronet. But I am very tired. I am old, very old, and it is Time for my Afternoon Nap.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

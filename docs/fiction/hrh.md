@@ -89,6 +89,6 @@ Malone does not shudder without cause—for only the other day an officer overhe
 
 “O friend and companion of night, thou who rejoicest in the baying of dogs and spilt blood, who wanderest in the midst of shades among the tombs, who longest for blood and bringest terror to mortals, Gorgo, Mormo, thousand-faced moon, look favourably on our sacrifices!”
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-15. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

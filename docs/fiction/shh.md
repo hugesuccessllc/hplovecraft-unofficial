@@ -63,6 +63,6 @@ They do not wish the souls of their young men to leave the pleasant hearths and 
 
 All these things, however, the Elder Ones only may decide; and meanwhile the morning mist still comes up by that lonely vertiginous peak with the steep ancient house, that grey low-eaved house where none is seen but where evening brings furtive lights while the north wind tells of strange revels. White and feathery it comes from the deep to its brothers the clouds, full of dreams of dank pastures and caves of leviathan. And when tales fly thick in the grottoes of tritons, and conches in seaweed cities blow wild tunes learned from the Elder Ones, then great eager vapours flock to heaven laden with lore; and Kingsport, nestling uneasy on its lesser cliffs below that awesome hanging sentinel of rock, sees oceanward only a mystic whiteness, as if the cliff’s rim were the rim of all earth, and the solemn bells of the buoys tolled free in the aether of faery.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

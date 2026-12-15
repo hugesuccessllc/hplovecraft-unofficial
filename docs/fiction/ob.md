@@ -77,6 +77,6 @@ But Alfred Trever did not speak the truth, as many guessed when he offered to ta
 
 For the gentle and noble features were those of his own mother.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

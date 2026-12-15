@@ -31,6 +31,6 @@ The English pastoral, based upon the best models of antiquity, depicts engaging 
 
 It is not impossible that the intellectual upheaval attendant upon the present conflict will bring about a general simplification and rectification of taste, and an appreciation of the value of pure imaginary beauty in a world so full of actual misery, which may combine to restore the despised pastoral to its proper station.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-08. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

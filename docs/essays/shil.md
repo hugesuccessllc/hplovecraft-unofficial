@@ -253,6 +253,6 @@ Other notable James tales are “The Stalls of Barchester Cathedral”, in which
 
 Startling mutations, however, are not to be looked for in either direction. In any case an approximate balance of tendencies will continue to exist; and while we may justly expect a further subtilisation of technique, we have no reason to think that the general position of the spectral in literature will be altered. It is a narrow though essential branch of human expression, and will chiefly appeal as always to a limited audience with keen special sensibilities. Whatever universal masterpiece of tomorrow may be wrought from phantasm or terror will owe its acceptance rather to a supreme workmanship than to a sympathetic theme. Yet who shall declare the dark theme a positive handicap? Radiant with beauty, the Cup of the Ptolemies was carven of onyx.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-05. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

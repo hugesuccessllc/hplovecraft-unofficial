@@ -35,6 +35,6 @@ As Soon as The Elder Lees were away the younger Lees went down cellar & began to
 
 The funeral of alice occupied so much time that John quite forgot about the box—but when they _did_ open it they found it to be a _solid gold_ chunk worth about $10,000 enough to pay for any thing but the death of his sister. End
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

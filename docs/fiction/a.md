@@ -49,6 +49,6 @@ When at last my senses returned, all was frightfully dark, and my mind rememberi
 
 Suddenly the wretch, animated with his last burst of strength, raised his hideous head from the damp and sunken pavement. Then, as I remained, paralysed with fear, he found his voice and in his dying breath screamed forth those words which have ever afterward haunted my days and my nights. “Fool,” he shrieked, “can you not guess my secret? Have you no brain whereby you may recognise the will which has through six long centuries fulfilled the dreadful curse upon your house? Have I not told you of the great elixir of eternal life? Know you not how the secret of Alchemy was solved? I tell you, it is I! I! _I! that have lived for six hundred years to maintain my revenge,_ FOR I AM CHARLES LE SORCIER!”
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

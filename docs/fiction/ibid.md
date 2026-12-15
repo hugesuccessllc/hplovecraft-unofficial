@@ -55,6 +55,6 @@ So for generations did the sainted skull of Caius Anicius Magnus Furius Camillus
 
 6 Not till the appearance of von Schweinkopf’s work in 1797 were St. Ibid and the rhetorician properly re-identified.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-08. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

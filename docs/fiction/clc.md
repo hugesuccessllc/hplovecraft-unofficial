@@ -43,6 +43,6 @@ Then from the direction of the enemy there came a terrifying sound, which I soon
 
 At the sound, [which was something like that of a rusty sewing-machine, only more horrible,] Hak Ni too raised his snout in defiance, radiating a masterful order to the captains of the fleet. Instantly the huge space-ships swung into battle formation, with only a hundred or two of them many light-years out of line.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

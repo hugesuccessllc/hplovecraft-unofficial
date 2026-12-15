@@ -295,6 +295,6 @@ De Marigny and Phillips scarcely know what to make of the business. After all, w
 
 In a vast room hung with strangely figured arras and filled with olibanum fumes, Etienne-Laurent de Marigny often sits listening with vague sensations to the abnormal rhythm of that hieroglyphed, coffin-shaped clock.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

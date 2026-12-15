@@ -49,6 +49,6 @@ Atmosphere, not action, is the great desideratum of weird fiction. Indeed, all t
 
 These are the rules or standards which I have followed—consciously or unconsciously—ever since I first attempted the serious writing of fantasy. That my results are successful may well be disputed—but I feel at least sure that, had I ignored the considerations mentioned in the last few paragraphs, they would have been much worse than they are.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

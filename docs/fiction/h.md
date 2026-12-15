@@ -61,6 +61,6 @@ For crouched within that centuried coffin, embraced by a close-packed nightmare 
 
 Madness rides the star-wind&nbsp;.&nbsp;.&nbsp;. claws and teeth sharpened on centuries of corpses&nbsp;.&nbsp;.&nbsp;. dripping death astride a Bacchanale of bats from night-black ruins of buried temples of Belial.&nbsp;.&nbsp;.&nbsp;. Now, as the baying of that dead, fleshless monstrosity grows louder and louder, and the stealthy whirring and flapping of those accursed web-wings circles closer and closer, I shall seek with my revolver the oblivion which is my only refuge from the unnamed and unnamable.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-15. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

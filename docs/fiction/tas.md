@@ -109,6 +109,6 @@ The stars whirred on; the whole careless plan would continue for infinities unkn
 
 But when the deadly sun’s first rays darted across the valley, a light found its way to the weary face of a broken figure that lay in the slime.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

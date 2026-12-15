@@ -91,6 +91,6 @@ There is talk of apportioning Randolph Carter’s estate among his heirs, but I 
 
 I shall ask him when I see him, for I expect to meet him shortly in a certain dream-city we both used to haunt. It is rumoured in Ulthar, beyond the river Skai, that a new king reigns on the opal throne in Ilek-Vad, that fabulous town of turrets atop the hollow cliffs of glass overlooking the twilight sea wherein the bearded and finny Gnorri build their singular labyrinths, and I believe I know how to interpret this rumour. Certainly, I look forward impatiently to the sight of that great silver key, for in its cryptical arabesques there may stand symbolised all the aims and mysteries of a blindly impersonal cosmos.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-06. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

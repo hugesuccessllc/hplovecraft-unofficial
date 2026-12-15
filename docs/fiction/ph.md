@@ -65,6 +65,6 @@ As the man mumbled on in his shocking ecstasy the expression on his hairy, spect
 
 The open book lay flat between us, with the picture staring repulsively upward. As the old man whispered the words _“more the same”_ a tiny spattering impact was heard, and something shewed on the yellowed paper of the upturned volume. I thought of the rain and of a leaky roof, but rain is not red. On the butcher’s shop of the Anzique cannibals a small red spattering glistened picturesquely, lending vividness to the horror of the engraving. The old man saw it, and stopped whispering even before my expression of horror made it necessary; saw it and glanced quickly toward the floor of the room he had left an hour before. I followed his glance, and beheld just above us on the loose plaster of the ancient ceiling a large irregular spot of wet crimson which seemed to spread even as I viewed it. I did not shriek or move, but merely shut my eyes. A moment later came the titanic thunderbolt of thunderbolts; blasting that accursed house of unutterable secrets and bringing the oblivion which alone saved my mind.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-19. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

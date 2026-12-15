@@ -47,6 +47,6 @@ Just what happened is unknown, for not only was my own mind unseated by the stra
 
 For they deny that I sold the last of my statuary, and point with ecstasy at the thing which the shining shaft of light left cold, petrified, and unvocal. It is all that remains of my friend; the friend who led me on to madness and wreckage; a godlike head of such marble as only old Hellas could yield, young with the youth that is outside time, and with beauteous bearded face, curved, smiling lips, Olympian brow, and dense locks waving and poppy-crowned. They say that that haunting memory-face is modelled from my own, as it was at twenty-five, but upon the marble base is carven a single name in the letters of Attica—_’ΥΠΝΟΣ._
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-10-02. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

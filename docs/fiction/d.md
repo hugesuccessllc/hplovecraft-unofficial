@@ -57,6 +57,6 @@ It is at night, especially when the moon is gibbous and waning, that I see the t
 
 The end is near. I hear a noise at the door, as of some immense slippery body lumbering against it. It shall not find me. God, _that hand!_ The window! The window!
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-23. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

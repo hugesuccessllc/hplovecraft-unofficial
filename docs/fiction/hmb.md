@@ -79,6 +79,6 @@ There now burst from the infuriate sky such a mad cataclysm of satanic sound tha
 
 There was no line of bobbing heads now. The waters were calm and deserted, and broken only by the fading ripples of what seemed to be a whirlpool far out in the path of the moonlight whence the strange cry had first come. But as I looked along that treacherous lane of silvery sheen, with fancy fevered and senses overwrought, there trickled upon my ears from some abysmal sunken waste the faint and sinister echoes of a laugh.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

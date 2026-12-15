@@ -55,6 +55,6 @@ I had now floated very near the Green Meadow, so that the voices were clear and 
 
 And then, as my island drifted closer and the sound of the distant waterfall grew louder, I saw clearly the _source_ of the chanting, and in one horrible instant remembered everything. Of such things I cannot, dare not tell, for therein was revealed the hideous solution of all which had puzzled me; and that solution would drive you mad, even as it almost drove me.&nbsp;.&nbsp;.&nbsp;. I knew now the change through which I had passed, and through which certain others who once were men had passed! and I knew the endless cycle of the future which none like me may escape.&nbsp;.&nbsp;.&nbsp;. I shall live forever, be conscious forever, though my soul cries out to the gods for the boon of death and oblivion.&nbsp;.&nbsp;.&nbsp;. All is before me: beyond the deafening torrent lies the land of Stethelos, where young men are infinitely old.&nbsp;.&nbsp;.&nbsp;. The Green Meadow&nbsp;.&nbsp;.&nbsp;. I will send a message across the horrible immeasurable abyss.&nbsp;.&nbsp;.&nbsp;. [_At this point the text becomes illegible._]
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

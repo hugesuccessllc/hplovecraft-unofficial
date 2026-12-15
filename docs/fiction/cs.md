@@ -149,6 +149,6 @@ What it is, only God knows. In terms of matter I suppose the thing Ammi describe
 
 I doubt very much if Ammi consciously lied to me, and I do not think his tale was all a freak of madness as the townfolk had forewarned. Something terrible came to the hills and valleys on that meteor, and something terrible—though I know not in what proportion—still remains. I shall be glad to see the water come. Meanwhile I hope nothing will happen to Ammi. He saw so much of the thing—and its influence was so insidious. Why has he never been able to move away? How clearly he recalled those dying words of Nahum’s—“can’t git away&nbsp;.&nbsp;.&nbsp;. draws ye&nbsp;.&nbsp;.&nbsp;. ye know summ’at’s comin’, but ’tain’t no use.&nbsp;.&nbsp;.&nbsp;.” Ammi is such a good old man—when the reservoir gang gets to work I must write the chief engineer to keep a sharp watch on him. I would hate to think of him as the grey, twisted, brittle monstrosity which persists more and more in troubling my sleep.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

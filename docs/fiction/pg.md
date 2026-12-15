@@ -67,6 +67,6 @@ Many years have passed since Marcia dreamt of the Gods and of their Parnassian c
 
 And as she speaks there comes again a vision of Parnassus and the far-off sound of a mighty voice saying, “By his word shall thy steps be guided to happiness, and in his dreams of beauty shall thy spirit find all that it craveth.”
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-08. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

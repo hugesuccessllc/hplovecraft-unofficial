@@ -71,6 +71,6 @@ Leaping, floating, flying down those endless stairs through the dark house; raci
 
 Despite my most careful searches and investigations, I have never since been able to find the Rue d’Auseil. But I am not wholly sorry; either for this or for the loss in undreamable abysses of the closely written sheets which alone could have explained the music of Erich Zann.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-07. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

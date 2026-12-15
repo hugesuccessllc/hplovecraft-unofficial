@@ -197,6 +197,6 @@ As to what really happened that night—as I’ve said, I simply don’t dare to
 
 When I tell my story most people call me a plain liar. Others lay it to abnormal psychology—and heaven knows I _was_ overwrought—while still others talk of “astral projection” of some sort. My zeal to catch Feldon certainly sent my thoughts ahead toward him, and with all his Indian magic he’d be about the first one to recognise and meet them. Was he in the railway carriage or was I in the cave on the corpse-shaped haunted mountain? What would have happened to me, had I not delayed him as I did? I’ll confess I don’t know, and I’m not sure that I want to know. I’ve never been in Mexico since—and as I said at the start, I don’t enjoy hearing about electric executions.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-25. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

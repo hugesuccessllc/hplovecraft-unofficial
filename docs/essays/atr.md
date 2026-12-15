@@ -29,6 +29,6 @@ Man’s respect for the imponderables varies according to his mental constitutio
 
 The specific application of the scientific truth regarding man’s native instincts will be found in the adoption of a post-bellum international programme. Obviously, we must take into account the primordial sub-structure and arrange for the upholding of culture by methods which will stand the acid test of stress and conflicting ambitions. In disillusioned diplomacy, ample armament, and universal training alone will be found the solution of the world’s difficulties. It will not be a perfect solution, because humanity is not perfect. It will not abolish war, because war is the expression of a natural human tendency. But it will at least produce an approximate stability of social and political conditions, and prevent the menace of the entire world by the greed of any one of its constituent parts.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

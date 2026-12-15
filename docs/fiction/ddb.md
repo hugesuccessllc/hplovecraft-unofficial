@@ -93,6 +93,6 @@ I see \*&nbsp;\*&nbsp;\* _spes mea Christus!_ \*&nbsp;\*&nbsp;\* it is the end \
 
 _Not for mortal mind is any resisting of force beyond human imagination. Not for immortal spirit is any conquering of that which hath probed the depths and made of immortality a transient moment. The end? Nay! It is but the blissful beginning.&nbsp;.&nbsp;.&nbsp;._
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-12. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

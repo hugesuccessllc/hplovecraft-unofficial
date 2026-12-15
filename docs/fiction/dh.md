@@ -295,6 +295,6 @@ Armitage chose his words very carefully.
 
 “But as to this thing we’ve just sent back—the Whateleys raised it for a terrible part in the doings that were to come. It grew fast and big from the same reason that Wilbur grew fast and big—but it beat him because it had a greater share of the _outsideness_ in it. You needn’t ask how Wilbur called it out of the air. He didn’t call it out. _It was his twin brother, but it looked more like the father than he did.”_
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-01. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

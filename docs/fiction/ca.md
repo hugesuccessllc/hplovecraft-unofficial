@@ -71,6 +71,6 @@ What was, or had been, on the couch I cannot and dare not say here. But this is 
 
 “The end,” ran that noisome scrawl, “is here. No more ice—the man looked and ran away. Warmer every minute, and the tissues can’t last. I fancy you know—what I said about the will and the nerves and the preserved body after the organs ceased to work. It was good theory, but couldn’t keep up indefinitely. There was a gradual deterioration I had not foreseen. Dr. Torres knew, but the shock killed him. He couldn’t stand what he had to do—he had to get me in a strange, dark place when he minded my letter and nursed me back. And the organs never would work again. It had to be done my way—artificial preservation—_for you see I died that time eighteen years ago.”_
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-03. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

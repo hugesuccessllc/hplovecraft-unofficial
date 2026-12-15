@@ -53,6 +53,6 @@ What remains to be told is very brief, and may be familiar to you from the newsp
 
 I wish I could believe that doctor. It would help my shaky nerves if I could dismiss what I now have to think of the air and the sky about and above me. I never feel alone or comfortable, and a hideous sense of pursuit sometimes comes chillingly on me when I am weary. What prevents me from believing the doctor is this one simple fact—that the police never found the bodies of those servants whom they say Crawford Tillinghast murdered.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-13. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

@@ -57,6 +57,6 @@ It is well, in the interests of breadth and discipline, for the beginner to exer
 
 We have so far surveyed only those simpler phases of writing which centre in prose fiction and descriptive essays. Hereafter we hope to touch upon didactic, argumentative, and persuasive writing; to investigate to some extent the sources of rhetorical strength and elegance; and to consider a few major aspects of versification.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

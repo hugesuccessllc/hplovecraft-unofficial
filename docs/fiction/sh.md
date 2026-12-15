@@ -145,6 +145,6 @@ The two remaining carboys I emptied down without particular result, and after a 
 
 The next spring no more pale grass and strange weeds came up in the shunned house’s terraced garden, and shortly afterward Carrington Harris rented the place. It is still spectral, but its strangeness fascinates me, and I shall find mixed with my relief a queer regret when it is torn down to make way for a tawdry shop or vulgar apartment building. The barren old trees in the yard have begun to bear small, sweet apples, and last year the birds nested in their gnarled boughs.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-10. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

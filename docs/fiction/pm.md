@@ -111,6 +111,6 @@ Don’t ask me to explain or even conjecture about what I burned. Don’t ask me
 
 Well—that paper wasn’t a photograph of any background, after all. What it shewed was simply the monstrous being he was painting on that awful canvas. It was the model he was using—and its background was merely the wall of the cellar studio in minute detail. But by God, Eliot, _it was a photograph from life._
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-11-08. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

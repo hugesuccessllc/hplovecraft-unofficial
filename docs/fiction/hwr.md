@@ -169,6 +169,6 @@ It was West who first noticed the falling plaster on that part of the wall where
 
 Servants found me unconscious in the morning. West was gone. The incinerator contained only unidentifiable ashes. Detectives have questioned me, but what can I say? The Sefton tragedy they will not connect with West; not that, nor the men with the box, whose existence they deny. I told them of the vault, and they pointed to the unbroken plaster wall and laughed. So I told them no more. They imply that I am a madman or a murderer—probably I am mad. But I might not be mad if those accursed tomb-legions had not been so silent.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-03. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

@@ -89,6 +89,6 @@ The man who found me said that I must have crawled a long way despite my broken 
 
 I never sought to return to those tenebrous labyrinths, nor would I direct any sane man thither if I could. Of who or what that ancient creature was, I have no idea; but I repeat that the city is dead and full of unsuspected horrors. Whither _he_ has gone, I do not know; but I have gone home to the pure New England lanes up which fragrant sea-winds sweep at evening.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-09. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

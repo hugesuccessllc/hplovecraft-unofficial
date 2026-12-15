@@ -119,6 +119,6 @@ Even yet I do not know why the ocean holds such a fascination for me. But then, 
 
 Vast and lonely is the ocean, and even as all things came from it, so shall they return thereto. In the shrouded depths of time none shall reign upon the earth, nor shall any motion be, save in the eternal waters. And these shall beat on dark shores in thunderous foam, though none shall remain in that dying world to watch the cold light of the enfeebled moon playing on the swirling tides and coarse-grained sand. On the deep’s margin shall rest only a stagnant foam, gathering about the shells and bones of perished shapes that dwelt within the waters. Silent, flabby things will toss and roll along empty shores, their sluggish life extinct. Then all shall be dark, for at last even the white moon on the distant waves shall wink out. Nothing shall be left, neither above nor below the sombre waters. And until that last millennium, as after it, the sea will thunder and toss throughout the dismal night.
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).

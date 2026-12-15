@@ -201,6 +201,6 @@ Her bewildered glance traveled around the room, at last resting on Bruce, and he
 
 Bruce silently led her into the workshop. She shivered as the coffin of glass came within her range of vision. Still silently, he crossed directly to the casket, and, taking up a handful of the soft, white ashes, let them sift slowly through his fingers!
 
----
-
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-07-31. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
+
+This site is open source. [Improve this page](https://github.com/hugesuccessllc/hplovecraft-unofficial).
