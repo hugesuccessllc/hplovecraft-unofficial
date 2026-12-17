@@ -19,7 +19,9 @@ capture_date: "2026-07-31"
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/th.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/th.aspx). This copy was captured from the Internet Archive.
 
-I. Southeast of Hampden, near the tortuous Salmon River gorge, is a range of steep, rocky hills which have defied all efforts of sturdy homesteaders. The canyons are too deep and the slopes too precipitous to encourage anything save seasonal livestock grazing. The last time I visited Hampden the region—known as Hell’s Acres—was part of the Blue Mountain Forest Reserve. There are no roads linking this inaccessible locality with the outside world, and the hillfolk will tell you that it is indeed a spot transplanted from his Satanic Majesty’s front yard. There is a local superstition that the area is haunted—but by what or by whom no one seems to know. Natives will not venture within its mysterious depths, for they believe the stories handed down to them by the Nez Perce Indians, who have shunned the region for untold generations, because, according to them, it is a playground of certain giant devils from the Outside. These suggestive tales made me very curious. 
+## I.
+
+Southeast of Hampden, near the tortuous Salmon River gorge, is a range of steep, rocky hills which have defied all efforts of sturdy homesteaders. The canyons are too deep and the slopes too precipitous to encourage anything save seasonal livestock grazing. The last time I visited Hampden the region—known as Hell’s Acres—was part of the Blue Mountain Forest Reserve. There are no roads linking this inaccessible locality with the outside world, and the hillfolk will tell you that it is indeed a spot transplanted from his Satanic Majesty’s front yard. There is a local superstition that the area is haunted—but by what or by whom no one seems to know. Natives will not venture within its mysterious depths, for they believe the stories handed down to them by the Nez Perce Indians, who have shunned the region for untold generations, because, according to them, it is a playground of certain giant devils from the Outside. These suggestive tales made me very curious. 
 
 My first excursion—and my last, thank God!—into those hills occurred while Constantine Theunis and I were living in Hampden the summer of 1938. He was writing a treatise on Egyptian mythology, and I found myself alone much of the time, despite the fact that we shared a modest cabin on Beacon Street, within sight of the infamous Pirate House, built by Exer Jones over sixty years ago. 
 
@@ -51,7 +53,11 @@ My soul shrank. I was terribly afraid. I screamed and screamed, and felt that I 
 
 At last my eyes flew open. I was not beneath the tree. I was sprawled on a rocky slope, my clothing torn and disordered. My hands were bleeding. I stood up, pain stabbing through me. I recognized the spot—the ridge where I had first seen the blasted area! I must have walked miles—unconscious! The tree was not in sight, and I was glad.&nbsp;.&nbsp;.&nbsp;. Even the knees of my trousers were torn, as if I had crawled part of the way.&nbsp;.&nbsp;.&nbsp;. 
 
-I glanced at the sun. Late afternoon! _Where_ had I been? I snatched out my watch. It had stopped at 10:34.&nbsp;.&nbsp;.&nbsp;. II. “So you have the snapshots?” Theunis drawled. I met his gray eyes across the breakfast table. Three days had slipped by since my return from Hell’s Acres. I had told him about the dream beneath the tree, and he had laughed. 
+I glanced at the sun. Late afternoon! _Where_ had I been? I snatched out my watch. It had stopped at 10:34.&nbsp;.&nbsp;.&nbsp;. 
+
+## II.
+
+“So you have the snapshots?” Theunis drawled. I met his gray eyes across the breakfast table. Three days had slipped by since my return from Hell’s Acres. I had told him about the dream beneath the tree, and he had laughed. 
 
 “Yes,” I replied. “They came last night. Haven’t had a chance to open them yet. Give ’em a good, careful study—if they aren’t all failures. Perhaps you’ll change your mind.” 
 
@@ -119,7 +125,11 @@ I glanced at my friend. He was poring over the ancient book, a strange expressio
 
 He nodded. 
 
-“Then we’ll both go home,” I said decisively. III. I need not chronicle the events of the fortnight that followed. With me they formed a constant and enervating struggle between a mad longing to return to the cryptic tree of dreams and freedom, and a frenzied dread of that selfsame thing and all connected with it. That I did not return is perhaps less a matter of my own will than a matter of pure chance. Meanwhile I knew that Theunis was desperately active in some investigation of the strangest nature—something which included a mysterious motor trip and a return under circumstances of the greatest secrecy. By hints over the telephone I was made to understand that he had somewhere borrowed the obscure and primal object mentioned in the ancient volume as “The Gem,” and that he was busy devising a means of applying it to the photographs I had left with him. He spoke fragmentarily of “refraction,” “polarization,” and “unknown angles of space and time,” and indicated that he was building a kind of box or camera obscura for the study of the curious snapshots with the gem’s aid. 
+“Then we’ll both go home,” I said decisively. 
+
+## III.
+
+I need not chronicle the events of the fortnight that followed. With me they formed a constant and enervating struggle between a mad longing to return to the cryptic tree of dreams and freedom, and a frenzied dread of that selfsame thing and all connected with it. That I did not return is perhaps less a matter of my own will than a matter of pure chance. Meanwhile I knew that Theunis was desperately active in some investigation of the strangest nature—something which included a mysterious motor trip and a return under circumstances of the greatest secrecy. By hints over the telephone I was made to understand that he had somewhere borrowed the obscure and primal object mentioned in the ancient volume as “The Gem,” and that he was busy devising a means of applying it to the photographs I had left with him. He spoke fragmentarily of “refraction,” “polarization,” and “unknown angles of space and time,” and indicated that he was building a kind of box or camera obscura for the study of the curious snapshots with the gem’s aid. 
 
 It was on the sixteenth day that I received the startling message from the hospital in Croydon. Theunis was there, and wanted to see me at once. He had suffered some odd sort of seizure; being found prone and unconscious by friends who found their way into his house after hearing certain cries of mortal agony and fear. Though still weak and helpless, he had now regained his senses and seemed frantic to tell me something and have me perform certain important duties. This much the hospital informed me over the wire; and within half an hour I was at my friend’s bedside, marveling at the inroads which worry and tension had made on his features in so brief a time. His first act was to move away the nurses in order to speak in utter confidence. 
 

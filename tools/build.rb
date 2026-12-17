@@ -109,7 +109,14 @@ SOURCES_NOTE = "The sources section is deferred. It is mostly catalogue records 
 
 SPACER = "PixelClear" # spacer GIF used for paragraph indents in prose pages
 # Tags that survive into the Markdown. Anything else is unwrapped to its contents.
-KEEP_TAGS = %w[b i em strong br img].freeze
+KEEP_TAGS = %w[b i em strong br img h2 h3].freeze
+
+# The originals set chapter and part headings in <center> tags, along with epigraphs,
+# headlines and the like. These patterns pick out only the headings:
+# "IV.", "IV. The Scream of the Dead", "Chapter 2.", "Chapter II The Title".
+CHAPTER_HEADING = /\A(?:Chapter (?:[IVX]+|\d+)\b.*|[IVX]+\.(?: .+)?|Conclusion)\z/
+# "3." numbers a section within a part, as in The Case of Charles Dexter Ward.
+SECTION_HEADING = /\A\d+\.\z/
 
 def load_captures
   captures = {}
@@ -171,6 +178,33 @@ rescue URI::Error
   nil
 end
 
+# Turn centred chapter headings into real headings, so they don't run into the prose.
+def mark_headings!(node)
+  node.css("center").each do |center|
+    # A <br> separates the parts of a heading: "I.<br><i>The Horror in Clay.</i>"
+    parts = center.inner_html.split(/<br\b[^>]*>/)
+                  .map { |html| Nokogiri::HTML.fragment(html) }
+                  .reject { |part| part.text.strip.empty? }
+    next if parts.empty?
+
+    # A part heading may share its tag with the first section number.
+    section = parts.pop if parts.size > 1 && parts.last.text.strip.match?(SECTION_HEADING)
+    title = parts.map { |part| part.text.strip }.join(" ")
+
+    level = if title.match?(SECTION_HEADING) || title == "Conclusion" then "h3"
+            elsif title.match?(CHAPTER_HEADING) then "h2"
+            end
+    next unless level
+
+    headings = [[level, parts]]
+    headings << ["h3", [section]] if section
+    headings.each do |tag, content|
+      center.add_previous_sibling("<#{tag}>#{content.map { |part| part.to_html.strip }.join(" ")}</#{tag}>")
+    end
+    center.remove
+  end
+end
+
 # Clean the content node in place so reverse_markdown sees only prose or
 # verse markup. mode is :prose or :verse.
 def prepare!(node, page_url, mode, warnings, keep_links: false)
@@ -199,6 +233,8 @@ def prepare!(node, page_url, mode, warnings, keep_links: false)
     end
   end
 
+  mark_headings!(node) if mode == :prose
+
   # Prose: <br> is just a soft line end in these pages; paragraphs come from spacers.
   node.css("br").each { |br| br.replace(Nokogiri::XML::Text.new(" ", node.document)) } if mode == :prose
 
@@ -216,6 +252,7 @@ def tidy(markdown, mode)
   text = text.gsub(/^[ \t]+$/, "")          # blank lines that held only spaces
   text = text.gsub(/(?<=\S) {2,}(?=\S)/, " ") # collapse runs of spaces inside lines
   text = text.gsub(/^[ \t]+/, "") # source indentation carries no meaning here
+  text = text.gsub(/\n*^(\#{2,3} .*)\n*/) { "\n\n#{Regexp.last_match(1).rstrip}\n\n" }
   text.gsub(/\n{3,}/, "\n\n").strip
 end
 
