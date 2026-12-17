@@ -37,11 +37,9 @@ SNAPSHOT = "20261206083101"
 # Light/dark toggle, placed at the top of every generated page. The script is
 # docs/assets/js/theme.js and the styles are in docs/assets/css/archive.css.
 # Both are loaded from the page, so the theme's own stylesheet is left alone.
-# Favicon: an inline SVG holding the octopus emoji (U+1F419), so no image file is needed.
-FAVICON_LINK = %q(<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%99%3C/text%3E%3C/svg%3E">)
+# The favicon is linked from docs/_includes/head-custom.html, which the theme puts in <head>.
 
 THEME_SNIPPET = [
-  FAVICON_LINK,
   %q(<link rel="stylesheet" href="{{ '/assets/css/archive.css' | relative_url }}">),
   %q(<script src="{{ '/assets/js/theme.js' | relative_url }}"></script>),
   %q(<button type="button" class="theme-toggle" data-theme-toggle>Switch to dark mode</button>)
