@@ -3,3 +3,7 @@ archive/raw/
 
 # Session handoff notes. Temporary, not part of the site.
 RESUME.md
+
+# Local Jekyll preview output
+_site/
+.jekyll-cache/
