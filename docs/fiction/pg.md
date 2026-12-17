@@ -21,13 +21,46 @@ capture_date: "2026-08-08"
 
 A damp, gloomy evening in April it was, just after the close of the Great War, when Marcia found herself alone with strange thoughts and wishes; unheard-of yearnings which floated out of the spacious twentieth-century drawing-room, up the misty deeps of the air, and eastward to far olive-groves in Arcady which she had seen only in her dreams. She had entered the room in abstraction, turned off the glaring chandeliers, and now reclined on a soft divan by a solitary lamp which shed over the reading table a green glow as soothing and delicious as moonlight through the foliage about an antique shrine. Attired simply, in a low-cut evening dress of black, she appeared outwardly a typical product of modern civilisation; but tonight she felt the immeasurable gulf that separated her soul from all her prosaic surroundings. Was it because of the strange home in which she lived; that abode of coldness where relations were always strained and the inmates scarcely more than strangers? Was it that, or was it some greater and less explicable misplacement in Time and Space, whereby she had been born too late, too early, or too far away from the haunts of her spirit ever to harmonise with the unbeautiful things of contemporary reality? To dispel the mood which was engulfing her more deeply each moment, she took a magazine from the table and searched for some healing bit of poetry. Poetry had always relieved her troubled mind better than anything else, though many things in the poetry she had seen detracted from the influence. Over parts of even the sublimest verses hung a chill vapour of sterile ugliness and restraint, like dust on a window-pane through which one views a magnificent sunset. 
 
-Listlessly turning the magazine’s pages, as if searching for an elusive treasure, she suddenly came upon something which dispelled her languor. An observer could have read her thoughts and told that she had discovered some image or dream which brought her nearer to her unattained goal than any image or dream she had seen before. It was only a bit of _vers libre,_ that pitiful compromise of the poet who overleaps prose yet falls short of the divine melody of numbers; but it had in it all the unstudied music of a bard who lives and feels, and who gropes ecstatically for unveiled beauty. Devoid of regularity, it yet had the wild harmony of winged, spontaneous words; a harmony missing from the formal, convention-bound verse she had known. As she read on, her surroundings gradually faded, and soon there lay about her only the mists of dream; the purple, star-strown mists beyond Time, where only gods and dreamers walk. “Moon over Japan, White butterfly moon! Where the heavy-lidded Buddhas dream To the sound of the cuckoo’s call.&nbsp;.&nbsp;.&nbsp;. The white wings of moon-butterflies Flicker down the streets of the city, Blushing into silence the useless wicks of round lanterns in the hands of girls. Moon over the tropics, A white-curved bud Opening its petals slowly in the warmth of heaven.&nbsp;.&nbsp;.&nbsp;. The air is full of odours And languorous warm sounds.&nbsp;.&nbsp;.&nbsp;. A flute drones its insect music to the night Below the curving moon-petal of the heavens. Moon over China, Weary moon on the river of the sky, The stir of light in the willows is like the flashing of a thousand silver minnows Through dark shoals; The tiles on graves and rotting temples flash like ripples, The sky is flecked with clouds like the scales of a dragon.” Amid the mists of dream the reader cried to the rhythmical stars, of her delight at the coming of a new age of song, a rebirth of Pan. Half closing her eyes, she repeated words whose melody lay hid like crystals at the bottom of a stream before the dawn; hidden but to gleam effulgently at the birth of day. “Moon over Japan, White butterfly moon! Moon over the tropics, A white-curved bud Opening its petals slowly in the warmth of heaven. The air is full of odours And languorous warm sounds&nbsp;.&nbsp;.&nbsp;. languorous warm sounds. Moon over China, Weary moon on the river of the sky&nbsp;.&nbsp;.&nbsp;. weary moon!” \*
+Listlessly turning the magazine’s pages, as if searching for an elusive treasure, she suddenly came upon something which dispelled her languor. An observer could have read her thoughts and told that she had discovered some image or dream which brought her nearer to her unattained goal than any image or dream she had seen before. It was only a bit of _vers libre,_ that pitiful compromise of the poet who overleaps prose yet falls short of the divine melody of numbers; but it had in it all the unstudied music of a bard who lives and feels, and who gropes ecstatically for unveiled beauty. Devoid of regularity, it yet had the wild harmony of winged, spontaneous words; a harmony missing from the formal, convention-bound verse she had known. As she read on, her surroundings gradually faded, and soon there lay about her only the mists of dream; the purple, star-strown mists beyond Time, where only gods and dreamers walk. 
 
-\*
+> “Moon over Japan,   
+> White butterfly moon!  
+> Where the heavy-lidded Buddhas dream  
+> To the sound of the cuckoo’s call.&nbsp;.&nbsp;.&nbsp;.  
+> The white wings of moon-butterflies  
+> Flicker down the streets of the city,  
+> Blushing into silence the useless wicks of round lanterns in the hands of girls.
+>
+> Moon over the tropics,  
+> A white-curved bud  
+> Opening its petals slowly in the warmth of heaven.&nbsp;.&nbsp;.&nbsp;.  
+> The air is full of odours  
+> And languorous warm sounds.&nbsp;.&nbsp;.&nbsp;.   
+> A flute drones its insect music to the night  
+> Below the curving moon-petal of the heavens.
+>
+> Moon over China,  
+> Weary moon on the river of the sky,  
+> The stir of light in the willows is like the flashing of a thousand silver minnows  
+> Through dark shoals;  
+> The tiles on graves and rotting temples flash like ripples,  
+> The sky is flecked with clouds like the scales of a dragon.”
 
-\*
+Amid the mists of dream the reader cried to the rhythmical stars, of her delight at the coming of a new age of song, a rebirth of Pan. Half closing her eyes, she repeated words whose melody lay hid like crystals at the bottom of a stream before the dawn; hidden but to gleam effulgently at the birth of day. 
 
-\* 
+> “Moon over Japan,  
+> White butterfly moon!
+>
+> Moon over the tropics,  
+> A white-curved bud  
+> Opening its petals slowly in the warmth of heaven.  
+> The air is full of odours  
+> And languorous warm sounds&nbsp;.&nbsp;.&nbsp;. languorous warm sounds.
+>
+> Moon over China,  
+> Weary moon on the river of the sky&nbsp;.&nbsp;.&nbsp;. weary moon!”
+
+* * *
 
 Out of the mists gleamed godlike the form of a youth in winged helmet and sandals, caduceus-bearing, and of a beauty like to nothing on earth. Before the face of the sleeper he thrice waved the rod which Apollo had given him in trade for the nine-corded shell of melody, and upon her brow he placed a wreath of myrtle and roses. Then, adoring, Hermes spoke: 
 
@@ -39,29 +72,49 @@ Then in his arms Hermes bore the dreaming maiden through the skies. Gentle breez
 
 Then arose Homeros, the ancient among bards, who took his lyre and chaunted his hymn to Aphrodite. No word of Greek did Marcia know, yet did the message not fall vainly upon her ears; for in the cryptic rhythm was that which spake to all mortals and Gods, and needed no interpreter. 
 
-So too the songs of Dante and Goethe, whose unknown words clave the ether with melodies easy to read and to adore. But at last remembered accents resounded before the listener. It was the Swan of Avon, once a God among men, and still a God among Gods: “Write, write, that from the bloody course of war, My dearest master, your dear son, may hie; Bless him at home in peace, whilst I from far, His name with zealous fervour sanctify.” Accents still more familiar arose as Milton, blind no more, declaimed immortal harmony: “Or let thy lamp at midnight hour Be seen in some high lonely tower, Where I might oft outwatch the Bear With thrice-great Hermes, or unsphere The spirit of Plato, to unfold What worlds or what vast regions hold Th’ immortal mind, that hath forsook Her mansion in this fleshly nook. \*
+So too the songs of Dante and Goethe, whose unknown words clave the ether with melodies easy to read and to adore. But at last remembered accents resounded before the listener. It was the Swan of Avon, once a God among men, and still a God among Gods: 
 
-\*
+> “Write, write, that from the bloody course of war,  
+> My dearest master, your dear son, may hie;  
+> Bless him at home in peace, whilst I from far,  
+> His name with zealous fervour sanctify.”
 
-\*
+Accents still more familiar arose as Milton, blind no more, declaimed immortal harmony: 
 
-\* Sometime let gorgeous Tragedy In sceptred pall come sweeping by, Presenting Thebes, or Pelops’ line, Or the tale of Troy divine.” Last of all came the young voice of Keats, closest of all the messengers to the beauteous faun-folk: “Heard melodies are sweet, but those unheard Are sweeter; therefore, ye soft pipes, play on.&nbsp;.&nbsp;.&nbsp;. \*
+> “Or let thy lamp at midnight hour  
+> Be seen in some high lonely tower,  
+> Where I might oft outwatch the Bear  
+> With thrice-great Hermes, or unsphere  
+> The spirit of Plato, to unfold  
+> What worlds or what vast regions hold  
+> Th’ immortal mind, that hath forsook  
+> Her mansion in this fleshly nook.
+>
+> * * *
+>
+> Sometime let gorgeous Tragedy  
+> In sceptred pall come sweeping by,  
+> Presenting Thebes, or Pelops’ line,  
+> Or the tale of Troy divine.”
 
-\*
+Last of all came the young voice of Keats, closest of all the messengers to the beauteous faun-folk: 
 
-\*
-
-\* When old age shall this generation waste, Thou shalt remain, in midst of other woe Than ours, a friend to man, to whom thou say’st, ‘Beauty is truth—truth beauty’—that is all Ye know on earth, and all ye need to know.” 
+> “Heard melodies are sweet, but those unheard  
+> Are sweeter; therefore, ye soft pipes, play on.&nbsp;.&nbsp;.&nbsp;.
+>
+> * * *
+>
+> When old age shall this generation waste,  
+> Thou shalt remain, in midst of other woe  
+> Than ours, a friend to man, to whom thou say’st,  
+> ‘Beauty is truth—truth beauty’—that is all  
+> Ye know on earth, and all ye need to know.”
 
 As the singer ceased, there came a sound in the wind blowing from far Egypt, where at night Aurora mourns by the Nile for her slain son Memnon. To the feet of the Thunderer flew the rosy-fingered Goddess, and kneeling, cried, “Master, it is time I unlocked the gates of the East.” And Phoebus, handing his lyre to Calliope, his bride among the Muses, prepared to depart for the jewelled and column-raised Palace of the Sun, where fretted the steeds already harnessed to the golden car of day. So Zeus descended from his carven throne and placed his hand upon the head of Marcia, saying: 
 
-“Daughter, the dawn is nigh, and it is well that thou shouldst return before the awaking of mortals to thy home. Weep not at the bleakness of thy life, for the shadow of false faiths will soon be gone, and the Gods shall once more walk among men. Search thou unceasingly for our messenger, for in him wilt thou find peace and comfort. By his word shall thy steps be guided to happiness, and in his dreams of beauty shall thy spirit find all that it craveth.” As Zeus ceased, the young Hermes gently seized the maiden and bore her up toward the fading stars; up, and westward over unseen seas. \*
+“Daughter, the dawn is nigh, and it is well that thou shouldst return before the awaking of mortals to thy home. Weep not at the bleakness of thy life, for the shadow of false faiths will soon be gone, and the Gods shall once more walk among men. Search thou unceasingly for our messenger, for in him wilt thou find peace and comfort. By his word shall thy steps be guided to happiness, and in his dreams of beauty shall thy spirit find all that it craveth.” As Zeus ceased, the young Hermes gently seized the maiden and bore her up toward the fading stars; up, and westward over unseen seas. 
 
-\*
-
-\*
-
-\* 
+* * *
 
 Many years have passed since Marcia dreamt of the Gods and of their Parnassian conclave. Tonight she sits in the same spacious drawing-room, but she is not alone. Gone is the old spirit of unrest, for beside her is one whose name is luminous with celebrity; the young poet of poets at whose feet sits all the world. He is reading from a manuscript words which none has ever heard before, but which when heard will bring to men the dreams and fancies they lost so many centuries ago, when Pan lay down to doze in Arcady, and the greater Gods withdrew to sleep in lotos-gardens beyond the lands of the Hesperides. In the subtle cadences and hidden melodies of the bard the spirit of the maiden has found rest at last, for there echo the divinest notes of Thracian Orpheus; notes that moved the very rocks and trees by Hebrus’ banks. The singer ceases, and with eagerness asks a verdict, yet what can Marcia say but that the strain is “fit for the Gods”? 
 

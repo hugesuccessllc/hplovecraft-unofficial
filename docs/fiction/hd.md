@@ -19,11 +19,16 @@ capture_date: "2026-12-10"
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/hd.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/hd.aspx). This copy was captured from the Internet Archive.
 
-(Dedicated to Robert Bloch) I have seen the dark universe yawning 
+(Dedicated to Robert Bloch)
 
-Where the black planets roll without aim— Where they roll in their horror unheeded, 
+> I have seen the dark universe yawning  
+>  Where the black planets roll without aim—  
+> Where they roll in their horror unheeded,  
+>  Without knowledge or lustre or name.
+>
+> _—Nemesis._
 
-Without knowledge or lustre or name. _—Nemesis._ Cautious investigators will hesitate to challenge the common belief that Robert Blake was killed by lightning, or by some profound nervous shock derived from an electrical discharge. It is true that the window he faced was unbroken, but Nature has shewn herself capable of many freakish performances. The expression on his face may easily have arisen from some obscure muscular source unrelated to anything he saw, while the entries in his diary are clearly the result of a fantastic imagination aroused by certain local superstitions and by certain old matters he had uncovered. As for the anomalous conditions at the deserted church on Federal Hill—the shrewd analyst is not slow in attributing them to some charlatanry, conscious or unconscious, with at least some of which Blake was secretly connected. 
+Cautious investigators will hesitate to challenge the common belief that Robert Blake was killed by lightning, or by some profound nervous shock derived from an electrical discharge. It is true that the window he faced was unbroken, but Nature has shewn herself capable of many freakish performances. The expression on his face may easily have arisen from some obscure muscular source unrelated to anything he saw, while the entries in his diary are clearly the result of a fantastic imagination aroused by certain local superstitions and by certain old matters he had uncovered. As for the anomalous conditions at the deserted church on Federal Hill—the shrewd analyst is not slow in attributing them to some charlatanry, conscious or unconscious, with at least some of which Blake was secretly connected. 
 
 For after all, the victim was a writer and painter wholly devoted to the field of myth, dream, terror, and superstition, and avid in his quest for scenes and effects of a bizarre, spectral sort. His earlier stay in the city—a visit to a strange old man as deeply given to occult and forbidden lore as he—had ended amidst death and flame, and it must have been some morbid instinct which drew him back from his home in Milwaukee. He may have known of the old stories despite his statements to the contrary in the diary, and his death may have nipped in the bud some stupendous hoax destined to have a literary reflection. 
 
@@ -87,39 +92,28 @@ As Blake grew accustomed to the feeble light he noticed odd bas-reliefs on the s
 
 When he did look away, it was to notice a somewhat singular mound of dust in the far corner near the ladder to the steeple. Just why it took his attention he could not tell, but something in its contours carried a message to his unconscious mind. Ploughing toward it, and brushing aside the hanging cobwebs as he went, he began to discern something grim about it. Hand and handkerchief soon revealed the truth, and Blake gasped with a baffling mixture of emotions. It was a human skeleton, and it must have been there for a very long time. The clothing was in shreds, but some buttons and fragments of cloth bespoke a man’s grey suit. There were other bits of evidence—shoes, metal clasps, huge buttons for round cuffs, a stickpin of bygone pattern, a reporter’s badge with the name of the old _Providence Telegram,_ and a crumbling leather pocketbook. Blake examined the latter with care, finding within it several bills of antiquated issue, a celluloid advertising calendar for 1893, some cards with the name “Edwin M. Lillibridge”, and a paper covered with pencilled memoranda. 
 
-This paper held much of a puzzling nature, and Blake read it carefully at the dim westward window. Its disjointed text included such phrases as the following: “Prof. Enoch Bowen home from Egypt May 1844—buys old Free-Will Church in July—his archaeological work & studies in occult well known.” 
+This paper held much of a puzzling nature, and Blake read it carefully at the dim westward window. Its disjointed text included such phrases as the following: 
 
-“Dr. Drowne of 4th Baptist warns against Starry Wisdom in sermon Dec. 29, 1844.” 
-
-“Congregation 97 by end of ’45.” 
-
-“1846—3 disappearances—first mention of Shining Trapezohedron.” 
-
-“7 disappearances 1848—stories of blood sacrifice begin.” 
-
-“Investigation 1853 comes to nothing—stories of sounds.” 
-
-“Fr. O’Malley tells of devil-worship with box found in great Egyptian ruins—says they call up something that can’t exist in light. Flees a little light, and banished by strong light. Then has to be summoned again. Probably got this from deathbed confession of Francis X. Feeney, who had joined Starry Wisdom in ’49. These people say the Shining Trapezohedron shews them heaven & other worlds, & that the Haunter of the Dark tells them secrets in some way.” 
-
-“Story of Orrin B. Eddy 1857. They call it up by gazing at the crystal, & have a secret language of their own.” 
-
-“200 or more in cong. 1863, exclusive of men at front.” 
-
-“Irish boys mob church in 1869 after Patrick Regan’s disappearance.” 
-
-“Veiled article in J. March 14, ’72, but people don’t talk about it.” 
-
-“6 disappearances 1876—secret committee calls on Mayor Doyle.” 
-
-“Action promised Feb. 1877—church closes in April.” 
-
-“Gang—Federal Hill Boys—threaten Dr. —— and vestrymen in May.” 
-
-“181 persons leave city before end of ’77—mention no names.” 
-
-“Ghost stories begin around 1880—try to ascertain truth of report that no human being has entered church since 1877.” 
-
-“Ask Lanigan for photograph of place taken 1851.”&nbsp;.&nbsp;.&nbsp;. 
+> “Prof. Enoch Bowen home from Egypt May 1844—buys old Free-Will Church in July—his archaeological work & studies in occult well known.”  
+>  “Dr. Drowne of 4th Baptist warns against Starry Wisdom in sermon Dec. 29, 1844.”  
+>  “Congregation 97 by end of ’45.”  
+>  “1846—3 disappearances—first mention of Shining Trapezohedron.”  
+>  “7 disappearances 1848—stories of blood sacrifice begin.”  
+>  “Investigation 1853 comes to nothing—stories of sounds.”
+>
+> “Fr. O’Malley tells of devil-worship with box found in great Egyptian ruins—says they call up something that can’t exist in light. Flees a little light, and banished by strong light. Then has to be summoned again. Probably got this from deathbed confession of Francis X. Feeney, who had joined Starry Wisdom in ’49. These people say the Shining Trapezohedron shews them heaven & other worlds, & that the Haunter of the Dark tells them secrets in some way.”
+>
+> “Story of Orrin B. Eddy 1857. They call it up by gazing at the crystal, & have a secret language of their own.”  
+>  “200 or more in cong. 1863, exclusive of men at front.”  
+>  “Irish boys mob church in 1869 after Patrick Regan’s disappearance.”  
+>  “Veiled article in J. March 14, ’72, but people don’t talk about it.”  
+>  “6 disappearances 1876—secret committee calls on Mayor Doyle.”  
+>  “Action promised Feb. 1877—church closes in April.”  
+>  “Gang—Federal Hill Boys—threaten Dr. —— and vestrymen in May.”  
+>  “181 persons leave city before end of ’77—mention no names.”
+>
+> “Ghost stories begin around 1880—try to ascertain truth of report that no human being has entered church since 1877.”  
+>  “Ask Lanigan for photograph of place taken 1851.”&nbsp;.&nbsp;.&nbsp;.
 
 Restoring the paper to the pocketbook and placing the latter in his coat, Blake turned to look down at the skeleton in the dust. The implications of the notes were clear, and there could be no doubt but that this man had come to the deserted edifice forty-two years before in quest of a newspaper sensation which no one else had been bold enough to attempt. Perhaps no one else had known of his plan—who could tell? But he had never returned to his paper. Had some bravely suppressed fear risen to overcome him and bring on sudden heart-failure? Blake stooped over the gleaming bones and noted their peculiar state. Some of them were badly scattered, and a few seemed oddly _dissolved_ at the ends. Others were strangely yellowed, with vague suggestions of charring. This charring extended to some of the fragments of clothing. The skull was in a very peculiar state—stained yellow, and with a charred aperture in the top as if some powerful acid had eaten through the solid bone. What had happened to the skeleton during its four decades of silent entombment here Blake could not imagine. 
 
@@ -187,25 +181,25 @@ The rigid body sat bolt upright at the desk by the window, and when the intruder
 
 The entries after the failure of the lights were highly disjointed, and legible only in part. From them certain investigators have drawn conclusions differing greatly from the materialistic official verdict, but such speculations have little chance for belief among the conservative. The case of these imaginative theorists has not been helped by the action of superstitious Dr. Dexter, who threw the curious box and angled stone—an object certainly self-luminous as seen in the black windowless steeple where it was found—into the deepest channel of Narragansett Bay. Excessive imagination and neurotic unbalance on Blake’s part, aggravated by knowledge of the evil bygone cult whose startling traces he had uncovered, form the dominant interpretation given those final frenzied jottings. These are the entries—or all that can be made of them. 
 
-“Lights still out—must be five minutes now. Everything depends on lightning. Yaddith grant it will keep up!&nbsp;.&nbsp;.&nbsp;. Some influence seems beating through it.&nbsp;.&nbsp;.&nbsp;. Rain and thunder and wind deafen.&nbsp;.&nbsp;.&nbsp;. The thing is taking hold of my mind.&nbsp;.&nbsp;.&nbsp;. 
-
-“Trouble with memory. I see things I never knew before. Other worlds and other galaxies&nbsp;.&nbsp;.&nbsp;. Dark&nbsp;.&nbsp;.&nbsp;. The lightning seems dark and the darkness seems light.&nbsp;.&nbsp;.&nbsp;. 
-
-“It cannot be the real hill and church that I see in the pitch-darkness. Must be retinal impression left by flashes. Heaven grant the Italians are out with their candles if the lightning stops! 
-
-“What am I afraid of? Is it not an avatar of Nyarlathotep, who in antique and shadowy Khem even took the form of man? I remember Yuggoth, and more distant Shaggai, and the ultimate void of the black planets.&nbsp;.&nbsp;.&nbsp;. 
-
-“The long, winging flight through the void&nbsp;.&nbsp;.&nbsp;. cannot cross the universe of light&nbsp;.&nbsp;.&nbsp;. re-created by the thoughts caught in the Shining Trapezohedron&nbsp;.&nbsp;.&nbsp;. send it through the horrible abysses of radiance.&nbsp;.&nbsp;.&nbsp;. 
-
-“My name is Blake—Robert Harrison Blake of 620 East Knapp Street, Milwaukee, Wisconsin.&nbsp;.&nbsp;.&nbsp;. I am on this planet.&nbsp;.&nbsp;.&nbsp;. 
-
-“Azathoth have mercy!—the lightning no longer flashes—horrible—I can see everything with a monstrous sense that is not sight—light is dark and dark is light&nbsp;.&nbsp;.&nbsp;. those people on the hill&nbsp;.&nbsp;.&nbsp;. guard&nbsp;.&nbsp;.&nbsp;. candles and charms&nbsp;.&nbsp;.&nbsp;. their priests.&nbsp;.&nbsp;.&nbsp;. 
-
-“Sense of distance gone—far is near and near is far. No light—no glass—see that steeple—that tower—window—can hear—Roderick Usher—am mad or going mad—the thing is stirring and fumbling in the tower—I am it and it is I—I want to get out&nbsp;.&nbsp;.&nbsp;. must get out and unify the forces.&nbsp;.&nbsp;.&nbsp;. It knows where I am.&nbsp;.&nbsp;.&nbsp;. 
-
-“I am Robert Blake, but I see the tower in the dark. There is a monstrous odour&nbsp;.&nbsp;.&nbsp;. senses transfigured&nbsp;.&nbsp;.&nbsp;. boarding at that tower window cracking and giving way.&nbsp;.&nbsp;.&nbsp;. Iä&nbsp;.&nbsp;.&nbsp;. ngai&nbsp;.&nbsp;.&nbsp;. ygg.&nbsp;.&nbsp;.&nbsp;. 
-
-“I see it—coming here—hell-wind—titan blur—black wings—Yog-Sothoth save me—the three-lobed burning eye.&nbsp;.&nbsp;.&nbsp;.”
+> “Lights still out—must be five minutes now. Everything depends on lightning. Yaddith grant it will keep up!&nbsp;.&nbsp;.&nbsp;. Some influence seems beating through it.&nbsp;.&nbsp;.&nbsp;. Rain and thunder and wind deafen.&nbsp;.&nbsp;.&nbsp;. The thing is taking hold of my mind.&nbsp;.&nbsp;.&nbsp;.
+>
+> “Trouble with memory. I see things I never knew before. Other worlds and other galaxies&nbsp;.&nbsp;.&nbsp;. Dark&nbsp;.&nbsp;.&nbsp;. The lightning seems dark and the darkness seems light.&nbsp;.&nbsp;.&nbsp;.
+>
+> “It cannot be the real hill and church that I see in the pitch-darkness. Must be retinal impression left by flashes. Heaven grant the Italians are out with their candles if the lightning stops!
+>
+> “What am I afraid of? Is it not an avatar of Nyarlathotep, who in antique and shadowy Khem even took the form of man? I remember Yuggoth, and more distant Shaggai, and the ultimate void of the black planets.&nbsp;.&nbsp;.&nbsp;.
+>
+> “The long, winging flight through the void&nbsp;.&nbsp;.&nbsp;. cannot cross the universe of light&nbsp;.&nbsp;.&nbsp;. re-created by the thoughts caught in the Shining Trapezohedron&nbsp;.&nbsp;.&nbsp;. send it through the horrible abysses of radiance.&nbsp;.&nbsp;.&nbsp;.
+>
+> “My name is Blake—Robert Harrison Blake of 620 East Knapp Street, Milwaukee, Wisconsin.&nbsp;.&nbsp;.&nbsp;. I am on this planet.&nbsp;.&nbsp;.&nbsp;.
+>
+> “Azathoth have mercy!—the lightning no longer flashes—horrible—I can see everything with a monstrous sense that is not sight—light is dark and dark is light&nbsp;.&nbsp;.&nbsp;. those people on the hill&nbsp;.&nbsp;.&nbsp;. guard&nbsp;.&nbsp;.&nbsp;. candles and charms&nbsp;.&nbsp;.&nbsp;. their priests.&nbsp;.&nbsp;.&nbsp;.
+>
+> “Sense of distance gone—far is near and near is far. No light—no glass—see that steeple—that tower—window—can hear—Roderick Usher—am mad or going mad—the thing is stirring and fumbling in the tower—I am it and it is I—I want to get out&nbsp;.&nbsp;.&nbsp;. must get out and unify the forces.&nbsp;.&nbsp;.&nbsp;. It knows where I am.&nbsp;.&nbsp;.&nbsp;.
+>
+> “I am Robert Blake, but I see the tower in the dark. There is a monstrous odour&nbsp;.&nbsp;.&nbsp;. senses transfigured&nbsp;.&nbsp;.&nbsp;. boarding at that tower window cracking and giving way.&nbsp;.&nbsp;.&nbsp;. Iä&nbsp;.&nbsp;.&nbsp;. ngai&nbsp;.&nbsp;.&nbsp;. ygg.&nbsp;.&nbsp;.&nbsp;.
+>
+> “I see it—coming here—hell-wind—titan blur—black wings—Yog-Sothoth save me—the three-lobed burning eye.&nbsp;.&nbsp;.&nbsp;.”
 
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-12-10. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
 

@@ -19,7 +19,9 @@ capture_date: "2026-07-31"
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/wd.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/wd.aspx). This copy was captured from the Internet Archive.
 
-I. The Orange Hotel stands in High Street near the railway station in Bloemfontein, South Africa. On Sunday, January 24, 1932, four men sat shivering from terror in a room on its third floor. One was George C. Titteridge, proprietor of the hotel; another was police constable Ian De Witt of the Central Station; a third was Johannes Bogaert, the local coroner; the fourth, and apparently the least disorganised of the group, was Dr. Cornelius Van Keulen, the coroner’s physician. 
+## I.
+
+The Orange Hotel stands in High Street near the railway station in Bloemfontein, South Africa. On Sunday, January 24, 1932, four men sat shivering from terror in a room on its third floor. One was George C. Titteridge, proprietor of the hotel; another was police constable Ian De Witt of the Central Station; a third was Johannes Bogaert, the local coroner; the fourth, and apparently the least disorganised of the group, was Dr. Cornelius Van Keulen, the coroner’s physician. 
 
 On the floor, uncomfortably evident amidst the stifling summer heat, was the body of a dead man—but this was not what the four were afraid of. Their glances wandered from the table, on which lay a curious assortment of things, to the ceiling overhead, across whose smooth whiteness a series of huge, faltering alphabetical characters had somehow been scrawled in ink; and every now and then Dr. Van Keulen would glance half-furtively at a worn leather blank-book which he held in his left hand. The horror of the four seemed about equally divided among the blank-book, the scrawled words on the ceiling, and a dead fly of peculiar aspect which floated in a bottle of ammonia on the table. Also on the table were an open inkwell, a pen and writing-pad, a physician’s medical case, a bottle of hydrochloric acid, and a tumbler about a quarter full of black oxide of manganese. 
 
@@ -27,7 +29,11 @@ The worn leather book was the journal of the dead man on the floor, and had at o
 
 The blank-book was not a large one, and the entries were in a fine handwriting, which, however, grew careless and nervous-looking toward the last. It consisted of a series of jottings at first rather irregularly spaced, but finally becoming daily. To call it a diary would not be quite correct, for it chronicled only one set of its writer’s activities. Dr. Van Keulen recognised the name of the dead man the moment he opened the cover, for it was that of an eminent member of his own profession who had been largely connected with African matters. In another moment he was horrified to find this name linked with a dastardly crime, officially unsolved, which had filled the newspapers some four months before. And the farther he read, the deeper grew his horror, awe, and sense of loathing and panic. 
 
-Here, in essence, is the text which the doctor read aloud in that sinister and increasingly noisome room while the three men around him breathed hard, fidgeted in their chairs, and darted frightened glances at the ceiling, the table, the thing on the floor, and one another: JOURNAL OF THOMAS SLAUENWITE, M.D. Touching punishment of Henry Sargent Moore, Ph.D., of Brooklyn, New York, Professor of Invertebrate Biology in Columbia University, New York, N.Y. Prepared to be read after my death, for the satisfaction of making public the accomplishment of my revenge, which may otherwise never be imputed to me even if it succeeds. 
+Here, in essence, is the text which the doctor read aloud in that sinister and increasingly noisome room while the three men around him breathed hard, fidgeted in their chairs, and darted frightened glances at the ceiling, the table, the thing on the floor, and one another: 
+
+JOURNAL OF THOMAS SLAUENWITE, M.D.
+
+Touching punishment of Henry Sargent Moore, Ph.D., of Brooklyn, New York, Professor of Invertebrate Biology in Columbia University, New York, N.Y. Prepared to be read after my death, for the satisfaction of making public the accomplishment of my revenge, which may otherwise never be imputed to me even if it succeeds. 
 
 January 5, 1929—I have now fully resolved to kill Dr. Henry Moore, and a recent incident has shewn me how I shall do it. From now on, I shall follow a consistent line of action; hence the beginning of this journal. 
 
@@ -141,7 +147,11 @@ Still, I am taking no chances. On Thursday I shall start for Mombasa, and when t
 
 Let this be the end of my journal. If in the end I am not suspected, it will serve its original purpose after my death and reveal what would otherwise not be known. If, on the other hand, these suspicions do materialise and persist, it will confirm and clarify the vague charges, and fill in many important and puzzling gaps. Of course, if danger comes my way I shall have to destroy it. 
 
-Well, Moore is dead—as he amply deserves to be. Now Dr. Thomas Slauenwite is dead, too. And when the body formerly belonging to Thomas Slauenwite is dead, the public may have this record. II. Jan. 15, 1932—A new year—and a reluctant reopening of this journal. This time I am writing solely to relieve my mind, for it would be absurd to fancy that the case is not definitely closed. I am settled in the Vaal Hotel, Johannesburg, under my new name, and no one has so far challenged my identity. Have had some inconclusive business talks to keep up my part as a mine broker, and believe I may actually work myself into that business. Later I shall go to Toronto and plant a few evidences for my fictitious past. 
+Well, Moore is dead—as he amply deserves to be. Now Dr. Thomas Slauenwite is dead, too. And when the body formerly belonging to Thomas Slauenwite is dead, the public may have this record. 
+
+## II.
+
+Jan. 15, 1932—A new year—and a reluctant reopening of this journal. This time I am writing solely to relieve my mind, for it would be absurd to fancy that the case is not definitely closed. I am settled in the Vaal Hotel, Johannesburg, under my new name, and no one has so far challenged my identity. Have had some inconclusive business talks to keep up my part as a mine broker, and believe I may actually work myself into that business. Later I shall go to Toronto and plant a few evidences for my fictitious past. 
 
 But what is bothering me is an insect that invaded my room around noon today. Of course I have had all sorts of nightmares about blue flies of late, but those were only to be expected in view of my prevailing nervous strain. This thing, however, was a waking actuality, and I am utterly at a loss to account for it. It buzzed around my bookshelf for fully a quarter of an hour, and eluded every attempt to catch or kill it. The queerest thing was its colour and aspect—for it had blue wings and was in every way a duplicate of my hybrid envoys of death. How it could possibly be one of these, in fact, I certainly don’t know. I disposed of all the hybrids—stained and unstained—that I didn’t send to Moore, and can’t recall any instance of escape. 
 
@@ -203,7 +213,9 @@ Is this to be my last entry in this journal? It would be useless to try to deny 
 
 _Slightly later._ 
 
-The fly has paused on the clock-dial near the 45-minute mark. It is now 11:30. I am saturating the handkerchief over my face with ammonia, and keeping the bottle handy for further applications. This will be the final entry before I mix the acid and manganese and liberate the chlorine. I ought not to be losing time, but it steadies me to get things down on paper. But for this record, I’d have lost all my reason long ago. The fly seems to be getting restless, and the minute-hand is approaching it. Now for the chlorine.&nbsp;.&nbsp;.&nbsp;. [_End of the journal_] 
+The fly has paused on the clock-dial near the 45-minute mark. It is now 11:30. I am saturating the handkerchief over my face with ammonia, and keeping the bottle handy for further applications. This will be the final entry before I mix the acid and manganese and liberate the chlorine. I ought not to be losing time, but it steadies me to get things down on paper. But for this record, I’d have lost all my reason long ago. The fly seems to be getting restless, and the minute-hand is approaching it. Now for the chlorine.&nbsp;.&nbsp;.&nbsp;. 
+
+[_End of the journal_]
 
 On Sunday, Jan. 24, 1932, after repeated knocking had failed to gain any response from the eccentric man in Room 303 of the Orange Hotel, a black attendant entered with a pass key and at once fled shrieking downstairs to tell the clerk what he had found. The clerk, after notifying the police, summoned the manager; and the latter accompanied Constable De Witt, Coroner Bogaert, and Dr. Van Keulen to the fatal room. 
 
@@ -219,7 +231,7 @@ But these were no ordinary ink-tracks. Even a first glance revealed something ha
 
 For beyond a doubt these inky smudges formed definite letters of the alphabet—letters coherently arranged in English words. The doctor was the first to make them out clearly, and the others listened breathlessly as he recited the insane-sounding message so incredibly scrawled in a place no human hand could reach: 
 
-“SEE MY JOURNAL—_IT_ GOT ME FIRST—I DIED—THEN I SAW I WAS IN _IT_—THE BLACKS ARE RIGHT—STRANGE POWERS IN NATURE—NOW I WILL DROWN WHAT IS LEFT—” 
+> “SEE MY JOURNAL—_IT_ GOT ME FIRST—I DIED—THEN I SAW I WAS IN _IT_—THE BLACKS ARE RIGHT—STRANGE POWERS IN NATURE—NOW I WILL DROWN WHAT IS LEFT—”
 
 Presently, amidst the puzzled hush that followed, Dr. Van Keulen commenced reading aloud from the worn leather journal.
 

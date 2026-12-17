@@ -49,7 +49,9 @@ What the manuscript did to Dr. Morehouse we all know. It would never have been r
 
 The manuscript, as here appended, was copied through the courtesy of Floyd Morehouse, Esq., son of the physician. A few omissions, indicated by asterisks, have been made in the interest of the public peace of mind; still others have been occasioned by the indefiniteness of the text, where the stricken author’s lightning-like touch-typing seems shaken into incoherence or ambiguity. In three places, where lacunae are fairly well elucidated by the context, the task of recension has been attempted. Of the _change in style_ near the end it were best to say nothing. Surely it is plausible enough to attribute the phenomenon, as regards both content and physical aspect of typing, to the racked and tottering mind of a victim whose former handicaps had paled to nothing before that which he now faced. Bolder minds are at liberty to supply their own deductions. 
 
-Here, then, is the document, written in an accursed house by a brain closed to the world’s sights and sounds—a brain left alone and unwarned to the mercies and mockeries of powers that no seeing, hearing man has ever stayed to face. Contradictory as it is to all that we know of the universe through physics, chemistry, and biology, the logical mind will classify it as a singular product of dementia—a dementia communicated in some sympathetic way to the man who burst out of that house in time. And thus, indeed, may it very well be regarded so long as Dr. Arlo Morehouse maintains his silence. THE MANUSCRIPT 
+Here, then, is the document, written in an accursed house by a brain closed to the world’s sights and sounds—a brain left alone and unwarned to the mercies and mockeries of powers that no seeing, hearing man has ever stayed to face. Contradictory as it is to all that we know of the universe through physics, chemistry, and biology, the logical mind will classify it as a singular product of dementia—a dementia communicated in some sympathetic way to the man who burst out of that house in time. And thus, indeed, may it very well be regarded so long as Dr. Arlo Morehouse maintains his silence. 
+
+THE MANUSCRIPT
 
 Vague misgivings of the last quarter hour are now becoming definite fears. To begin with, I am thoroughly convinced that something must have happened to Dobbs. For the first time since we have been together he has failed to answer my summons. When he did not respond to my repeated ringing I decided that the bell must be out of order, but I have pounded on the table with vigor enough to rouse a charge of Charon. At first I thought he might have slipped out of the house for a breath of fresh air, for it has been hot and sultry all the forenoon, but it is not like Dobbs to stay away so long without first making sure that I would want nothing. It is, however, the unusual occurrence of the last few minutes which confirms my suspicion that Dobbs’s absence is a matter beyond his control. It is this same happening which prompts me to put my impressions and conjectures on paper in the hope that the mere act of recording them may relieve a certain sinister suggestion of impending tragedy. Try as I will, I cannot free my mind from the legends connected with this old house—mere superstitious fol-de-rol for dwarfed brains to revel in, and on which I would not even waste a thought if Dobbs were here. 
 
@@ -89,7 +91,9 @@ Unseen fingers grip me&nbsp;.&nbsp;.&nbsp;. ghost fingers that lack the physical
 
 It is dark \*&nbsp;\*&nbsp;\* not the darkness that is part of years of blindness \*&nbsp;\*&nbsp;\* the impenetrable darkness of sin-steeped night \*&nbsp;\*&nbsp;\* the pitch-black darkness of Purgatory \*&nbsp;\*&nbsp;\* 
 
-I see \*&nbsp;\*&nbsp;\* _spes mea Christus!_ \*&nbsp;\*&nbsp;\* it is the end \*&nbsp;\*&nbsp;\* \*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\*&nbsp;\* 
+I see \*&nbsp;\*&nbsp;\* _spes mea Christus!_ \*&nbsp;\*&nbsp;\* it is the end \*&nbsp;\*&nbsp;\* 
+
+* * *
 
 _Not for mortal mind is any resisting of force beyond human imagination. Not for immortal spirit is any conquering of that which hath probed the depths and made of immortality a transient moment. The end? Nay! It is but the blissful beginning.&nbsp;.&nbsp;.&nbsp;._
 

@@ -19,7 +19,7 @@ capture_date: "2026-07-31"
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cb.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/cb.aspx). This copy was captured from the Internet Archive.
 
-[C.L. Moore] 
+[C.L. Moore]
 
 George Campbell opened sleep-fogged eyes upon darkness and lay gazing out of the tent flap upon the pale August night for some minutes before he roused enough even to wonder what had wakened him. There was in the keen, clear air of these Canadian woods a soporific as potent as any drug. Campbell lay quiet for a moment, sinking slowly back into the delicious borderlands of sleep, conscious of an exquisite weariness, an unaccustomed sense of muscles well used, and relaxed now into perfect ease. These were vacation’s most delightful moments, after all—rest, after toil, in the clear, sweet forest night. 
 
@@ -41,7 +41,9 @@ Then he caught himself up sharply and felt his ears going hot at the luridness o
 
 But sleep did not come easily. For one thing, it seemed to him as he flashed off the light, that the little cube had shone for a moment as if with sustained light before it faded into the surrounding dark. Or perhaps he was wrong. Perhaps it had been only his dazzled eyes that seemed to see the light forsake it reluctantly, glowing in the enigmatic deeps of the thing with queer persistence. 
 
-He lay there unquietly for a long while, turning the unanswered questions over and over in his mind. There was something about this crystal cube out of the unmeasured past, perhaps from the dawn of all history, that constituted a challenge that would not let him sleep. [A. Merritt] 
+He lay there unquietly for a long while, turning the unanswered questions over and over in his mind. There was something about this crystal cube out of the unmeasured past, perhaps from the dawn of all history, that constituted a challenge that would not let him sleep. 
+
+[A. Merritt]
 
 He lay there, it seemed to him, for hours. It had been the lingering light, the luminescence that seemed so reluctant to die, which held his mind. It was as though something in the heart of the cube had awakened, stirred drowsily, become suddenly alert&nbsp;.&nbsp;.&nbsp;. and intent upon him. 
 
@@ -67,7 +69,9 @@ He heard the murmuring music, the plucked harp strings. Louder grew the sound an
 
 He felt swift panic, tried to withdraw sight and will, dropped the flash. The cube had no need now of the ray&nbsp;.&nbsp;.&nbsp;. and he could not withdraw&nbsp;.&nbsp;.&nbsp;. could not withdraw? Why, he himself was being sucked into that disc which was now a globe within which unnameable shapes danced to a music that bathed the globe with steady radiance. 
 
-There was no tent. There was only a vast curtain of sparkling mist behind which shone the globe.&nbsp;.&nbsp;.&nbsp;. He felt himself drawn through that mist, sucked through it as if by a mighty wind, straight for the globe. [H. P. Lovecraft] 
+There was no tent. There was only a vast curtain of sparkling mist behind which shone the globe.&nbsp;.&nbsp;.&nbsp;. He felt himself drawn through that mist, sucked through it as if by a mighty wind, straight for the globe. 
+
+[H. P. Lovecraft]
 
 As the mist-blurred light of the sapphire suns grew more and more intense, the outlines of the globe ahead wavered and dissolved to a churning chaos. Its pallor and its motion and its music all blended themselves with the engulfing mist—bleaching it to a pale steel-colour and setting it undulantly in motion. And the sapphire suns, too, melted imperceptibly into the greying infinity of shapeless pulsation. 
 
@@ -119,7 +123,9 @@ He seemed to be in a room of considerable extent—of medium height, but with a 
 
 The actual nightmare element, though, was something more than this. It began with the living thing which presently entered through one of the slits, advancing deliberately toward him and bearing a metal box of bizarre proportions and glassy, mirror-like surfaces. For this thing was nothing human—nothing of earth—nothing even of man’s myths and dreams. It was a gigantic, pale-grey worm or centipede, as large around as a man and twice as long, with a disc-like, apparently eyeless, cilia-fringed head bearing a purple central orifice. It glided on its rear pairs of legs, with its fore part raised vertically—the legs, or at least two pairs of them, serving as arms. Along its spinal ridge was a curious purple comb, and a fan-shaped tail of some grey membrane ended its grotesque bulk. There was a ring of flexible red spikes around its neck, and from the twistings of these came clicking, twanging sounds in measured, deliberate rhythms. 
 
-Here, indeed, was outré nightmare at its height—capricious fantasy at its apex. But even this vision of delirium was not what caused George Campbell to lapse a third time into unconsciousness. It took one more thing—one final, unbearable touch—to do that. As the nameless worm advanced with its glistening box, the reclining man caught in the mirror-like surface a glimpse of what should have been his own body. Yet—horribly verifying his disordered and unfamiliar sensations—it was not his own body at all that he saw reflected in the burnished metal. It was, instead, the loathsome, pale-grey bulk of one of the great centipedes. [Robert E. Howard] 
+Here, indeed, was outré nightmare at its height—capricious fantasy at its apex. But even this vision of delirium was not what caused George Campbell to lapse a third time into unconsciousness. It took one more thing—one final, unbearable touch—to do that. As the nameless worm advanced with its glistening box, the reclining man caught in the mirror-like surface a glimpse of what should have been his own body. Yet—horribly verifying his disordered and unfamiliar sensations—it was not his own body at all that he saw reflected in the burnished metal. It was, instead, the loathsome, pale-grey bulk of one of the great centipedes. 
+
+[Robert E. Howard]
 
 From that final lap of senselessness, he emerged with a full understanding of his situation. His mind was imprisoned in the body of a frightful native of an alien planet, while, somewhere on the other side of the universe, his own body was housing the monster’s personality. 
 
@@ -147,7 +153,9 @@ Down a winding corridor he raced, up a twisted stair, through a carved door, and
 
 This, the deep-grooved memories of Tothe told Campbell, was the god of Yekub, though why the people of Yekub feared and worshipped it had been forgotten a million years. A worm-priest stood between him and the altar which no hand of flesh had ever touched. That it could be touched was a blasphemy that had never occurred to a man of Yekub. The worm-priest stood in frozen horror until Campbell’s shard ripped the life out of him. 
 
-On his centipede-legs Campbell clambered the tiered altar, heedless of its sudden quiverings, heedless of the change that was taking place in the floating sphere, heedless of the smoke that now billowed out in blue clouds. He was drunk with the feel of power. He feared the superstitions of Yekub no more than he feared those of earth. With that globe in his hands he would be king of Yekub. The worm men would dare deny him nothing, when he held their god as hostage. He reached a hand for the ball—no longer ivory-hued, but red as blood.&nbsp;.&nbsp;.&nbsp;. [Frank Belknap Long] 
+On his centipede-legs Campbell clambered the tiered altar, heedless of its sudden quiverings, heedless of the change that was taking place in the floating sphere, heedless of the smoke that now billowed out in blue clouds. He was drunk with the feel of power. He feared the superstitions of Yekub no more than he feared those of earth. With that globe in his hands he would be king of Yekub. The worm men would dare deny him nothing, when he held their god as hostage. He reached a hand for the ball—no longer ivory-hued, but red as blood.&nbsp;.&nbsp;.&nbsp;. 
+
+[Frank Belknap Long]
 
 Out of the tent into the pale August night walked the body of George Campbell. It moved with a slow, wavering gait between the bodies of enormous trees, over a forest path strewed with sweet scented pine needles. The air was crisp and cold. The sky was an inverted bowl of frosted silver flecked with stardust, and far to the north the Aurora Borealis splashed streamers of fire. 
 

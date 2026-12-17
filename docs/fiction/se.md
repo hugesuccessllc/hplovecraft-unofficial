@@ -19,7 +19,9 @@ capture_date: "2026-08-17"
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/se.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/se.aspx). This copy was captured from the Internet Archive.
 
-Chapter I. _A Simple Rustic Maid_ Ermengarde Stubbs was the beauteous blonde daughter of Hiram Stubbs, a poor but honest farmer-bootlegger of Hogton, Vt. Her name was originally Ethyl Ermengarde, but her father persuaded her to drop the praenomen after the passage of the 18th Amendment, averring that it made him thirsty by reminding him of ethyl alcohol, C2H5OH. His own products contained mostly methyl or wood alcohol, CH3OH. Ermengarde confessed to sixteen summers, and branded as mendacious all reports to the effect that she was thirty. She had large black eyes, a prominent Roman nose, light hair which was never dark at the roots except when the local drug store was short on supplies, and a beautiful but inexpensive complexion. She was about 5ft 5.33...in tall, weighed 115.47 lbs. on her father’s corn scales—also off them—and was adjudged most lovely by all the village swains who admired her father’s farm and liked his liquid crops. 
+## Chapter I. _A Simple Rustic Maid_
+
+Ermengarde Stubbs was the beauteous blonde daughter of Hiram Stubbs, a poor but honest farmer-bootlegger of Hogton, Vt. Her name was originally Ethyl Ermengarde, but her father persuaded her to drop the praenomen after the passage of the 18th Amendment, averring that it made him thirsty by reminding him of ethyl alcohol, C2H5OH. His own products contained mostly methyl or wood alcohol, CH3OH. Ermengarde confessed to sixteen summers, and branded as mendacious all reports to the effect that she was thirty. She had large black eyes, a prominent Roman nose, light hair which was never dark at the roots except when the local drug store was short on supplies, and a beautiful but inexpensive complexion. She was about 5ft 5.33...in tall, weighed 115.47 lbs. on her father’s corn scales—also off them—and was adjudged most lovely by all the village swains who admired her father’s farm and liked his liquid crops. 
 
 Ermengarde’s hand was sought in matrimony by two ardent lovers. ’Squire Hardman, who had a mortgage on the old home, was very rich and elderly. He was dark and cruelly handsome, and always rode horseback and carried a riding-crop. Long had he sought the radiant Ermengarde, and now his ardour was fanned to fever heat by a secret known to him alone—for upon the humble acres of Farmer Stubbs he had discovered a vein of rich GOLD!! “Aha!” said he, “I will win the maiden ere her parent knows of his unsuspected wealth, and join to my fortune a greater fortune still!” And so he began to call twice a week instead of once as before. 
 
@@ -39,7 +41,13 @@ But alas for the sinister designs of a villain—’Squire Hardman was not the o
 
 “My own!” 
 
-“My Gawd!” [Curtain] Chapter II. _And the Villain Still Pursued Her_ But these tender passages, sacred though their fervour, did not pass unobserved by profane eyes; for crouched in the bushes and gritting his teeth was the dastardly ’Squire Hardman! When the lovers had finally strolled away he leapt out into the lane, viciously twirling his moustache and riding-crop, and kicking an unquestionably innocent cat who was also out strolling. 
+“My Gawd!” 
+
+[Curtain]
+
+## Chapter II. _And the Villain Still Pursued Her_
+
+But these tender passages, sacred though their fervour, did not pass unobserved by profane eyes; for crouched in the bushes and gritting his teeth was the dastardly ’Squire Hardman! When the lovers had finally strolled away he leapt out into the lane, viciously twirling his moustache and riding-crop, and kicking an unquestionably innocent cat who was also out strolling. 
 
 “Curses!” he cried—Hardman, not the cat—“I am foiled in my plot to get the farm and the girl! But Jack Manly shall never succeed! I am a man of power—and we shall see!” 
 
@@ -67,7 +75,13 @@ Scarce had he departed, when there entered by the back door the radiant lovers, 
 
 “Oh!” 
 
-“Ah!” [Curtain] Chapter III. _A Dastardly Act_ But the resourceful ’Squire Hardman was not so easily to be foiled. Close by the village lay a disreputable settlement of unkempt shacks, populated by a shiftless scum who lived by thieving and other odd jobs. Here the devilish villain secured two accomplices—ill-favoured fellows who were very clearly no gentlemen. And in the night the evil three broke into the Stubbs cottage and abducted the fair Ermengarde, taking her to a wretched hovel in the settlement and placing her under the charge of Mother Maria, a hideous old hag. Farmer Stubbs was quite distracted, and would have advertised in the papers if the cost had been less than a cent a word for each insertion. Ermengarde was firm, and never wavered in her refusal to wed the villain. 
+“Ah!” 
+
+[Curtain]
+
+## Chapter III. _A Dastardly Act_
+
+But the resourceful ’Squire Hardman was not so easily to be foiled. Close by the village lay a disreputable settlement of unkempt shacks, populated by a shiftless scum who lived by thieving and other odd jobs. Here the devilish villain secured two accomplices—ill-favoured fellows who were very clearly no gentlemen. And in the night the evil three broke into the Stubbs cottage and abducted the fair Ermengarde, taking her to a wretched hovel in the settlement and placing her under the charge of Mother Maria, a hideous old hag. Farmer Stubbs was quite distracted, and would have advertised in the papers if the cost had been less than a cent a word for each insertion. Ermengarde was firm, and never wavered in her refusal to wed the villain. 
 
 “Aha, my proud beauty,” quoth he, “I have ye in me power, and sooner or later I will break that will of thine! Meanwhile think of your poor old father and mother as turned out of hearth and home and wandering helpless through the meadows!” 
 
@@ -75,19 +89,35 @@ Scarce had he departed, when there entered by the back door the radiant lovers, 
 
 “Neverr&nbsp;.&nbsp;.&nbsp;. ha ha ha ha!” leered the brute. 
 
-And so the cruel days sped on, while all in ignorance young Jack Manly was seeking fame and fortune in the great city. Chapter IV. _Subtle Villainy_ One day as ’Squire Hardman sat in the front parlour of his expensive and palatial home, indulging in his favourite pastime of gnashing his teeth and swishing his riding-crop, a great thought came to him; and he cursed aloud at the statue of Satan on the onyx mantelpiece. 
+And so the cruel days sped on, while all in ignorance young Jack Manly was seeking fame and fortune in the great city. 
+
+## Chapter IV. _Subtle Villainy_
+
+One day as ’Squire Hardman sat in the front parlour of his expensive and palatial home, indulging in his favourite pastime of gnashing his teeth and swishing his riding-crop, a great thought came to him; and he cursed aloud at the statue of Satan on the onyx mantelpiece. 
 
 “Fool that I am!” he cried. “Why did I ever waste all this trouble on the girl when I can get the farm by simply foreclosing? I never thought of that! I will let the girl go, take the farm, and be free to wed some fair city maid like the leading lady of that burlesque troupe which played last week at the Town Hall!” 
 
 And so he went down to the settlement, apologised to Ermengarde, let her go home, and went home himself to plot new crimes and invent new modes of villainy. 
 
-The days wore on, and the Stubbses grew very sad over the coming loss of their home and still but nobody seemed able to do anything about it. One day a party of hunters from the city chanced to stray over the old farm, and one of them found the gold!! Hiding his discovery from his companions, he feigned rattlesnake-bite and went to the Stubbs’ cottage for aid of the usual kind. Ermengarde opened the door and saw him. He also saw her, and in that moment resolved to win her and the gold. “For my old mother’s sake I must”—he cried loudly to himself. “No sacrifice is too great!” Chapter V. _The City Chap_ Algernon Reginald Jones was a polished man of the world from the great city, and in his sophisticated hands our poor little Ermengarde was as a mere child. One could almost believe that sixteen-year-old stuff. Algy was a fast worker, but never crude. He could have taught Hardman a thing or two about finesse in sheiking. Thus only a week after his advent to the Stubbs family circle, where he lurked like the vile serpent that he was, he had persuaded the heroine to elope! It was in the night that she went leaving a note for her parents, sniffing the familiar mash for the last time, and kissing the cat goodbye—touching stuff! On the train Algernon became sleepy and slumped down in his seat, allowing a paper to fall out of his pocket by accident. Ermengarde, taking advantage of her supposed position as a bride-elect, picked up the folded sheet and read its perfumed expanse—when lo! she almost fainted! It was a love letter from another woman!! 
+The days wore on, and the Stubbses grew very sad over the coming loss of their home and still but nobody seemed able to do anything about it. One day a party of hunters from the city chanced to stray over the old farm, and one of them found the gold!! Hiding his discovery from his companions, he feigned rattlesnake-bite and went to the Stubbs’ cottage for aid of the usual kind. Ermengarde opened the door and saw him. He also saw her, and in that moment resolved to win her and the gold. “For my old mother’s sake I must”—he cried loudly to himself. “No sacrifice is too great!” 
+
+## Chapter V. _The City Chap_
+
+Algernon Reginald Jones was a polished man of the world from the great city, and in his sophisticated hands our poor little Ermengarde was as a mere child. One could almost believe that sixteen-year-old stuff. Algy was a fast worker, but never crude. He could have taught Hardman a thing or two about finesse in sheiking. Thus only a week after his advent to the Stubbs family circle, where he lurked like the vile serpent that he was, he had persuaded the heroine to elope! It was in the night that she went leaving a note for her parents, sniffing the familiar mash for the last time, and kissing the cat goodbye—touching stuff! On the train Algernon became sleepy and slumped down in his seat, allowing a paper to fall out of his pocket by accident. Ermengarde, taking advantage of her supposed position as a bride-elect, picked up the folded sheet and read its perfumed expanse—when lo! she almost fainted! It was a love letter from another woman!! 
 
 “Perfidious deceiver!” she whispered at the sleeping Algernon, “so this is all that your boasted fidelity amounts to! I am done with you for all eternity!” 
 
-So saying, she pushed him out the window and settled down for a much needed rest. Chapter VI. _Alone in the Great City_ When the noisy train pulled into the dark station at the city, poor helpless Ermengarde was all alone without the money to get back to Hogton. “Oh why,” she sighed in innocent regret, “didn’t I take his pocketbook before I pushed him out? Oh well, I should worry! He told me all about the city so I can easily earn enough to get home if not to pay off the mortgage!” 
+So saying, she pushed him out the window and settled down for a much needed rest. 
 
-But alas for our little heroine—work is not easy for a greenhorn to secure, so for a week she was forced to sleep on park benches and obtain food from the bread-line. Once a wily and wicked person, perceiving her helplessness, offered her a position as dish-washer in a fashionable and depraved cabaret; but our heroine was true to her rustic ideals and refused to work in such a gilded and glittering palace of frivolity—especially since she was offered only $3.00 per week with meals but no board. She tried to look up Jack Manly, her one-time lover, but he was nowhere to be found. Perchance, too, he would not have known her; for in her poverty she had perforce become a brunette again, and Jack had not beheld her in that state since school days. One day she found a neat but costly purse in the park; and after seeing that there was not much in it, took it to the rich lady whose card proclaimed her ownership. Delighted beyond words at the honesty of this forlorn waif, the aristocratic Mrs. Van Itty adopted Ermengarde to replace the little one who had been stolen from her so many years ago. “How like my precious Maude,” she sighed, as she watched the fair brunette return to blondeness. And so several weeks passed, with the old folks at home tearing their hair and the wicked ’Squire Hardman chuckling devilishly. Chapter VII. _Happy Ever Afterward_ One day the wealthy heiress Ermengarde S. Van Itty hired a new second assistant chauffeur. Struck by something familiar in his face, she looked again and gasped. Lo! it was none other than the perfidious Algernon Reginald Jones, whom she had pushed from a car window on that fateful day! He had survived—this much was almost immediately evident. Also, he had wed the other woman, who had run away with the milkman and all the money in the house. Now wholly humbled, he asked forgiveness of our heroine, and confided to her the whole tale of the gold on her father’s farm. Moved beyond words, she raised his salary a dollar a month and resolved to gratify at last that always unquenchable anxiety to relieve the worry of the old folks. So one bright day Ermengarde motored back to Hogton and arrived at the farm just as ’Squire Hardman was foreclosing the mortgage and ordering the old folks out. 
+## Chapter VI. _Alone in the Great City_
+
+When the noisy train pulled into the dark station at the city, poor helpless Ermengarde was all alone without the money to get back to Hogton. “Oh why,” she sighed in innocent regret, “didn’t I take his pocketbook before I pushed him out? Oh well, I should worry! He told me all about the city so I can easily earn enough to get home if not to pay off the mortgage!” 
+
+But alas for our little heroine—work is not easy for a greenhorn to secure, so for a week she was forced to sleep on park benches and obtain food from the bread-line. Once a wily and wicked person, perceiving her helplessness, offered her a position as dish-washer in a fashionable and depraved cabaret; but our heroine was true to her rustic ideals and refused to work in such a gilded and glittering palace of frivolity—especially since she was offered only $3.00 per week with meals but no board. She tried to look up Jack Manly, her one-time lover, but he was nowhere to be found. Perchance, too, he would not have known her; for in her poverty she had perforce become a brunette again, and Jack had not beheld her in that state since school days. One day she found a neat but costly purse in the park; and after seeing that there was not much in it, took it to the rich lady whose card proclaimed her ownership. Delighted beyond words at the honesty of this forlorn waif, the aristocratic Mrs. Van Itty adopted Ermengarde to replace the little one who had been stolen from her so many years ago. “How like my precious Maude,” she sighed, as she watched the fair brunette return to blondeness. And so several weeks passed, with the old folks at home tearing their hair and the wicked ’Squire Hardman chuckling devilishly. 
+
+## Chapter VII. _Happy Ever Afterward_
+
+One day the wealthy heiress Ermengarde S. Van Itty hired a new second assistant chauffeur. Struck by something familiar in his face, she looked again and gasped. Lo! it was none other than the perfidious Algernon Reginald Jones, whom she had pushed from a car window on that fateful day! He had survived—this much was almost immediately evident. Also, he had wed the other woman, who had run away with the milkman and all the money in the house. Now wholly humbled, he asked forgiveness of our heroine, and confided to her the whole tale of the gold on her father’s farm. Moved beyond words, she raised his salary a dollar a month and resolved to gratify at last that always unquenchable anxiety to relieve the worry of the old folks. So one bright day Ermengarde motored back to Hogton and arrived at the farm just as ’Squire Hardman was foreclosing the mortgage and ordering the old folks out. 
 
 “Stay, villain!” she cried, flashing a colossal roll of bills. “You are foiled at last! Here is your money—now go, and never darken our humble door again!” 
 
@@ -103,7 +133,9 @@ All this time Mrs. Van Itty had been sitting in the motor waiting for Ermengarde
 
 But Ermengarde was doing some tall thinking. How could she get away with the sixteen-year-old stuff if she had been stolen twenty-eight years ago? And if she was not Stubbs’ daughter the gold would never be hers. Mrs. Van Itty was rich, but ’Squire Hardman was richer. So, approaching the dejected villain, she inflicted upon him the last terrible punishment. 
 
-“’Squire, dear,” she murmured, “I have reconsidered all. I love you and your naive strength. Marry me at once or I will have you prosecuted for that kidnapping last year. Foreclose your mortgage and enjoy with me the gold your cleverness discovered. Come, dear!” And the poor dub did. THE END.
+“’Squire, dear,” she murmured, “I have reconsidered all. I love you and your naive strength. Marry me at once or I will have you prosecuted for that kidnapping last year. Foreclose your mortgage and enjoy with me the gold your cleverness discovered. Come, dear!” And the poor dub did. 
+
+THE END.
 
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
 

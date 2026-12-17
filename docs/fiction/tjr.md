@@ -47,7 +47,7 @@ _“El ritmo, Señor—el ritmo de la tierra—_THAT THROB DOWN IN THE GROUND!�
 
 And now I also heard; heard and shivered and without knowing why. Deep, deep, below me was a sound—a rhythm, just as the peon had said—which, though exceedingly faint, yet dominated even the dog, the coyote, and the increasing tempest. To seek to describe it were useless—for it was such that no description is possible. Perhaps it was like the pulsing of the engines far down in a great liner, as sensed from the deck, yet it was not so mechanical; not so devoid of the element of life and consciousness. Of all its qualities, _remoteness_ in the earth most impressed me. To my mind rushed fragments of a passage in Joseph Glanvill which Poe has quoted with tremendous effect— 
 
-“—the vastness, profundity, and unsearchableness of His works, _which have a depth in them greater than the well of Democritus._” 
+> “—the vastness, profundity, and unsearchableness of His works, _which have a depth in them greater than the well of Democritus._”
 
 Suddenly Romero leaped from his bunk; pausing before me to gaze at the strange ring on my hand, which glistened queerly in every flash of lightning, and then staring intently in the direction of the mine shaft. I also rose, and both stood motionless for a time, straining our ears as the uncanny rhythm seemed more and more to take on a vital quality. Then without apparent volition we began to move toward the door, whose rattling in the gale held a comforting suggestion of earthly reality. The chanting in the depths—for such the sound now seemed to be—grew in volume and distinctness; and we felt irresistibly urged out into the storm and thence to the gaping blackness of the shaft. 
 

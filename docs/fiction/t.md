@@ -19,7 +19,11 @@ capture_date: "2026-12-07"
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/t.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/t.aspx). This copy was captured from the Internet Archive.
 
-“Sedibus ut saltem placidis in morte quiescam.” —_Virgil._ In relating the circumstances which have led to my confinement within this refuge for the demented, I am aware that my present position will create a natural doubt of the authenticity of my narrative. It is an unfortunate fact that the bulk of humanity is too limited in its mental vision to weigh with patience and intelligence those isolated phenomena, seen and felt only by a psychologically sensitive few, which lie outside its common experience. Men of broader intellect know that there is no sharp distinction betwixt the real and the unreal; that all things appear as they do only by virtue of the delicate individual physical and mental media through which we are made conscious of them; but the prosaic materialism of the majority condemns as madness the flashes of super-sight which penetrate the common veil of obvious empiricism. 
+> “Sedibus ut saltem placidis in morte quiescam.”
+>
+> —_Virgil._
+
+In relating the circumstances which have led to my confinement within this refuge for the demented, I am aware that my present position will create a natural doubt of the authenticity of my narrative. It is an unfortunate fact that the bulk of humanity is too limited in its mental vision to weigh with patience and intelligence those isolated phenomena, seen and felt only by a psychologically sensitive few, which lie outside its common experience. Men of broader intellect know that there is no sharp distinction betwixt the real and the unreal; that all things appear as they do only by virtue of the delicate individual physical and mental media through which we are made conscious of them; but the prosaic materialism of the majority condemns as madness the flashes of super-sight which penetrate the common veil of obvious empiricism. 
 
 My name is Jervas Dudley, and from earliest childhood I have been a dreamer and a visionary. Wealthy beyond the necessity of a commercial life, and temperamentally unfitted for the formal studies and social recreations of my acquaintances, I have dwelt ever in realms apart from the visible world; spending my youth and adolescence in ancient and little-known books, and in roaming the fields and groves of the region near my ancestral home. I do not think that what I read in these books or saw in these fields and groves was exactly what other boys read and saw there; but of this I must say little, since detailed speech would but confirm those cruel slanders upon my intellect which I sometimes overhear from the whispers of the stealthy attendants around me. It is sufficient for me to relate events without analysing causes. 
 
@@ -43,23 +47,39 @@ It was in the soft glow of late afternoon that I first entered the vault on the 
 
 In the grey light of dawn I staggered from the vault and locked the chain of the door behind me. I was no longer a young man, though but twenty-one winters had chilled my bodily frame. Early-rising villagers who observed my homeward progress looked at me strangely, and marvelled at the signs of ribald revelry which they saw in one whose life was known to be sober and solitary. I did not appear before my parents till after a long and refreshing sleep. 
 
-Henceforward I haunted the tomb each night; seeing, hearing, and doing things I must never reveal. My speech, always susceptible to environmental influences, was the first thing to succumb to the change; and my suddenly acquired archaism of diction was soon remarked upon. Later a queer boldness and recklessness came into my demeanour, till I unconsciously grew to possess the bearing of a man of the world despite my lifelong seclusion. My formerly silent tongue waxed voluble with the easy grace of a Chesterfield or the godless cynicism of a Rochester. I displayed a peculiar erudition utterly unlike the fantastic, monkish lore over which I had pored in youth; and covered the flyleaves of my books with facile impromptu epigrams which brought up suggestions of Gay, Prior, and the sprightliest of the Augustan wits and rimesters. One morning at breakfast I came close to disaster by declaiming in palpably liquorish accents an effusion of eighteenth-century Bacchanalian mirth; a bit of Georgian playfulness never recorded in a book, which ran something like this: Come hither, my lads, with your tankards of ale, And drink to the present before it shall fail; Pile each on your platter a mountain of beef, For ’tis eating and drinking that bring us relief: 
+Henceforward I haunted the tomb each night; seeing, hearing, and doing things I must never reveal. My speech, always susceptible to environmental influences, was the first thing to succumb to the change; and my suddenly acquired archaism of diction was soon remarked upon. Later a queer boldness and recklessness came into my demeanour, till I unconsciously grew to possess the bearing of a man of the world despite my lifelong seclusion. My formerly silent tongue waxed voluble with the easy grace of a Chesterfield or the godless cynicism of a Rochester. I displayed a peculiar erudition utterly unlike the fantastic, monkish lore over which I had pored in youth; and covered the flyleaves of my books with facile impromptu epigrams which brought up suggestions of Gay, Prior, and the sprightliest of the Augustan wits and rimesters. One morning at breakfast I came close to disaster by declaiming in palpably liquorish accents an effusion of eighteenth-century Bacchanalian mirth; a bit of Georgian playfulness never recorded in a book, which ran something like this: 
 
-So fill up your glass, 
-
-For life will soon pass; When you’re dead ye’ll ne’er drink to your king or your lass! Anacreon had a red nose, so they say; But what’s a red nose if ye’re happy and gay? Gad split me! I’d rather be red whilst I’m here, Than white as a lily—and dead half a year! 
-
-So Betty, my miss, 
-
-Come give me a kiss; In hell there’s no innkeeper’s daughter like this! Young Harry, propp’d up just as straight as he’s able, Will soon lose his wig and slip under the table; But fill up your goblets and pass ’em around— Better under the table than under the ground! 
-
-So revel and chaff 
-
-As ye thirstily quaff: Under six feet of dirt ’tis less easy to laugh! The fiend strike me blue! I’m scarce able to walk, And damn me if I can stand upright or talk! Here, landlord, bid Betty to summon a chair; I’ll try home for a while, for my wife is not there! 
-
-So lend me a hand; 
-
-I’m not able to stand, But I’m gay whilst I linger on top of the land! 
+> Come hither, my lads, with your tankards of ale,  
+> And drink to the present before it shall fail;  
+> Pile each on your platter a mountain of beef,  
+> For ’tis eating and drinking that bring us relief:  
+>  So fill up your glass,  
+>  For life will soon pass;  
+> When you’re dead ye’ll ne’er drink to your king or your lass!
+>
+> Anacreon had a red nose, so they say;  
+> But what’s a red nose if ye’re happy and gay?  
+> Gad split me! I’d rather be red whilst I’m here,  
+> Than white as a lily—and dead half a year!  
+>  So Betty, my miss,  
+>  Come give me a kiss;  
+> In hell there’s no innkeeper’s daughter like this!
+>
+> Young Harry, propp’d up just as straight as he’s able,  
+> Will soon lose his wig and slip under the table;  
+> But fill up your goblets and pass ’em around—  
+> Better under the table than under the ground!  
+>  So revel and chaff  
+>  As ye thirstily quaff:  
+> Under six feet of dirt ’tis less easy to laugh!
+>
+> The fiend strike me blue! I’m scarce able to walk,  
+> And damn me if I can stand upright or talk!  
+> Here, landlord, bid Betty to summon a chair;  
+> I’ll try home for a while, for my wife is not there!  
+>  So lend me a hand;  
+>  I’m not able to stand,  
+> But I’m gay whilst I linger on top of the land!
 
 About this time I conceived my present fear of fire and thunderstorms. Previously indifferent to such things, I had now an unspeakable horror of them; and would retire to the innermost recesses of the house whenever the heavens threatened an electrical display. A favourite haunt of mine during the day was the ruined cellar of the mansion that had burned down, and in fancy I would picture the structure as it had been in its prime. On one occasion I startled a villager by leading him confidently to a shallow sub-cellar, of whose existence I seemed to know in spite of the fact that it had been unseen and forgotten for many generations. 
 

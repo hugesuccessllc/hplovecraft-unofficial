@@ -109,7 +109,17 @@ SOURCES_NOTE = "The sources section is deferred. It is mostly catalogue records 
 
 SPACER = "PixelClear" # spacer GIF used for paragraph indents in prose pages
 # Tags that survive into the Markdown. Anything else is unwrapped to its contents.
-KEEP_TAGS = %w[b i em strong br img].freeze
+KEEP_TAGS = %w[b i em strong br img h2 h3].freeze
+
+# The originals set chapter and part headings in <center> tags, along with epigraphs,
+# headlines and the like. These patterns pick out only the headings:
+# "IV.", "IV. The Scream of the Dead", "Chapter 2.", "Chapter II The Title".
+CHAPTER_HEADING = /\A(?:Chapter (?:[IVX]+|\d+)\b.*|[IVX]+\.(?: .+)?|Conclusion)\z/
+# "3." numbers a section within a part, as in The Case of Charles Dexter Ward.
+SECTION_HEADING = /\A\d+\.\z/
+
+# Sections whose block quotations are kept. Poetry and the single pages have their own layouts.
+QUOTE_SCOPES = %w[fiction essays letters].freeze
 
 def load_captures
   captures = {}
@@ -171,9 +181,101 @@ rescue URI::Error
   nil
 end
 
+# Text markers for structure that has to survive reverse_markdown. tidy expands them.
+SCENE_BREAK = "XSCENEBREAKX"
+QUOTE_START = "XQUOTESTARTX"
+QUOTE_END = "XQUOTEENDX"
+# A row of asterisks, dashes and the like, set on its own to divide scenes.
+SCENE_BREAK_TEXT = /\A[*•·—―–_-]{3,}\z/
+# Quoted lines this short are verse, where an indent spacer is not a new paragraph.
+VERSE_LINE_LIMIT = 90
+
+def mark_scene_breaks!(node)
+  node.css("center, hr").each do |el|
+    next unless el.name == "hr" || el.text.gsub(PARA, "").gsub(/[[:space:]]/, "").match?(SCENE_BREAK_TEXT)
+
+    el.replace(Nokogiri::XML::Text.new("#{PARA}#{SCENE_BREAK}#{PARA}", node.document))
+  end
+end
+
+# Other centred text, such as diary dates and stage directions, gets its own paragraph.
+def mark_labels!(node)
+  node.css("center, div[align=center]").each do |label|
+    label.add_previous_sibling(Nokogiri::XML::Text.new(PARA, node.document))
+    label.add_next_sibling(Nokogiri::XML::Text.new(PARA, node.document))
+  end
+end
+
+# Epigraphs, quoted verse, letters and clippings: the originals use <blockquote> or a centred table.
+def mark_quotes!(node)
+  quotes = node.css("blockquote, center table, table[align=center]").to_a
+  # Only the outermost of nested quote markup counts.
+  quotes.reject! { |q| q.ancestors.any? { |a| quotes.include?(a) } }
+  quotes.each do |quote|
+    next if quote.text.strip.empty?
+
+    lines = quote.inner_html.split(/<br\b[^>]*>/).map { |html| Nokogiri::HTML.fragment(html).text.strip }
+    verse = lines.size > 1 && lines.all? { |line| line.length < VERSE_LINE_LIMIT }
+
+    # Attributions, signatures, headlines and speaker labels get their own lines.
+    quote.css("center, div[align]").each do |block|
+      block.add_previous_sibling(Nokogiri::XML::Text.new(PARA, node.document))
+      block.add_next_sibling(Nokogiri::XML::Text.new(PARA, node.document))
+    end
+    quote.css("img").each do |img|
+      next unless img["src"].to_s.include?(SPACER)
+
+      # An indented long line starts a paragraph. A short one, as in an address, is only indented.
+      rest = img.xpath("following-sibling::node()").take_while { |n| n.name != "br" }.map(&:text).join
+      indent = verse || rest.strip.length < VERSE_LINE_LIMIT
+      img.replace(Nokogiri::XML::Text.new(indent ? " " : PARA, node.document))
+    end
+    # Unlike in running prose, a <br> inside a quotation is a real line break.
+    quote.css("br").each { |br| br["data-keep"] = "" }
+    quote.add_previous_sibling(Nokogiri::XML::Text.new("#{PARA}#{QUOTE_START}#{PARA}", node.document))
+    quote.add_next_sibling(Nokogiri::XML::Text.new("#{PARA}#{QUOTE_END}#{PARA}", node.document))
+  end
+end
+
+# Prefix the lines between the quote markers with Markdown's "> ".
+def expand_quotes(text)
+  text.gsub(/#{QUOTE_START}(.*?)#{QUOTE_END}/m) do
+    inner = Regexp.last_match(1).gsub(/\n{3,}/, "\n\n").strip
+    inner = inner.gsub(/[ \t]+$\n\n/, "\n\n").sub(/[ \t]+\z/, "")
+    inner.lines(chomp: true).map { |line| line.strip.empty? ? ">" : "> #{line.sub(/\A[ \t]+/, "")}" }.join("\n")
+  end
+end
+
+# Turn centred chapter headings into real headings, so they don't run into the prose.
+def mark_headings!(node)
+  node.css("center").each do |center|
+    # A <br> separates the parts of a heading: "I.<br><i>The Horror in Clay.</i>"
+    parts = center.inner_html.split(/<br\b[^>]*>/)
+                  .map { |html| Nokogiri::HTML.fragment(html) }
+                  .reject { |part| part.text.strip.empty? }
+    next if parts.empty?
+
+    # A part heading may share its tag with the first section number.
+    section = parts.pop if parts.size > 1 && parts.last.text.strip.match?(SECTION_HEADING)
+    title = parts.map { |part| part.text.strip }.join(" ")
+
+    level = if title.match?(SECTION_HEADING) || title == "Conclusion" then "h3"
+            elsif title.match?(CHAPTER_HEADING) then "h2"
+            end
+    next unless level
+
+    headings = [[level, parts]]
+    headings << ["h3", [section]] if section
+    headings.each do |tag, content|
+      center.add_previous_sibling("<#{tag}>#{content.map { |part| part.to_html.strip }.join(" ")}</#{tag}>")
+    end
+    center.remove
+  end
+end
+
 # Clean the content node in place so reverse_markdown sees only prose or
 # verse markup. mode is :prose or :verse.
-def prepare!(node, page_url, mode, warnings, keep_links: false)
+def prepare!(node, page_url, mode, warnings, keep_links: false, quotes: false)
   node.css("script, style, noscript").each(&:remove)
   node.xpath(".//comment()").each(&:remove)
 
@@ -181,6 +283,11 @@ def prepare!(node, page_url, mode, warnings, keep_links: false)
   # so they survive the collapse.
   node.xpath(".//text()").each do |text|
     text.content = text.content.gsub(/\s+/, " ")
+  end
+
+  if quotes
+    mark_labels!(node)
+    mark_quotes!(node)
   end
 
   node.css("img").each do |img|
@@ -199,8 +306,13 @@ def prepare!(node, page_url, mode, warnings, keep_links: false)
     end
   end
 
+  if mode == :prose
+    mark_scene_breaks!(node)
+    mark_headings!(node)
+  end
+
   # Prose: <br> is just a soft line end in these pages; paragraphs come from spacers.
-  node.css("br").each { |br| br.replace(Nokogiri::XML::Text.new(" ", node.document)) } if mode == :prose
+  node.css("br:not([data-keep])").each { |br| br.replace(Nokogiri::XML::Text.new(" ", node.document)) } if mode == :prose
 
   # Unwrap layout, font, link and table markup so only inline formatting remains.
   node.xpath(".//*").each do |el|
@@ -216,6 +328,9 @@ def tidy(markdown, mode)
   text = text.gsub(/^[ \t]+$/, "")          # blank lines that held only spaces
   text = text.gsub(/(?<=\S) {2,}(?=\S)/, " ") # collapse runs of spaces inside lines
   text = text.gsub(/^[ \t]+/, "") # source indentation carries no meaning here
+  text = text.gsub(SCENE_BREAK, "* * *")
+  text = expand_quotes(text)
+  text = text.gsub(/\n*^(\#{2,3} .*)\n*/) { "\n\n#{Regexp.last_match(1).rstrip}\n\n" }
   text.gsub(/\n{3,}/, "\n\n").strip
 end
 
@@ -348,7 +463,8 @@ def convert_work(scope, url, captures, warnings)
 
   mode = scope == "poetry" ? :verse : :prose
   # The single pages are mostly their captioned links, so keep them. Other pages drop link markup.
-  prepare!(node, url, mode, warnings, keep_links: PAGE_SCOPES.include?(scope))
+  prepare!(node, url, mode, warnings, keep_links: PAGE_SCOPES.include?(scope),
+           quotes: QUOTE_SCOPES.include?(scope))
   body = tidy(ReverseMarkdown.convert(node.inner_html, unknown_tags: :bypass, github_flavored: true), mode)
   warnings << "short body (#{body.length} chars): #{url}" if body.length < 200
 
