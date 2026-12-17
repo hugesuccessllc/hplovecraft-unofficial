@@ -17,7 +17,9 @@ capture_date: "2026-11-25"
 *by H. P. Lovecraft with Adolphe de Castro*<br>
 *First published: Weird Tales vol. 16, no. 2 (August 1930): 223–236.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/ee.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/ee.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/ee.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/ee.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 For one who has never faced the danger of legal execution, I have a rather queer horror of the electric chair as a subject. Indeed, I think the topic gives me more of a shudder than it gives many a man who has been on trial for his life. The reason is that I associate the thing with an incident of forty years ago—a very strange incident which brought me close to the edge of the unknown’s black abyss. 
 

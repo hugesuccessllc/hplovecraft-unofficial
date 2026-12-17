@@ -17,7 +17,9 @@ capture_date: "2026-11-22"
 *by H. P. Lovecraft for Hazel Heald*<br>
 *First published: Weird Tales vol. 25, no. 4 (April 1935): 478–496 (as “Out of the Eons”).*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/oa.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/oa.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/oa.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/oa.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 > (Ms. found among the effects of the late Richard H. Johnson, Ph.D., curator of the Cabot Museum of Archaeology, Boston, Mass.)
 

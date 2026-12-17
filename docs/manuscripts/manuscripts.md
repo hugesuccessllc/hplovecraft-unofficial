@@ -14,7 +14,9 @@ capture_date: "2026-12-06"
 # Request for Manuscripts
 
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/manuscripts.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/manuscripts.aspx">hplovecraft.com</a>, <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 Do you happen to own any manuscripts by Lovecraft? Any letters between him and his correspondents? If so, perhaps you could help further the cause of Lovecraft studies! Most of Lovecraft’s manuscripts are housed in libraries and historical societies, but many are in the hands of private individuals. Lovecraft scholars S.T. Joshi and David E. Schultz have been assembling an electronic archive of all Lovecraft’s works and have undertaken the ambitious project of publishing Lovecraft’s collected letters (which will likely amount to 25 volumes). Your manuscripts may prove to be a vital piece in the puzzle we are assembling. 
 

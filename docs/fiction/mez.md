@@ -17,7 +17,9 @@ capture_date: "2026-12-07"
 *by H. P. Lovecraft*<br>
 *First published: The National Amateur vol. 44, no. 4 (March 1922): 38–39, 40.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mez.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/mez.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/mez.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/mez.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 I have examined maps of the city with the greatest care, yet have never again found the Rue d’Auseil. These maps have not been modern maps alone, for I know that names change. I have, on the contrary, delved deeply into all the antiquities of the place; and have personally explored every region, of whatever name, which could possibly answer to the street I knew as the Rue d’Auseil. But despite all I have done it remains an humiliating fact that I cannot find the house, the street, or even the locality, where, during the last months of my impoverished life as a student of metaphysics at the university, I heard the music of Erich Zann. 
 

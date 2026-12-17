@@ -531,10 +531,13 @@ def write_work(work)
   meta << "*First published: #{work[:first_citation]}*" if work[:first_citation]
   lines << meta.join("<br>\n") unless meta.empty?
   lines << ""
-  details = work[:info_url] ? " [Publication details](#{work[:info_url]})." : ""
-  lines << "> **Original source:** [hplovecraft.com](#{work[:url]}), the original site that published this text, " \
-           "[went offline](#{OFFLINE_NOTE_URL}) in December of 2026. We hope it returns, or has returned!#{details} " \
-           "This copy was captured from the Internet Archive."
+  details = work[:info_url] ? %( (<a href="#{work[:info_url]}">publication details</a>)) : ""
+  # A one-cell table sets the note apart from the text. It is HTML because a Markdown table
+  # needs a header row, and Markdown is not processed inside HTML blocks.
+  note = %(The original site that published this text, <a href="#{work[:url]}">hplovecraft.com</a>#{details}, ) +
+         %(<a href="#{OFFLINE_NOTE_URL}">went offline</a> ) +
+         "in December of 2026. We hope it returns, or has returned!"
+  lines << %(<table class="source-note">\n<tr><td><em>#{note}</em></td></tr>\n</table>)
   lines << ""
   lines << work[:body]
   lines << ""

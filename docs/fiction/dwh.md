@@ -17,7 +17,9 @@ capture_date: "2026-11-16"
 *by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 22, no. 1 (July 1933): 86–111.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/dwh.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/dwh.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/dwh.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 Whether the dreams brought on the fever or the fever brought on the dreams Walter Gilman did not know. Behind everything crouched the brooding, festering horror of the ancient town, and of the mouldy, unhallowed garret gable where he wrote and studied and wrestled with figures and formulae when he was not tossing on the meagre iron bed. His ears were growing sensitive to a preternatural and intolerable degree, and he had long ago stopped the cheap mantel clock whose ticking had come to seem like a thunder of artillery. At night the subtle stirring of the black city outside, the sinister scurrying of rats in the wormy partitions, and the creaking of hidden timbers in the centuried house, were enough to give him a sense of strident pandemonium. The darkness always teemed with unexplained sound—and yet he sometimes shook with fear lest the noises he heard should subside and allow him to hear certain other, fainter, noises which he suspected were lurking behind them. 
 

@@ -17,7 +17,9 @@ capture_date: "2026-11-08"
 *by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 10, no. 4 (October 1927): 505–514.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/pm.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/pm.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/pm.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/pm.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 You needn’t think I’m crazy, Eliot—plenty of others have queerer prejudices than this. Why don’t you laugh at Oliver’s grandfather, who won’t ride in a motor? If I don’t like that damned subway, it’s my own business; and we got here more quickly anyhow in the taxi. We’d have had to walk up the hill from Park Street if we’d taken the car. 
 

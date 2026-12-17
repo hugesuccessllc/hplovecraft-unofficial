@@ -17,7 +17,9 @@ capture_date: "2026-07-31"
 *by C. M. Eddy, Jr. with H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 3, no. 3 (March 1924): 22–24.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/as.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/as.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/as.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/as.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 “Hello, Bruce. Haven’t seen you in a dog’s age. Come in.” 
 
