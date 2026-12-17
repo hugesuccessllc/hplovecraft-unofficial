@@ -41,7 +41,9 @@ But alas for the sinister designs of a villain—’Squire Hardman was not the o
 
 “My own!” 
 
-“My Gawd!” [Curtain] 
+“My Gawd!” 
+
+[Curtain]
 
 ## Chapter II. _And the Villain Still Pursued Her_
 
@@ -73,7 +75,9 @@ Scarce had he departed, when there entered by the back door the radiant lovers, 
 
 “Oh!” 
 
-“Ah!” [Curtain] 
+“Ah!” 
+
+[Curtain]
 
 ## Chapter III. _A Dastardly Act_
 
@@ -129,7 +133,9 @@ All this time Mrs. Van Itty had been sitting in the motor waiting for Ermengarde
 
 But Ermengarde was doing some tall thinking. How could she get away with the sixteen-year-old stuff if she had been stolen twenty-eight years ago? And if she was not Stubbs’ daughter the gold would never be hers. Mrs. Van Itty was rich, but ’Squire Hardman was richer. So, approaching the dejected villain, she inflicted upon him the last terrible punishment. 
 
-“’Squire, dear,” she murmured, “I have reconsidered all. I love you and your naive strength. Marry me at once or I will have you prosecuted for that kidnapping last year. Foreclose your mortgage and enjoy with me the gold your cleverness discovered. Come, dear!” And the poor dub did. THE END.
+“’Squire, dear,” she murmured, “I have reconsidered all. I love you and your naive strength. Marry me at once or I will have you prosecuted for that kidnapping last year. Foreclose your mortgage and enjoy with me the gold your cleverness discovered. Come, dear!” And the poor dub did. 
+
+THE END.
 
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
 

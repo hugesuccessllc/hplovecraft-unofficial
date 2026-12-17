@@ -49,11 +49,9 @@ These events, however, must not be chronicled—for there are larger things to c
 
 How many millennia this continued is not known. The sun was slow in invading this last retreat; and as the eras passed there developed a sound, sturdy race, bearing no memories or legends of the old, lost lands. Little navigation was practiced by this new people, and the flying machine was wholly forgotten. Their devices were of the simplest type, and their culture was simple and primitive. Yet they were contented, and accepted the warm climate as something natural and accustomed. 
 
-But unknown to these simple peasant-folk, still further rigours of nature were slowly preparing themselves. As the generations passed, the waters of the vast and unplumbed ocean wasted slowly away; enriching the air and the desiccated soil, but sinking lower and lower each century. The splashing surf still glistened bright, and the swirling eddies were still there, but a doom of dryness hung over the whole watery expanse. However, the shrinkage could not have been detected save by instruments more delicate than any then known to the race. Even had the people realized the ocean’s contraction, it is not likely that any vast alarm or great disturbance would have resulted, for the losses were so slight, and the seas so great.&nbsp;.&nbsp;.&nbsp;. Only a few inches during many centuries—but in many centuries; increasing— \*
+But unknown to these simple peasant-folk, still further rigours of nature were slowly preparing themselves. As the generations passed, the waters of the vast and unplumbed ocean wasted slowly away; enriching the air and the desiccated soil, but sinking lower and lower each century. The splashing surf still glistened bright, and the swirling eddies were still there, but a doom of dryness hung over the whole watery expanse. However, the shrinkage could not have been detected save by instruments more delicate than any then known to the race. Even had the people realized the ocean’s contraction, it is not likely that any vast alarm or great disturbance would have resulted, for the losses were so slight, and the seas so great.&nbsp;.&nbsp;.&nbsp;. Only a few inches during many centuries—but in many centuries; increasing— 
 
-\*
-
-\* 
+* * *
 
 So at last the oceans went, and water became a rarity on a globe of sun-baked drought. Man had slowly spread over all the arctic and antarctic lands; the equatorial cities, and many of later habitation, were forgotten even to legend. 
 
@@ -95,11 +93,9 @@ They were very old, for clay blocks lasted long in the still dryness of the dyin
 
 Before him an open door swung upon rude pegs. In the fading light Ull entered, weary unto death, seeking painfully the expected faces. 
 
-Then he fell upon the floor and wept, for at the table was propped a dry and ancient skeleton. \*
+Then he fell upon the floor and wept, for at the table was propped a dry and ancient skeleton. 
 
-\*
-
-\* 
+* * *
 
 He rose at last, crazed by thirst, aching unbearably, and suffering the greatest disappointment any mortal could know. He was, then, the last living thing upon the globe. His the heritage of the Earth&nbsp;.&nbsp;.&nbsp;. all the lands, and all to him equally useless. He staggered up, not looking at the dim white form in the reflected moonlight, and went through the door. About the empty village he wandered, searching for water and sadly inspecting this long-empty place so spectrally preserved by the changeless air. Here there was a dwelling, there a rude place where things had been made—clay vessels holding only dust, and nowhere any liquid to quench his burning thirst. 
 

@@ -29,7 +29,11 @@ The worn leather book was the journal of the dead man on the floor, and had at o
 
 The blank-book was not a large one, and the entries were in a fine handwriting, which, however, grew careless and nervous-looking toward the last. It consisted of a series of jottings at first rather irregularly spaced, but finally becoming daily. To call it a diary would not be quite correct, for it chronicled only one set of its writer’s activities. Dr. Van Keulen recognised the name of the dead man the moment he opened the cover, for it was that of an eminent member of his own profession who had been largely connected with African matters. In another moment he was horrified to find this name linked with a dastardly crime, officially unsolved, which had filled the newspapers some four months before. And the farther he read, the deeper grew his horror, awe, and sense of loathing and panic. 
 
-Here, in essence, is the text which the doctor read aloud in that sinister and increasingly noisome room while the three men around him breathed hard, fidgeted in their chairs, and darted frightened glances at the ceiling, the table, the thing on the floor, and one another: JOURNAL OF THOMAS SLAUENWITE, M.D. Touching punishment of Henry Sargent Moore, Ph.D., of Brooklyn, New York, Professor of Invertebrate Biology in Columbia University, New York, N.Y. Prepared to be read after my death, for the satisfaction of making public the accomplishment of my revenge, which may otherwise never be imputed to me even if it succeeds. 
+Here, in essence, is the text which the doctor read aloud in that sinister and increasingly noisome room while the three men around him breathed hard, fidgeted in their chairs, and darted frightened glances at the ceiling, the table, the thing on the floor, and one another: 
+
+JOURNAL OF THOMAS SLAUENWITE, M.D.
+
+Touching punishment of Henry Sargent Moore, Ph.D., of Brooklyn, New York, Professor of Invertebrate Biology in Columbia University, New York, N.Y. Prepared to be read after my death, for the satisfaction of making public the accomplishment of my revenge, which may otherwise never be imputed to me even if it succeeds. 
 
 January 5, 1929—I have now fully resolved to kill Dr. Henry Moore, and a recent incident has shewn me how I shall do it. From now on, I shall follow a consistent line of action; hence the beginning of this journal. 
 
@@ -209,7 +213,9 @@ Is this to be my last entry in this journal? It would be useless to try to deny 
 
 _Slightly later._ 
 
-The fly has paused on the clock-dial near the 45-minute mark. It is now 11:30. I am saturating the handkerchief over my face with ammonia, and keeping the bottle handy for further applications. This will be the final entry before I mix the acid and manganese and liberate the chlorine. I ought not to be losing time, but it steadies me to get things down on paper. But for this record, I’d have lost all my reason long ago. The fly seems to be getting restless, and the minute-hand is approaching it. Now for the chlorine.&nbsp;.&nbsp;.&nbsp;. [_End of the journal_] 
+The fly has paused on the clock-dial near the 45-minute mark. It is now 11:30. I am saturating the handkerchief over my face with ammonia, and keeping the bottle handy for further applications. This will be the final entry before I mix the acid and manganese and liberate the chlorine. I ought not to be losing time, but it steadies me to get things down on paper. But for this record, I’d have lost all my reason long ago. The fly seems to be getting restless, and the minute-hand is approaching it. Now for the chlorine.&nbsp;.&nbsp;.&nbsp;. 
+
+[_End of the journal_]
 
 On Sunday, Jan. 24, 1932, after repeated knocking had failed to gain any response from the eccentric man in Room 303 of the Orange Hotel, a black attendant entered with a pass key and at once fled shrieking downstairs to tell the clerk what he had found. The clerk, after notifying the police, summoned the manager; and the latter accompanied Constable De Witt, Coroner Bogaert, and Dr. Van Keulen to the fatal room. 
 
@@ -225,7 +231,7 @@ But these were no ordinary ink-tracks. Even a first glance revealed something ha
 
 For beyond a doubt these inky smudges formed definite letters of the alphabet—letters coherently arranged in English words. The doctor was the first to make them out clearly, and the others listened breathlessly as he recited the insane-sounding message so incredibly scrawled in a place no human hand could reach: 
 
-“SEE MY JOURNAL—_IT_ GOT ME FIRST—I DIED—THEN I SAW I WAS IN _IT_—THE BLACKS ARE RIGHT—STRANGE POWERS IN NATURE—NOW I WILL DROWN WHAT IS LEFT—” 
+> “SEE MY JOURNAL—_IT_ GOT ME FIRST—I DIED—THEN I SAW I WAS IN _IT_—THE BLACKS ARE RIGHT—STRANGE POWERS IN NATURE—NOW I WILL DROWN WHAT IS LEFT—”
 
 Presently, amidst the puzzled hush that followed, Dr. Van Keulen commenced reading aloud from the worn leather journal.
 

@@ -35,7 +35,20 @@ Alos, my friend, was commander of all the forces on the plateau, and in him lay 
 
 Alone I mounted the tower, for every man of stout body was needed in the passes below. My brain was sore dazed with excitement and fatigue, for I had not slept in many days; yet was my purpose firm, for I loved my native land of Lomar, and the marble city of Olathoë that lies betwixt the peaks of Noton and Kadiphonek. 
 
-But as I stood in the tower’s topmost chamber, I beheld the horned waning moon, red and sinister, quivering through the vapours that hovered over the distant valley of Banof. And through an opening in the roof glittered the pale Pole Star, fluttering as if alive, and leering like a fiend and tempter. Methought its spirit whispered evil counsel, soothing me to traitorous somnolence with a damnable rhythmical promise which it repeated over and over: “Slumber, watcher, till the spheres Six and twenty thousand years Have revolv’d, and I return To the spot where now I burn. Other stars anon shall rise To the axis of the skies; Stars that soothe and stars that bless With a sweet forgetfulness: Only when my round is o’er Shall the past disturb thy door.” Vainly did I struggle with my drowsiness, seeking to connect these strange words with some lore of the skies which I had learnt from the Pnakotic manuscripts. My head, heavy and reeling, drooped to my breast, and when next I looked up it was in a dream; with the Pole Star grinning at me through a window from over the horrible swaying trees of a dream-swamp. And I am still dreaming. 
+But as I stood in the tower’s topmost chamber, I beheld the horned waning moon, red and sinister, quivering through the vapours that hovered over the distant valley of Banof. And through an opening in the roof glittered the pale Pole Star, fluttering as if alive, and leering like a fiend and tempter. Methought its spirit whispered evil counsel, soothing me to traitorous somnolence with a damnable rhythmical promise which it repeated over and over: 
+
+> “Slumber, watcher, till the spheres  
+> Six and twenty thousand years  
+> Have revolv’d, and I return  
+> To the spot where now I burn.  
+> Other stars anon shall rise  
+> To the axis of the skies;  
+> Stars that soothe and stars that bless  
+> With a sweet forgetfulness:  
+> Only when my round is o’er  
+> Shall the past disturb thy door.”
+
+Vainly did I struggle with my drowsiness, seeking to connect these strange words with some lore of the skies which I had learnt from the Pnakotic manuscripts. My head, heavy and reeling, drooped to my breast, and when next I looked up it was in a dream; with the Pole Star grinning at me through a window from over the horrible swaying trees of a dream-swamp. And I am still dreaming. 
 
 In my shame and despair I sometimes scream frantically, begging the dream-creatures around me to waken me ere the Inutos steal up the pass behind the peak Noton and take the citadel by surprise; but these creatures are daemons, for they laugh at me and tell me I am not dreaming. They mock me whilst I sleep, and whilst the squat yellow foe may be creeping silently upon us. I have failed in my duty and betrayed the marble city of Olathoë; I have proven false to Alos, my friend and commander. But still these shadows of my dream deride me. They say there is no land of Lomar, save in my nocturnal imaginings; that in those realms where the Pole Star shines high and red Aldebaran crawls low around the horizon, there has been naught save ice and snow for thousands of years, and never a man save squat yellow creatures, blighted by the cold, whom they call “Esquimaux”. 
 

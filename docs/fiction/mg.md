@@ -21,7 +21,7 @@ capture_date: "2026-08-17"
 
 ## Chapter I The Burns’s Tomb.
 
-It was noon in the Little village of Mainville, and a sorrowful group of people were standing around the Burns’s Tomb. Joseph Burns was dead. (when dying, he had given the following strange orders:—“Before you put my body in the tomb, drop this ball onto the floor, at a spot marked “A”.” he then handed a small golden ball to the rector.) The people greatly regretted his death. After The funeral services were finished, Mr Dobson (the rector) said, “My friends, I will now gratify the last wishes of the deceased. So saying, he descended into the tomb. (to lay the ball on the spot marked “A”) Soon the funeral party Began to be impatient, and after a time Mr. Cha’s. Greene (the Lawyer) descended to make a search. Soon he came up with a frightened face, and said, “Mr Dobson is _not there”!_
+It was noon in the Little village of Mainville, and a sorrowful group of people were standing around the Burns’s Tomb. Joseph Burns was dead. (when dying, he had given the following strange orders:—“Before you put my body in the tomb, drop this ball onto the floor, at a spot marked “A”.” he then handed a small golden ball to the rector.) The people greatly regretted his death. After The funeral services were finished, Mr Dobson (the rector) said, “My friends, I will now gratify the last wishes of the deceased. So saying, he descended into the tomb. (to lay the ball on the spot marked “A”) Soon the funeral party Began to be impatient, and after a time Mr. Cha’s. Greene (the Lawyer) descended to make a search. Soon he came up with a frightened face, and said, “Mr Dobson is _not there”!_ 
 
 ## Chapter II Mysterious Mr. Bell.
 
@@ -83,7 +83,11 @@ The daye of The Trial had arrived, and a crowd of people had gathered around the
 
 ## Chapter XII Conclusion.
 
-Francis Burns, and John Bell, were sent to prison for life. Mr Dobson was cordially welcomed by his daughter, who, by the way had become Mrs King John. “Lindy” and her accomplice were sent to Newgate for 30 days as aidors and abbettors of a criminal escape. The End. Price 25¢
+Francis Burns, and John Bell, were sent to prison for life. Mr Dobson was cordially welcomed by his daughter, who, by the way had become Mrs King John. “Lindy” and her accomplice were sent to Newgate for 30 days as aidors and abbettors of a criminal escape. 
+
+The End.
+
+Price 25¢
 
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
 

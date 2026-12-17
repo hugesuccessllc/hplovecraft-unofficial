@@ -19,7 +19,11 @@ capture_date: "2026-08-17"
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mys.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/mys.aspx). This copy was captured from the Internet Archive.
 
-| Short Version | Long Version | **[Short Version]** The Royal Press 1902
+| Short Version | Long Version | 
+
+* * *
+
+**[Short Version]** The Royal Press 1902
 
 ## Chapter 1.
 
@@ -55,7 +59,15 @@ But the mystery of John Brown was still unsolved, so they kept strict watch over
 
 ## Chapter 9.
 
-Griggs was royally recieved at Ruralville, & a dinner was given in honour of Henry Johns, Dahabea was made King of Madagascar., & Brown was made Captain of his ship. THE END. **[Long Version]** By Anonymus In the Spring of 1847, the little village of Ruralville was thrown into a state of excitement by the landing of a strange Brig in the harbour. It carried no flag, and no name was painted on its side, and everything about it was such as would excite suspicion. It was from Tripoli, Africa, and the captain was named Manuel Ruello. The Excitement increased, however; when John Griggs, (The magnate of the villiage) suddenly disappeared from his home. This was the night of October 4th—on October 5th the Brig left. 
+Griggs was royally recieved at Ruralville, & a dinner was given in honour of Henry Johns, Dahabea was made King of Madagascar., & Brown was made Captain of his ship. 
+
+THE END.
+
+* * *
+
+**[Long Version]** By Anonymus
+
+In the Spring of 1847, the little village of Ruralville was thrown into a state of excitement by the landing of a strange Brig in the harbour. It carried no flag, and no name was painted on its side, and everything about it was such as would excite suspicion. It was from Tripoli, Africa, and the captain was named Manuel Ruello. The Excitement increased, however; when John Griggs, (The magnate of the villiage) suddenly disappeared from his home. This was the night of October 4th—on October 5th the Brig left. 
 
 ## Chapter II
 
@@ -95,7 +107,9 @@ But The mystery of John Brown lay still unsolved. So They Kept strict watch over
 
 The Pirates were at Length defeated and a search was made for Brown. At Length he (the aforesaid Brown) was found. John Gregg was royally received at Ruralville and a dinner was 
 
-Dahabea was made King of Madagascar, and Manuel Ruello was Executed at Newgate Prison. The End
+Dahabea was made King of Madagascar, and Manuel Ruello was Executed at Newgate Prison. 
+
+The End
 
 This text was captured from the Wayback Machine (Internet Archive), capture dated 2026-08-17. The original site, hplovecraft.com, was collected and published by Donovan K. Loucks, whose decades of archival work made this copy possible. Many thanks to him.
 

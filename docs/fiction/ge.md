@@ -103,7 +103,7 @@ I do not yet know whether it saw me. The eyes turned from my direction to the be
 
 That scream had roused me to action, and in a second I had retrieved my automatic and emptied its entire contents into the wolfish monstrosity before me. _But I heard the unhindered thud of each bullet as it imbedded itself in the opposite wall._ 
 
-My nerves gave way. Blind fear hurled me toward the door, and blind fear prompted the one backward glance in which I saw that the wolf had sunk its teeth into the body of its quarry. Then came that culminating sensory impression and the devastating thought to which it gave birth. This was the same body I had thrust my hand _through_ a few moments before&nbsp;.&nbsp;.&nbsp;. and yet as I plunged down that black nightmare staircase _I could hear the crunching of bones._
+My nerves gave way. Blind fear hurled me toward the door, and blind fear prompted the one backward glance in which I saw that the wolf had sunk its teeth into the body of its quarry. Then came that culminating sensory impression and the devastating thought to which it gave birth. This was the same body I had thrust my hand _through_ a few moments before&nbsp;.&nbsp;.&nbsp;. and yet as I plunged down that black nightmare staircase _I could hear the crunching of bones._ 
 
 ## IV.
 

@@ -45,7 +45,11 @@ But strangest of all was the apparently _recent_ deposit of some foetid, slimy, 
 
 The diary, which was apparently designed solely to cover an investigation of the dreaded van der Heyl house by the vanished Mr. Typer, has been proved by handwriting experts to be genuine. The script shews signs of increasing nervous strain as it progresses toward the end, in places becoming almost illegible. Chorazin villagers—whose stupidity and taciturnity baffle all students of the region and its secrets—admit no recollection of Mr. Typer as distinguished from other rash visitors to the dreaded house. 
 
-The text of the diary is here given verbatim and without comment. How to interpret it, and what, other than the writer’s madness, to infer from it, the reader must decide for himself. Only the future can tell what its value may be in solving a generation-old mystery. It may be remarked that genealogists confirm Mr. Typer’s belated memory in the matter of _Adriaen Sleght._ THE DIARY _April 17, 1908_ 
+The text of the diary is here given verbatim and without comment. How to interpret it, and what, other than the writer’s madness, to infer from it, the reader must decide for himself. Only the future can tell what its value may be in solving a generation-old mystery. It may be remarked that genealogists confirm Mr. Typer’s belated memory in the matter of _Adriaen Sleght._ 
+
+THE DIARY
+
+_April 17, 1908_ 
 
 Arrived here about 6 p.m. Had to walk all the way from Attica in the teeth of an oncoming storm, for no one would rent me a horse or rig, and I can’t run an automobile. This place is even worse than I had expected, and I dread what is coming, even though I long at the same time to learn the secret. All too soon will come the night—the old Walpurgis Sabbat horror—and after that time in Wales I know what to look for. Whatever comes, I shall not flinch. Prodded by some unfathomable urge, I have given my whole life to the quest of unholy mysteries. I came here for nothing else, and will not quarrel with fate. 
 

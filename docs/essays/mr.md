@@ -19,7 +19,11 @@ capture_date: "2026-07-31"
 
 > **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/essays/mr.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/litcrit/mr.aspx). This copy was captured from the Internet Archive.
 
-“Deteriores omnes sumus licentia.”—_Terence._ Of the various forms of decadence manifest in the poetical art of the present age, none strikes more harshly on our sensibilities than the alarming decline in that harmonious regularity of metre which adorned the poetry of our immediate ancestors. 
+> “Deteriores omnes sumus licentia.”
+>
+> —_Terence._
+
+Of the various forms of decadence manifest in the poetical art of the present age, none strikes more harshly on our sensibilities than the alarming decline in that harmonious regularity of metre which adorned the poetry of our immediate ancestors. 
 
 That metre itself forms an essential part of all true poetry is a principle which not even the assertions of an Aristotle or the pronouncements of a Plato can disestablish. As old a critic as Dionysius of Halicarnassus and as modern a philosopher as Hegel have each affirmed that versification in poetry is not alone a necessary attribute, but the very foundation as well; Hegel, indeed, placing metre above metaphorical imagination as the essence of all poetic creation. 
 
