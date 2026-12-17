@@ -17,7 +17,9 @@ capture_date: "2026-07-31"
 *by H. P. Lovecraft with Henry S. Whitehead*<br>
 *First published: Strange Tales of Mystery and Terror vol. 2, no. 1 (March 1932): 73–88.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/trap.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/trap.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/trap.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/trap.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 It was on a certain Thursday morning in December that the whole thing began with that unaccountable motion I thought I saw in my antique Copenhagen mirror. Something, it seemed to me, stirred—something reflected in the glass, though I was alone in my quarters. I paused and looked intently, then, deciding that the effect must be a pure illusion, resumed the interrupted brushing of my hair. 
 

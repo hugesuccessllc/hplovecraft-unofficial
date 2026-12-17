@@ -17,7 +17,9 @@ capture_date: "2026-12-01"
 *by H. P. Lovecraft*<br>
 *First published: Beyond the Wall of Sleep. Sauk City, WI: Arkham House, 1943. 76–134.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/dq.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/dq.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/dq.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/dq.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 Three times Randolph Carter dreamed of the marvellous city, and three times was he snatched away while still he paused on the high terrace above it. All golden and lovely it blazed in the sunset, with walls, temples, colonnades, and arched bridges of veined marble, silver-basined fountains of prismatic spray in broad squares and perfumed gardens, and wide streets marching between delicate trees and blossom-laden urns and ivory statues in gleaming rows; while on steep northward slopes climbed tiers of red roofs and old peaked gables harbouring little lanes of grassy cobbles. It was a fever of the gods; a fanfare of supernal trumpets and a clash of immortal cymbals. Mystery hung about it as clouds about a fabulous unvisited mountain; and as Carter stood breathless and expectant on that balustraded parapet there swept up to him the poignancy and suspense of almost-vanished memory, the pain of lost things, and the maddening need to place again what once had an awesome and momentous place. 
 

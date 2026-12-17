@@ -59,6 +59,26 @@ html[data-theme="dark"] blockquote {
   text-align: right;
 }
 
+/* The source note at the top of each work. The theme stripes table rows white, so the dark
+   palette has to clear that. */
+html[data-theme="dark"] .source-note tr {
+  background-color: transparent;
+}
+
+html[data-theme="dark"] .source-note td {
+  border-color: #444;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) .source-note tr {
+    background-color: transparent;
+  }
+
+  html:not([data-theme="light"]) .source-note td {
+    border-color: #444;
+  }
+}
+
 /* The toggle button. */
 .theme-toggle {
   margin: 0.5em 0 1em;

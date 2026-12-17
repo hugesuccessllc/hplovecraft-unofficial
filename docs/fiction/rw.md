@@ -17,7 +17,9 @@ capture_date: "2026-11-16"
 *by H. P. Lovecraft*<br>
 *First published: Weird Tales vol. 3, no. 3 (March 1924): 25–31.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/rw.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/rw.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/rw.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/rw.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 On July 16, 1923, I moved into Exham Priory after the last workman had finished his labours. The restoration had been a stupendous task, for little had remained of the deserted pile but a shell-like ruin; yet because it had been the seat of my ancestors I let no expense deter me. The place had not been inhabited since the reign of James the First, when a tragedy of intensely hideous, though largely unexplained, nature had struck down the master, five of his children, and several servants; and driven forth under a cloud of suspicion and terror the third son, my lineal progenitor and the only survivor of the abhorred line. With this sole heir denounced as a murderer, the estate had reverted to the crown, nor had the accused man made any attempt to exculpate himself or regain his property. Shaken by some horror greater than that of conscience or the law, and expressing only a frantic wish to exclude the ancient edifice from his sight and memory, Walter de la Poer, eleventh Baron Exham, fled to Virginia and there founded the family which by the next century had become known as Delapore. 
 

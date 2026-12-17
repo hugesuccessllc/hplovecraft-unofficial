@@ -17,7 +17,9 @@ capture_date: "2026-11-25"
 *by H. P. Lovecraft for Zealia Bishop*<br>
 *First published: Weird Tales vol. 14, no. 5 (November 1929): 625–636.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/cy.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/cy.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/cy.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/cy.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 In 1925 I went into Oklahoma looking for snake lore, and I came out with a fear of snakes that will last me the rest of my life. I admit it is foolish, since there are natural explanations for everything I saw and heard, but it masters me none the less. If the old story had been all there was to it, I would not have been so badly shaken. My work as an American Indian ethnologist has hardened me to all kinds of extravagant legendry, and I know that simple white people can beat the redskins at their own game when it comes to fanciful inventions. But I can’t forget what I saw with my own eyes at the insane asylum in Guthrie. 
 

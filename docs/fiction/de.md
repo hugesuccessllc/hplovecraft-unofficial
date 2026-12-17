@@ -17,7 +17,9 @@ capture_date: "2026-08-03"
 *by H. P. Lovecraft*<br>
 *First published: Leaves no. 2 (1938): 107–110.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/de.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/de.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/de.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/de.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 In London there is a man who screams when the church bells ring. He lives all alone with his streaked cat in Gray’s Inn, and people call him harmlessly mad. His room is filled with books of the tamest and most puerile kind, and hour after hour he tries to lose himself in their feeble pages. All he seeks from life is not to think. For some reason thought is very horrible to him, and anything which stirs the imagination he flees as a plague. He is very thin and grey and wrinkled, but there are those who declare he is not nearly so old as he looks. Fear has its grisly claws upon him, and a sound will make him start with staring eyes and sweat-beaded forehead. Friends and companions he shuns, for he wishes to answer no questions. Those who once knew him as scholar and aesthete say it is very pitiful to see him now. He dropped them all years ago, and no one feels sure whether he left the country or merely sank from sight in some hidden byway. It is a decade now since he moved into Gray’s Inn, and of where he had been he would say nothing till the night young Williams bought the _Necronomicon._ 
 

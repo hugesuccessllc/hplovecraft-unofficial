@@ -17,7 +17,9 @@ capture_date: "2026-12-01"
 *by H. P. Lovecraft and E. Hoffmann Price*<br>
 *First published: Weird Tales vol. 24, no. 1 (July 1934): 60–85.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/tgsk.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/tgsk.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/tgsk.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/tgsk.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 ## I.
 

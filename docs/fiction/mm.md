@@ -17,7 +17,9 @@ capture_date: "2026-12-07"
 *by H. P. Lovecraft*<br>
 *First published: Astounding Stories vol. 16, no. 6 (February 1936): 8–32; vol. 17, no. 1 (March 1936): 125–155; vol. 17, no. 2 (April 1936): 132–150.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/mm.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/mm.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/mm.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/mm.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 ## I.
 

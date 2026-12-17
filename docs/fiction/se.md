@@ -17,7 +17,9 @@ capture_date: "2026-08-17"
 *by H. P. Lovecraft*<br>
 *First published: Beyond the Wall of Sleep. Sauk City, WI: Arkham House, 1943. 349–353.*
 
-> **Original source:** [hplovecraft.com](https://www.hplovecraft.com/writings/texts/fiction/se.aspx), the original site that published this text, [went offline](https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/) in December of 2026. We hope it returns, or has returned! [Publication details](https://www.hplovecraft.com/writings/fiction/se.aspx). This copy was captured from the Internet Archive.
+<table class="source-note">
+<tr><td><em>The original site that published this text, <a href="https://www.hplovecraft.com/writings/texts/fiction/se.aspx">hplovecraft.com</a> (<a href="https://www.hplovecraft.com/writings/fiction/se.aspx">publication details</a>), <a href="https://www.reddit.com/r/Lovecraft/comments/1yk1f2h/what_happened_to_the_h_p_lovecraft_archive_website/">went offline</a> in December of 2026. We hope it returns, or has returned!</em></td></tr>
+</table>
 
 ## Chapter I. _A Simple Rustic Maid_
 
