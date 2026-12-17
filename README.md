@@ -74,7 +74,7 @@ bundle exec jekyll serve --source docs --destination _site --baseurl /hplovecraf
 
 Then open http://127.0.0.1:4000/hplovecraft-unofficial/. Jekyll rebuilds when a file in `docs/` changes, so reload the page to see the change. Press Ctrl-C to stop the server.
 
-A warning that no GitHub API authentication was found is harmless.
+A warning that no GitHub API authentication was found is harmless. Pay it no heed!
 
 ### Check your change
 
@@ -86,7 +86,7 @@ bundle exec ruby tools/check.rb
 
 **Do not run `tools/build.rb` on a fresh clone.** It deletes the generated pages and then rebuilds them from the raw captures in `archive/raw/`, which are not in git. Without the captures, the pages stay deleted.
 
-To rebuild, first download the captures from the Wayback Machine. This makes one request per second, so it takes a while, maybe an hour or so.
+To rebuild, first download the captures from the Wayback Machine. The first download takes a while, maybe an hour or more. Later runs reuse the files in `archive/raw/`, so you only need to do this once. Run `build.rb` and `check.rb` again after each change to the generator.
 
 ```
 bundle exec ruby tools/wayback_fetch.rb fiction poetry essays letters info pages
